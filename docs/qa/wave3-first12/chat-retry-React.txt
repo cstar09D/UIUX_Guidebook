@@ -1,0 +1,31 @@
+- title: "" [url=http://127.0.0.1:4173/chat-thread.html]
+- banner:
+  - text: "chat-thread"
+  - button "React" [ref=e1]
+  - button "HTML" [ref=e2]
+  - button "Mobile" [ref=e3]
+  - button "conversation" [ref=e4]
+  - button "typing" [ref=e5]
+  - button "failed" [ref=e6]
+  - button "replied" [ref=e7]
+- iframe "직접 체험 QA" [ref=e8] [focused]:
+  - heading "UI 가이드와 예제 대화" [level=2]
+  - log "예제 대화 기록" [ref=f26e1] [scrollable]:
+    - listitem: "예제 가이드 안녕하세요. UI 예제에서 궁금한 점을 적어 보세요.전송됨"
+    - listitem: "나 오류가 생겼을 때 어떻게 안내하나요?전송됨"
+    - listitem: "예제 가이드 작성한 내용을 남겨두고 실패 이유와 다시 시도할 행동을 알려주세요. 아래에서 전송 실패도 비교할 수 있어요.전송됨"
+    - listitem: "나 오류 안내를 질문합니다.전송됨"
+    - listitem: "예제 가이드 예제 답변: 목록에서 UI를 고른 다음 직접 체험과 오류·복구 상태를 비교해 보세요.전송됨"
+  - label:
+    - text: "메시지"
+    - textbox "메시지" [ref=f26e2] [placeholder="예: 오류를 어떻게 안내하나요?"]
+  - text: "0 / 200자 · 0 byte (UTF-8)"
+  - button "전송" [ref=f26e3]
+  - label:
+    - checkbox "전송 실패 모의" [ref=f26e4]
+    - text: "전송 실패 모의"
+  - text: "Enter 전송 · Shift+Enter 줄바꿈 · 응답은 실제 상담원이 아닌 로컬 예제입니다."
+  - status: "예제 답변이 도착했어요. 실제 상담원이나 AI 서비스와 연결하지 않았어요."
+- region "Notifications alt+T" [ref=e9]:
+  - list
+- text: "127.0.0.1"

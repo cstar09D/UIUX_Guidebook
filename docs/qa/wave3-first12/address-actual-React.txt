@@ -1,0 +1,32 @@
+- title: "" [url=http://127.0.0.1:4173/address-search.html]
+- banner:
+  - text: "address-search"
+  - button "React" [ref=e1]
+  - button "HTML" [ref=e2]
+  - button "Mobile" [ref=e3]
+  - button "ready" [ref=e4]
+  - button "results" [ref=e5]
+  - button "empty" [ref=e6]
+  - button "selected" [ref=e7]
+  - button "error" [ref=e8]
+- iframe "직접 체험 QA" [ref=e9] [focused]:
+  - heading "배송 주소 찾기" [level=2]
+  - text: "체험용 가상 주소입니다. 실제 배송에 사용하지 마세요."
+  - form:
+    - label:
+      - text: "주소 검색"
+      - textbox "주소 검색" [ref=f15e1] [focused] [placeholder="예: 서울, 부산, 제주, 가이드로"]: "서울"
+    - button "검색" [ref=f15e2]
+  - text: "2 / 60자 · 6 byte (UTF-8)"
+  - list:
+    - listitem:
+      - button "[00001] 서울시 예시구 가이드로 12 지번: 예시동 1-2" [ref=f15e4]
+    - listitem:
+      - button "[00002] 서울시 예시구 디자인길 8 지번: 예시동 3-4" [ref=f15e5]
+  - label:
+    - checkbox "조회 실패 모의" [ref=f15e3]
+    - text: "조회 실패 모의"
+  - status: "예시 주소 2개 · 원하는 주소를 선택하세요."
+- region "Notifications alt+T" [ref=e10]:
+  - list
+- text: "127.0.0.1"

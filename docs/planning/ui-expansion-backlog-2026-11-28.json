@@ -6312,5 +6312,24 @@
       "qa": "중복 트리거·재생 후 입자 제거·색/모션 없이도 성공 문구 제공·화면 밖 정지"
     }
   ],
-  "editorialPolicy": "원문 설명·AI 문장·이미지·코드는 가져오지 않고, 명칭 대조 후 프로젝트 전용 시나리오와 원고를 작성한다."
+  "editorialPolicy": "원문 설명·AI 문장·이미지·코드는 가져오지 않고, 명칭 대조 후 프로젝트 전용 시나리오와 원고를 작성한다.",
+  "thirdWaveFirstBatch": {
+    "newSceneIds": [
+      "dashboard-layout",
+      "charts",
+      "calendar-view",
+      "timeline",
+      "comment-thread",
+      "address-search",
+      "footer",
+      "contact-form",
+      "newsletter-form",
+      "chat-thread",
+      "consent-banner",
+      "sticky-bottom-bar"
+    ],
+    "expectedRegisteredSceneCount": 137,
+    "remainingNewSceneCount": 36,
+    "status": "implemented; draft addition after source deployment"
+  }
 }

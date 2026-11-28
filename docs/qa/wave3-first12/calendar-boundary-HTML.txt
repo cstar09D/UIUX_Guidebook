@@ -1,0 +1,124 @@
+- title: "" [url=http://127.0.0.1:4173/calendar-view.html]
+- banner:
+  - text: "calendar-view"
+  - button "React" [ref=e1]
+  - button "HTML" [ref=e2]
+  - button "Mobile" [ref=e3]
+  - button "month" [ref=e4]
+  - button "selected" [ref=e5]
+  - button "empty" [ref=e6]
+  - button "error" [ref=e7]
+- iframe "직접 체험 QA" [ref=e8] [focused]:
+  - heading "팀 일정 달력" [level=2]
+  - button "이전 달" [ref=f19e1]
+  - heading "2026년 12월" [level=3]
+  - button "다음 달" [ref=f19e2]
+  - button "예제 달" [ref=f19e3]
+  - grid "2026년 12월":
+    - row "일 월 화 수 목 금 토":
+      - columnheader "일" [ref=f19e4]
+      - columnheader "월" [ref=f19e5]
+      - columnheader "화" [ref=f19e6]
+      - columnheader "수" [ref=f19e7]
+      - columnheader "목" [ref=f19e8]
+      - columnheader "금" [ref=f19e9]
+      - columnheader "토" [ref=f19e10]
+    - row:
+      - gridcell
+      - gridcell
+      - gridcell:
+        - button "12월 1일" [ref=f19e53] [focused]: "1"
+      - gridcell:
+        - button "12월 2일" [ref=f19e54]: "2"
+      - gridcell:
+        - button "12월 3일" [ref=f19e55]: "3"
+      - gridcell:
+        - button "12월 4일" [ref=f19e56]: "4"
+      - gridcell:
+        - button "12월 5일" [ref=f19e57]: "5"
+    - row:
+      - gridcell:
+        - button "12월 6일" [ref=f19e58]: "6"
+      - gridcell:
+        - button "12월 7일" [ref=f19e59]: "7"
+      - gridcell:
+        - button "12월 8일" [ref=f19e60]: "8"
+      - gridcell:
+        - button "12월 9일" [ref=f19e61]: "9"
+      - gridcell:
+        - button "12월 10일" [ref=f19e62]: "10"
+      - gridcell:
+        - button "12월 11일" [ref=f19e63]: "11"
+      - gridcell:
+        - button "12월 12일" [ref=f19e64]: "12"
+    - row:
+      - gridcell:
+        - button "12월 13일" [ref=f19e65]: "13"
+      - gridcell:
+        - button "12월 14일" [ref=f19e66]: "14"
+      - gridcell:
+        - button "12월 15일" [ref=f19e67]: "15"
+      - gridcell:
+        - button "12월 16일" [ref=f19e68]: "16"
+      - gridcell:
+        - button "12월 17일" [ref=f19e69]: "17"
+      - gridcell:
+        - button "12월 18일" [ref=f19e70]: "18"
+      - gridcell:
+        - button "12월 19일" [ref=f19e71]: "19"
+    - row:
+      - gridcell:
+        - button "12월 20일" [ref=f19e72]: "20"
+      - gridcell:
+        - button "12월 21일" [ref=f19e73]: "21"
+      - gridcell:
+        - button "12월 22일" [ref=f19e74]: "22"
+      - gridcell:
+        - button "12월 23일" [ref=f19e75]: "23"
+      - gridcell:
+        - button "12월 24일" [ref=f19e76]: "24"
+      - gridcell:
+        - button "12월 25일" [ref=f19e77]: "25"
+      - gridcell:
+        - button "12월 26일" [ref=f19e78]: "26"
+    - row:
+      - gridcell:
+        - button "12월 27일" [ref=f19e79]: "27"
+      - gridcell:
+        - button "12월 28일" [ref=f19e80]: "28"
+      - gridcell:
+        - button "12월 29일" [ref=f19e81]: "29"
+      - gridcell:
+        - button "12월 30일" [ref=f19e82]: "30"
+      - gridcell:
+        - button "12월 31일" [ref=f19e83]: "31"
+      - gridcell
+      - gridcell
+    - row:
+      - gridcell
+      - gridcell
+      - gridcell
+      - gridcell
+      - gridcell
+      - gridcell
+      - gridcell
+  - region:
+    - heading "날짜를 선택하세요" [level=3]
+    - list:
+      - listitem "날짜별 일정을 확인할 수 있어요." [ref=f19e84]
+    - label:
+      - text: "새 일정"
+      - textbox "새 일정" [ref=f19e42] [disabled] [placeholder="예: 팀 리뷰"]
+    - text: "0 / 40자 · 0 byte (UTF-8)"
+    - button "일정 추가" [ref=f19e43] [disabled]
+  - label:
+    - checkbox "빈 일정 모의" [ref=f19e44]
+    - text: "빈\n            일정 모의"
+  - label:
+    - checkbox "조회 실패 모의" [ref=f19e45]
+    - text: "조회\n            실패 모의"
+  - text: "방향키로 날짜 이동 · Enter로 선택 · PageUp/Down으로 월 이동"
+  - status: "날짜를 누르거나 방향키로 이동한 뒤 Enter로 선택하세요."
+- region "Notifications alt+T" [ref=e9]:
+  - list
+- text: "127.0.0.1"

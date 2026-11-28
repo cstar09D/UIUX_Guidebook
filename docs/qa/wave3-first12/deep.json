@@ -1,0 +1,336 @@
+[
+  {
+    "id": "address-search",
+    "fmt": "React",
+    "addresses": [
+      "[00001] 서울시 예시구 가이드로 12지번: 예시동 1-2",
+      "[00002] 서울시 예시구 디자인길 8지번: 예시동 3-4"
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "React",
+    "applied": [
+      "예제에 적용: 서울시 예시구 가이드로 12 예시 101호 · 실제 주소 검증이나 배송은 하지 않아요."
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "React",
+    "afterAdd": [
+      "팀 디자인 리뷰삭제키보드 검수삭제"
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "React",
+    "month": [
+      "2026년 12월"
+    ],
+    "selection": [
+      "날짜를 선택하세요"
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "React",
+    "total": [
+      "240건"
+    ],
+    "caption": [
+      "지난 주 완료 작업 (월~수) · 월 48건, 화 72건, 수 120건. 도넛은 전체 중 월요일의 비중입니다."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "HTML",
+    "addresses": [
+      "[00001] 서울시 예시구 가이드로 12지번: 예시동 1-2",
+      "[00002] 서울시 예시구 디자인길 8지번: 예시동 3-4"
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "HTML",
+    "applied": [
+      "예제에 적용: 서울시 예시구 가이드로 12 예시 101호 · 실제 주소 검증이나 배송은 하지 않아요."
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "HTML",
+    "afterAdd": [
+      "팀 디자인 리뷰삭제키보드 검수삭제"
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "HTML",
+    "month": [
+      "2026년 12월"
+    ],
+    "selection": [
+      "날짜를 선택하세요"
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "HTML",
+    "total": [
+      "240건"
+    ],
+    "caption": [
+      "지난 주 완료 작업 (월~수) · 월 48건, 화 72건, 수 120건. 도넛은 전체 중 월요일의 비중입니다."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "rootDraft": "새 의견의 원고를 보존합니다."
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "failedDraft": "민지에게 남기는 답글입니다."
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "restored": [
+      "민지실패했을 때 입력이 남는지 함께 확인해요.답글지훈 · 답글작은 화면에서도 재시도 버튼을 확인할게요.답글나 · 답글민지에게 남기는 답글입니다.답글삭제"
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "React",
+    "failedBody": "입력 오류와 복구 흐름의 검토를 요청합니다.",
+    "status": [
+      "전송 실패 · 이름·이메일·문의·동의를 보존했어요. 실패 모의를 해제한 뒤 다시 보내세요."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "React",
+    "success": [
+      "디자인 팀 · team@example.com · 입력 오류와 복구 흐름의 검토를 요청합니다."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "rootDraft": "새 의견의 원고를 보존합니다."
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "failedDraft": "민지에게 남기는 답글입니다."
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "restored": [
+      "민지실패했을 때 입력이 남는지 함께 확인해요.답글지훈 · 답글작은 화면에서도 재시도 버튼을 확인할게요.답글나 · 답글민지에게 남기는 답글입니다.답글삭제"
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "HTML",
+    "failedBody": "입력 오류와 복구 흐름의 검토를 요청합니다.",
+    "status": [
+      "전송 실패 · 이름·이메일·문의·동의를 보존했어요. 실패 모의를 해제한 뒤 다시 보내세요."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "HTML",
+    "success": [
+      "디자인 팀 · team@example.com · 입력 오류와 복구 흐름의 검토를 요청합니다."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "React",
+    "duplicate": [
+      "이미 예제 목록에 등록된 이메일이에요. 목록 수는 늘리지 않았어요."
+    ],
+    "count": [
+      "이 체험의 등록 이메일 1개"
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "React",
+    "afterCancel": [
+      "이 체험의 등록 이메일 0개"
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "React",
+    "multiline": "오류 안내를 질문합니다.\n"
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "React",
+    "failedCount": 4,
+    "afterRetry": 5,
+    "status": [
+      "예제 답변이 도착했어요. 실제 상담원이나 AI 서비스와 연결하지 않았어요."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "React",
+    "summary": [
+      "예제 설정 · 필수 유지 · 분석 허용 · 광고 거부"
+    ],
+    "analytics": true,
+    "ads": false
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "HTML",
+    "duplicate": [
+      "이미 예제 목록에 등록된 이메일이에요. 목록 수는 늘리지 않았어요."
+    ],
+    "count": [
+      "이 체험의 등록 이메일 1개"
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "HTML",
+    "afterCancel": [
+      "이 체험의 등록 이메일 0개"
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "HTML",
+    "multiline": "오류 안내를 질문합니다.\n"
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "HTML",
+    "failedCount": 4,
+    "afterRetry": 5,
+    "status": [
+      "예제 답변이 도착했어요. 실제 상담원이나 AI 서비스와 연결하지 않았어요."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "HTML",
+    "summary": [
+      "예제 설정 · 필수 유지 · 분석 허용 · 광고 거부"
+    ],
+    "analytics": true,
+    "ads": false
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "total": [
+      "30,000원"
+    ],
+    "scroll": 18,
+    "visible": true
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "failedCart": [
+      "0"
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "cart": [
+      "2"
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "React",
+    "heading": [
+      "도움말과 문의"
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "React",
+    "expanded": "true",
+    "times": [
+      "15:00",
+      "11:30",
+      "09:00"
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "React",
+    "total": [
+      "3"
+    ],
+    "done": [
+      "1"
+    ],
+    "percent": [
+      "33%"
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "total": [
+      "30,000원"
+    ],
+    "scroll": 10.5,
+    "visible": true
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "failedCart": [
+      "0"
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "cart": [
+      "2"
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "HTML",
+    "heading": [
+      "도움말과 문의"
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "HTML",
+    "expanded": "true",
+    "times": [
+      "15:00",
+      "11:30",
+      "09:00"
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "HTML",
+    "total": [
+      "3"
+    ],
+    "done": [
+      "1"
+    ],
+    "percent": [
+      "33%"
+    ]
+  }
+]

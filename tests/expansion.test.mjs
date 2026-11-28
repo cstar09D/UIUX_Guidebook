@@ -12,9 +12,10 @@ import {
   scenarioIds,
   isLiveScenario,
 } from "../src/demos/scenario-contract.mjs";
+import { wave3States } from "../src/demos/wave3-registry.mjs";
 import { wave2States } from "../src/demos/wave2-registry.mjs";
 const firstWaveIds = Object.keys(scenarioIds).filter(
-  (id) => !Object.hasOwn(wave2States, id),
+  (id) => !Object.hasOwn(wave2States, id) && !Object.hasOwn(wave3States, id),
 );
 const require = createRequire(import.meta.url);
 const compiled = buildSync({
@@ -155,8 +156,8 @@ test("미리보기는 라이브 이벤트·타이머를 실행하지 않고 상�
   assert.equal(calls, 0);
   live.destroy();
 });
-test("신규 48개 상태 계약은 기존 77개 설명 화면에 잘못 적용되지 않는다", () => {
-  assert.equal(Object.keys(scenarioIds).length, 48);
+test("신규 60개 상태 계약은 기존 77개 설명 화면에 잘못 적용되지 않는다", () => {
+  assert.equal(Object.keys(scenarioIds).length, 60);
   assert.equal(isLiveScenario("badge", "unread"), true);
   assert.equal(isLiveScenario("badge", "default"), true);
   assert.equal(isLiveScenario("badge", "unregistered"), false);

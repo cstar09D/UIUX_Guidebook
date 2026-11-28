@@ -977,6 +977,66 @@
       "candidateId": "view-transition",
       "demoId": "view-transition",
       "implemented": true
+    },
+    {
+      "candidateId": "dashboard-layout",
+      "demoId": "dashboard-layout",
+      "implemented": true
+    },
+    {
+      "candidateId": "charts",
+      "demoId": "charts",
+      "implemented": true
+    },
+    {
+      "candidateId": "calendar-view",
+      "demoId": "calendar-view",
+      "implemented": true
+    },
+    {
+      "candidateId": "timeline",
+      "demoId": "timeline",
+      "implemented": true
+    },
+    {
+      "candidateId": "comment-thread",
+      "demoId": "comment-thread",
+      "implemented": true
+    },
+    {
+      "candidateId": "address-search",
+      "demoId": "address-search",
+      "implemented": true
+    },
+    {
+      "candidateId": "footer",
+      "demoId": "footer",
+      "implemented": true
+    },
+    {
+      "candidateId": "contact-form",
+      "demoId": "contact-form",
+      "implemented": true
+    },
+    {
+      "candidateId": "newsletter-form",
+      "demoId": "newsletter-form",
+      "implemented": true
+    },
+    {
+      "candidateId": "chat-thread",
+      "demoId": "chat-thread",
+      "implemented": true
+    },
+    {
+      "candidateId": "consent-banner",
+      "demoId": "consent-banner",
+      "implemented": true
+    },
+    {
+      "candidateId": "sticky-bottom-bar",
+      "demoId": "sticky-bottom-bar",
+      "implemented": true
     }
   ]
 }

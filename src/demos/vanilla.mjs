@@ -1,3 +1,4 @@
+import {wave3Markup,wave3Script} from "./wave3-vanilla.mjs";
 import {wave2Markup,wave2Script} from "./wave2-vanilla.mjs";
 import { readFileSync } from "node:fs";
 import ts from "typescript";
@@ -513,6 +514,7 @@ Object.assign(
   essentialMarkup,
   expansionMarkup,
   wave2Markup,
+  wave3Markup,
   foundationMarkup,
   patternMarkup,
   advancedMarkup,
@@ -524,6 +526,7 @@ Object.assign(
   essentialScript,
   expansionScript,
   wave2Script,
+  wave3Script,
   foundationScript,
   patternScript,
   advancedScript,

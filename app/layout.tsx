@@ -6,6 +6,7 @@ import './studio.css';
 import './prototype-updates.css';
 import '../src/demos/select-controls.css';
 import '../src/demos/wave2.css';
+import '../src/demos/wave3.css';
 export const metadata: Metadata = {
   title: 'UI Notes — 눈으로 이해하는 UI 사전',
   description: 'UI의 이름부터 움직임까지. 직접 만져보며 이해하는 실무자를 위한 UI 레퍼런스.',

@@ -27,9 +27,9 @@ const {
   publicationIssues,
 } = await import(pathToFileURL(path.join(directory, "catalog.mjs")).href);
 rmSync(directory, { recursive: true, force: true });
-test("등록된 125개 UI는 명칭·검색어·전체 가이드·두 코드 형식을 갖춘다", () => {
+test("등록된 137개 UI는 명칭·검색어·전체 가이드·두 코드 형식을 갖춘다", () => {
   assert.equal(seeds.length, 101);
-  assert.equal(new Set(DEMO_IDS).size, 125);
+  assert.equal(new Set(DEMO_IDS).size, 137);
   const sources = JSON.parse(
     readFileSync("src/generated/sources.json", "utf8"),
   );

@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "dashboard-layout",
+    "fmt": "React",
+    "key": "overview",
+    "status": [
+      "전체 4개 · 완료 2개 · 진행 2개"
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "React",
+    "key": "filtered",
+    "status": [
+      "내 담당 3개 · 완료 1개 · 진행 2개"
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "React",
+    "key": "empty",
+    "status": [
+      "조건에 맞는 작업이 없어요. 필터나 빈 결과 모의를 해제하세요."
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "React",
+    "key": "error",
+    "status": [
+      "현황을 불러오지 못했어요. 필터를 보존하고 다시 조회하세요."
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "HTML",
+    "key": "overview",
+    "status": [
+      "전체 4개 · 완료 2개 · 진행 2개"
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "HTML",
+    "key": "filtered",
+    "status": [
+      "내 담당 3개 · 완료 1개 · 진행 2개"
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "HTML",
+    "key": "empty",
+    "status": [
+      "조건에 맞는 작업이 없어요. 필터나 빈 결과 모의를 해제하세요."
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "HTML",
+    "key": "error",
+    "status": [
+      "현황을 불러오지 못했어요. 필터를 보존하고 다시 조회하세요."
+    ]
+  },
+  {
+    "id": "dashboard-layout",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "charts",
+    "fmt": "React",
+    "key": "bar",
+    "status": [
+      "총 60건 · 단위와 기준 기간을 표에서도 확인하세요."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "React",
+    "key": "line",
+    "status": [
+      "총 60건 · 단위와 기준 기간을 표에서도 확인하세요."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "React",
+    "key": "donut",
+    "status": [
+      "총 60건 · 단위와 기준 기간을 표에서도 확인하세요."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "React",
+    "key": "empty",
+    "status": [
+      "집계는 성공했지만 모든 값이 0이에요. 비율은 계산하지 않습니다."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "React",
+    "key": "error",
+    "status": [
+      "집계 조회 실패 · 0건으로 표시하지 않아요. 다시 조회하세요."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "charts",
+    "fmt": "HTML",
+    "key": "bar",
+    "status": [
+      "총 60건 · 단위와 기준 기간을 표에서도 확인하세요."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "HTML",
+    "key": "line",
+    "status": [
+      "총 60건 · 단위와 기준 기간을 표에서도 확인하세요."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "HTML",
+    "key": "donut",
+    "status": [
+      "총 60건 · 단위와 기준 기간을 표에서도 확인하세요."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "HTML",
+    "key": "empty",
+    "status": [
+      "집계는 성공했지만 모든 값이 0이에요. 비율은 계산하지 않습니다."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "HTML",
+    "key": "error",
+    "status": [
+      "집계 조회 실패 · 0건으로 표시하지 않아요. 다시 조회하세요."
+    ]
+  },
+  {
+    "id": "charts",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "React",
+    "key": "month",
+    "status": [
+      "날짜를 누르거나 방향키로 이동한 뒤 Enter로 선택하세요."
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "React",
+    "key": "selected",
+    "status": [
+      "2026-11-12 · 일정 1개"
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "React",
+    "key": "empty",
+    "status": [
+      "빈 일정 모의 · 선택한 달은 유지합니다. 모의를 해제하면 원래 일정이 돌아와요."
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "React",
+    "key": "error",
+    "status": [
+      "일정을 조회하지 못했어요. 빈 일정으로 단정하지 않고 다시 조회합니다."
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "HTML",
+    "key": "month",
+    "status": [
+      "날짜를 누르거나 방향키로 이동한 뒤 Enter로 선택하세요."
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "HTML",
+    "key": "selected",
+    "status": [
+      "2026-11-12 · 일정 1개"
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "HTML",
+    "key": "empty",
+    "status": [
+      "빈 일정 모의 · 선택한 달은 유지합니다. 모의를 해제하면 원래 일정이 돌아와요."
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "HTML",
+    "key": "error",
+    "status": [
+      "일정을 조회하지 못했어요. 빈 일정으로 단정하지 않고 다시 조회합니다."
+    ]
+  },
+  {
+    "id": "calendar-view",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "timeline",
+    "fmt": "React",
+    "key": "chronological",
+    "status": [
+      "시간 순서대로 진행 경로를 확인하세요. 예정과 완료는 구분합니다."
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "React",
+    "key": "reverse",
+    "status": [
+      "최근 기록부터 읽고 있어요. 원래 시간 값은 바꾸지 않습니다."
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "React",
+    "key": "detail",
+    "status": [
+      "최근 기록부터 읽고 있어요. 원래 시간 값은 바꾸지 않습니다."
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "React",
+    "key": "failed",
+    "status": [
+      "15:00 전달 실패 · 앞선 완료 기록과 원래 순서를 보존해요."
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "timeline",
+    "fmt": "HTML",
+    "key": "chronological",
+    "status": [
+      "시간 순서대로 진행 경로를 확인하세요. 예정과 완료는 구분합니다."
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "HTML",
+    "key": "reverse",
+    "status": [
+      "최근 기록부터 읽고 있어요. 원래 시간 값은 바꾸지 않습니다."
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "HTML",
+    "key": "detail",
+    "status": [
+      "최근 기록부터 읽고 있어요. 원래 시간 값은 바꾸지 않습니다."
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "HTML",
+    "key": "failed",
+    "status": [
+      "15:00 전달 실패 · 앞선 완료 기록과 원래 순서를 보존해요."
+    ]
+  },
+  {
+    "id": "timeline",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "key": "reading",
+    "status": [
+      "댓글 두 개를 읽고 답글 대상을 선택할 수 있어요."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "key": "replying",
+    "status": [
+      "민지의 댓글에 답글을 작성하고 있어요."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "key": "pending",
+    "status": [
+      "댓글을 전송하는 중이에요. 중복 전송을 막고 대상과 내용을 유지합니다."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "key": "error",
+    "status": [
+      "전송 실패 · 대상과 작성한 내용은 그대로 남아 있어요. 실패 모의를 해제하고 다시 전송하세요."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "key": "sent",
+    "status": [
+      "답글을 추가했어요. 본인 의견은 삭제 후 취소할 수 있어요."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "key": "reading",
+    "status": [
+      "댓글 두 개를 읽고 답글 대상을 선택할 수 있어요."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "key": "replying",
+    "status": [
+      "민지의 댓글에 답글을 작성하고 있어요."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "key": "pending",
+    "status": [
+      "댓글을 전송하는 중이에요. 중복 전송을 막고 대상과 내용을 유지합니다."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "key": "error",
+    "status": [
+      "전송 실패 · 대상과 작성한 내용은 그대로 남아 있어요. 실패 모의를 해제하고 다시 전송하세요."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "key": "sent",
+    "status": [
+      "답글을 추가했어요. 본인 의견은 삭제 후 취소할 수 있어요."
+    ]
+  },
+  {
+    "id": "comment-thread",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "address-search",
+    "fmt": "React",
+    "key": "ready",
+    "status": [
+      "서울을 검색하면 서울의 예시 주소 두 개만 나옵니다. 실제 주소 API는 조회하지 않습니다."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "React",
+    "key": "results",
+    "status": [
+      "서울 예시 주소 2개 · Tab으로 이동한 뒤 Enter로 선택하세요."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "React",
+    "key": "empty",
+    "status": [
+      "일치하는 주소가 없어요. 검색어를 바꿔보세요."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "React",
+    "key": "selected",
+    "status": [
+      "도로명 주소를 골랐어요. 상세 주소와 함께 적용하세요."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "React",
+    "key": "error",
+    "status": [
+      "주소 조회 실패 · 검색어가 사라지지 않아요. 다시 검색할 수 있습니다."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "address-search",
+    "fmt": "HTML",
+    "key": "ready",
+    "status": [
+      "서울을 검색하면 서울의 예시 주소 두 개만 나옵니다. 실제 주소 API는 조회하지 않습니다."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "HTML",
+    "key": "results",
+    "status": [
+      "서울 예시 주소 2개 · Tab으로 이동한 뒤 Enter로 선택하세요."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "HTML",
+    "key": "empty",
+    "status": [
+      "일치하는 주소가 없어요. 검색어를 바꿔보세요."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "HTML",
+    "key": "selected",
+    "status": [
+      "도로명 주소를 골랐어요. 상세 주소와 함께 적용하세요."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "HTML",
+    "key": "error",
+    "status": [
+      "주소 조회 실패 · 검색어가 사라지지 않아요. 다시 검색할 수 있습니다."
+    ]
+  },
+  {
+    "id": "address-search",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "footer",
+    "fmt": "React",
+    "key": "overview",
+    "status": [
+      "서비스 소개 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "React",
+    "key": "support",
+    "status": [
+      "도움말과 문의 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "React",
+    "key": "policy",
+    "status": [
+      "이용·개인정보 안내 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "React",
+    "key": "compact",
+    "status": [
+      "좁은 화면의 보조 탐색 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "footer",
+    "fmt": "HTML",
+    "key": "overview",
+    "status": [
+      "서비스 소개 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "HTML",
+    "key": "support",
+    "status": [
+      "도움말과 문의 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "HTML",
+    "key": "policy",
+    "status": [
+      "이용·개인정보 안내 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "HTML",
+    "key": "compact",
+    "status": [
+      "좁은 화면의 보조 탐색 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ]
+  },
+  {
+    "id": "footer",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "contact-form",
+    "fmt": "React",
+    "key": "ready",
+    "status": [
+      "예: 디자인 팀 / team@example.com / 화면 검토를 요청합니다."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "React",
+    "key": "invalid",
+    "status": [
+      "입력 오류를 각 필드 아래에 표시했어요. 원고를 지우지 않고 수정합니다."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "React",
+    "key": "pending",
+    "status": [
+      "예제 문의를 전송하는 중이에요. 입력과 중복 제출을 잠시 막아요."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "React",
+    "key": "error",
+    "status": [
+      "전송 실패 · 입력한 문의는 남아 있어요. 실패 모의를 끄고 다시 보내세요."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "React",
+    "key": "success",
+    "status": [
+      "예제 문의 접수 완료 · 실제 서버나 이메일로 전송하지 않았어요."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "contact-form",
+    "fmt": "HTML",
+    "key": "ready",
+    "status": [
+      "예: 디자인 팀 / team@example.com / 화면 검토를 요청합니다."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "HTML",
+    "key": "invalid",
+    "status": [
+      "입력 오류를 각 필드 아래에 표시했어요. 원고를 지우지 않고 수정합니다."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "HTML",
+    "key": "pending",
+    "status": [
+      "예제 문의를 전송하는 중이에요. 입력과 중복 제출을 잠시 막아요."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "HTML",
+    "key": "error",
+    "status": [
+      "전송 실패 · 입력한 문의는 남아 있어요. 실패 모의를 끄고 다시 보내세요."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "HTML",
+    "key": "success",
+    "status": [
+      "예제 문의 접수 완료 · 실제 서버나 이메일로 전송하지 않았어요."
+    ]
+  },
+  {
+    "id": "contact-form",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "React",
+    "key": "ready",
+    "status": [
+      "이메일과 예제 수신 동의를 입력해 등록해 보세요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "React",
+    "key": "invalid",
+    "status": [
+      "입력은 그대로 두고 필드 아래에서 고칠 방법을 알려줘요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "React",
+    "key": "pending",
+    "status": [
+      "등록 중 · 같은 주소의 중복 제출을 막아요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "React",
+    "key": "subscribed",
+    "status": [
+      "예제 소식 받기 등록 완료 · 취소하면 이 메모리 목록에서 제거돼요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "React",
+    "key": "duplicate",
+    "status": [
+      "이 이메일은 이미 예제 목록에 있어요. 같은 주소를 중복 추가하지 않아요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "HTML",
+    "key": "ready",
+    "status": [
+      "이메일과 예제 수신 동의를 입력해 등록해 보세요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "HTML",
+    "key": "invalid",
+    "status": [
+      "입력은 그대로 두고 필드 아래에서 고칠 방법을 알려줘요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "HTML",
+    "key": "pending",
+    "status": [
+      "등록 중 · 같은 주소의 중복 제출을 막아요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "HTML",
+    "key": "subscribed",
+    "status": [
+      "예제 소식 받기 등록 완료 · 취소하면 이 메모리 목록에서 제거돼요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "HTML",
+    "key": "duplicate",
+    "status": [
+      "이 이메일은 이미 예제 목록에 있어요. 같은 주소를 중복 추가하지 않아요."
+    ]
+  },
+  {
+    "id": "newsletter-form",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "React",
+    "key": "conversation",
+    "status": [
+      "로컬 대화 예제 · 실제 상담 메시지는 보내지 않습니다."
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "React",
+    "key": "typing",
+    "status": [
+      "예제 답변 작성 중 · 이 상태 선택은 대기 화면을 고정해 보여줍니다."
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "React",
+    "key": "failed",
+    "status": [
+      "전송 실패 · 같은 말풍선의 다시 전송을 사용하세요."
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "React",
+    "key": "replied",
+    "status": [
+      "예제 답변이 도착했어요."
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "HTML",
+    "key": "conversation",
+    "status": [
+      "로컬 대화 예제 · 실제 상담 메시지는 보내지 않습니다."
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "HTML",
+    "key": "typing",
+    "status": [
+      "예제 답변 작성 중 · 이 상태 선택은 대기 화면을 고정해 보여줍니다."
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "HTML",
+    "key": "failed",
+    "status": [
+      "전송 실패 · 같은 말풍선의 다시 전송을 사용하세요."
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "HTML",
+    "key": "replied",
+    "status": [
+      "예제 답변이 도착했어요."
+    ]
+  },
+  {
+    "id": "chat-thread",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "React",
+    "key": "prompt",
+    "status": [
+      "필수와 선택 항목을 읽고 결정하세요. 미선택을 동의로 취급하지 않습니다."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "React",
+    "key": "settings",
+    "status": [
+      "분석만 선택한 상태 · 저장하기 전에는 확정하지 않아요."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "React",
+    "key": "accepted",
+    "status": [
+      "예제 선택 저장 · 분석 허용, 광고 허용. 실제 쿠키나 추적 도구는 변경하지 않습니다."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "React",
+    "key": "essential",
+    "status": [
+      "예제 선택 저장 · 분석 거부, 광고 거부. 실제 쿠키나 추적 도구는 변경하지 않습니다."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "HTML",
+    "key": "prompt",
+    "status": [
+      "필수와 선택 항목을 읽고 결정하세요. 미선택을 동의로 취급하지 않습니다."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "HTML",
+    "key": "settings",
+    "status": [
+      "분석만 선택한 상태 · 저장하기 전에는 확정하지 않아요."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "HTML",
+    "key": "accepted",
+    "status": [
+      "예제 선택 저장 · 분석 허용, 광고 허용. 실제 쿠키나 추적 도구는 변경하지 않습니다."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "HTML",
+    "key": "essential",
+    "status": [
+      "예제 선택 저장 · 분석 거부, 광고 거부. 실제 쿠키나 추적 도구는 변경하지 않습니다."
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "key": "ready",
+    "status": [
+      "기본 1개 · 12,000원. 실제 장바구니나 결제와 연결하지 않았어요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "key": "configured",
+    "status": [
+      "선물 포장 2개 · 합계 30,000원으로 함께 바뀌어요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "key": "pending",
+    "status": [
+      "예제에 담는 중 · 중복 실행을 막아요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "key": "error",
+    "status": [
+      "담기 실패 · 옵션과 수량을 보존했어요. 실패 모의를 해제하고 다시 담으세요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "key": "added",
+    "status": [
+      "예제 장바구니 2개 · 선택은 그대로 유지해요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "React",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "key": "ready",
+    "status": [
+      "기본 1개 · 12,000원. 실제 장바구니나 결제와 연결하지 않았어요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "key": "configured",
+    "status": [
+      "선물 포장 2개 · 합계 30,000원으로 함께 바뀌어요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "key": "pending",
+    "status": [
+      "예제에 담는 중 · 중복 실행을 막아요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "key": "error",
+    "status": [
+      "담기 실패 · 옵션과 수량을 보존했어요. 실패 모의를 해제하고 다시 담으세요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "key": "added",
+    "status": [
+      "예제 장바구니 2개 · 선택은 그대로 유지해요."
+    ]
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "fmt": "HTML",
+    "mobile": {
+      "width": 358,
+      "scroll": 358
+    }
+  }
+]

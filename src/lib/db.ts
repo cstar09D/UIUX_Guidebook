@@ -1,3 +1,4 @@
+import { wave3Seeds } from "./wave3-content";
 import { enhanceLayoutGuide } from "./layout-enhancement-guides";
 import { enhanceWorkflowGuide } from "./workflow-enhancement-guides";
 import { enhanceInputGuide } from "./input-enhancement-guides";
@@ -1356,9 +1357,15 @@ async function publishReviewedDrafts(
 
 /** Explicit second-wave addition. Published snapshots and existing editorial work stay intact. */
 export async function addWaveTwoDrafts(apply = false) {
+  return addRegisteredDrafts(wave2Seeds, apply);
+}
+export async function addWaveThreeDrafts(apply = false) {
+  return addRegisteredDrafts(wave3Seeds, apply);
+}
+async function addRegisteredDrafts(releaseSeeds: Term[], apply: boolean) {
   return transaction(async () => {
     const existing = await drafts();
-    const additions = wave2Seeds.filter((seed) => {
+    const additions = releaseSeeds.filter((seed) => {
       const same = existing.find((term) => term.id === seed.id);
       if (same && same.demoId !== seed.demoId)
         throw new ContentError(`이미 사용 중인 용어 id: ${seed.id}`, 409);
@@ -1395,7 +1402,7 @@ export async function addWaveTwoDrafts(apply = false) {
     const result = {
       applied: false,
       added: terms.map((term) => term.id),
-      skipped: wave2Seeds
+      skipped: releaseSeeds
         .filter((seed) => !terms.some((term) => term.id === seed.id))
         .map((seed) => seed.id),
       categoriesAdded: nextCategories.filter(

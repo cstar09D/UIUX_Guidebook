@@ -10,7 +10,7 @@ let css =
   (await readFile("src/demos/scene.css", "utf8")) +
   "\n" +
   (await readFile("src/demos/select-controls.css", "utf8"));
-const waveCss = await readFile("src/demos/wave2.css", "utf8");
+const waveCss = (await readFile("src/demos/wave2.css", "utf8"))+"\n"+(await readFile("src/demos/wave3.css", "utf8"));
 const sceneModule = await readFile("src/demos/scenes.tsx", "utf8");
 const modules = new Map();
 for (const file of new Set(simulationRegistry.map((demo) => demo.file))) {
@@ -26,6 +26,7 @@ for (const file of new Set(simulationRegistry.map((demo) => demo.file))) {
 }
 for (const file of [
   "src/demos/wave2-runtime.ts",
+  "src/demos/wave3-runtime.ts",
   "src/demos/scenario-core.ts",
 ]) {
   const component = await readFile(file, "utf8");
@@ -151,8 +152,8 @@ function componentSource(name, file) {
     .filter((node) => needed.has(node))
     .map((node) => node.getText(tree))
     .join("\n\n");
-  if (file === "src/demos/wave2.tsx") {
-    const runtime = modules.get("src/demos/wave2-runtime.ts");
+  if (file === "src/demos/wave2.tsx" || file === "src/demos/wave3.tsx") {
+    const runtime = modules.get(file.replace(".tsx","-runtime.ts"));
     const symbols = [...body.matchAll(/\battachWave\w+\b/g)].map(
       (match) => match[0],
     );
@@ -195,7 +196,7 @@ function componentSource(name, file) {
         node.moduleSpecifier.text !== "./share-services.mjs" &&
         node.moduleSpecifier.text !== "./select-controls" &&
         node.moduleSpecifier.text !== "./scenario-core" &&
-        node.moduleSpecifier.text !== "./wave2-runtime",
+        node.moduleSpecifier.text !== "./wave2-runtime" && node.moduleSpecifier.text !== "./wave3-runtime",
     )
     .map((node) => node.getText(tree))
     .join("\n");
