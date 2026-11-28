@@ -1,6 +1,6 @@
 # UI UX 용어 사이트 기획안
 
-3차 첫 12개 구현: [명세](wave3-first12-spec.md), [구현·검수](../wave3-first12-review.md). 공개 125개를 유지하며, 소스 배포 후 신규 12개를 Turso 초안으로 추가합니다. 실무 UI 잔여 36개.
+3차 첫 12개 구현: [명세](wave3-first12-spec.md), [구현·검수](../wave3-first12-review.md). 공개 125개를 유지하며, 소스 배포 후 신규 12개를 Turso 초안으로 추가했습니다. 관리자 전체 137개. 실무 UI 잔여 36개.
 
 2차 구현: [실무 UI 24개 구현·검수 기록](../expansion-wave2-review.md).
 

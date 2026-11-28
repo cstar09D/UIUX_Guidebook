@@ -1,0 +1,122 @@
+[
+  {
+    "id": "dashboard-layout",
+    "status": [
+      "전체 4개 · 완료 2개 · 진행 2개"
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "charts",
+    "status": [
+      "총 60건 · 단위와 기준 기간을 표에서도 확인하세요."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "calendar-view",
+    "status": [
+      "날짜를 누르거나 방향키로 이동한 뒤 Enter로 선택하세요."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "timeline",
+    "status": [
+      "시간 순서대로 진행 경로를 확인하세요. 예정과 완료는 구분합니다."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "comment-thread",
+    "status": [
+      "의견을 쓰거나 댓글의 답글을 눌러 보세요. 외부에 전송하지 않습니다."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "address-search",
+    "status": [
+      "예시 검색어: 서울, 부산, 제주, 가이드로. 주소는 모두 체험용이며 실제 배송에 사용하지 마세요."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "footer",
+    "status": [
+      "서비스 소개 · 링크를 골라도 이 체험 안에서만 내용을 바꿔요."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "contact-form",
+    "status": [
+      "이름·이메일·문의 내용을 작성하세요. 예제 데이터만 처리합니다."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "newsletter-form",
+    "status": [
+      "예: team@example.com · 실제 이메일 등록이나 발송은 하지 않아요."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "chat-thread",
+    "status": [
+      "Enter로 전송 · Shift+Enter로 줄바꿈 · 한글 조합 중 Enter는 전송하지 않아요."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "consent-banner",
+    "status": [
+      "필수 항목은 유지하고 선택 항목은 거부하거나 별도로 선택할 수 있어요."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "status": [
+      "옵션과 수량을 바꾸고 안쪽 문서를 스크롤하세요. 하단 실행 영역은 계속 보입니다."
+    ],
+    "overflow": {
+      "client": 557,
+      "scroll": 557
+    }
+  }
+]

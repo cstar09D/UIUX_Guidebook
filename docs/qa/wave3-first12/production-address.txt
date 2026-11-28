@@ -1,0 +1,66 @@
+- title: "UI Notes — 눈으로 이해하는 UI 사전" [url=https://uiux-guidebook.vercel.app/admin/preview?term=address-search]
+- dialog "Address Search":
+  - banner:
+    - text: "입력과 검색"
+    - heading "Address Search" [level=2]
+    - text: "어드레스 서치·주소를 검색하고 상세 주소 입력"
+    - button "상세 닫기" [ref=e140] [focused]
+  - generic [ref=e141] [scrollable]:
+    - region "UI 직접 체험" [ref=e142]:
+      - button "직접 체험" [ref=e143]
+      - button "동작 살펴보기" [ref=e144]
+      - text: "LIVE"
+      - button "PC" [ref=e145]
+      - button "모바일" [ref=e146]
+      - button "체험 초기화" [ref=e147]
+      - label:
+        - text: "체험 상태"
+        - combobox "시뮬레이션 상태" [ref=e148]: "기본 체험 · 직접 조작"
+      - iframe "address-search React 직접 체험" [ref=e149]:
+        - heading "배송 주소 찾기" [level=2]
+        - text: "체험용 가상 주소입니다. 실제 배송에 사용하지 마세요."
+        - form:
+          - label:
+            - text: "주소 검색"
+            - textbox "주소 검색" [ref=f42e1] [placeholder="예: 서울, 부산, 제주, 가이드로"]
+          - button "검색" [ref=f42e2]
+        - text: "0 / 60자 · 0 byte (UTF-8)"
+        - list
+        - label:
+          - checkbox "조회 실패 모의" [ref=f42e3]
+          - text: "조회 실패 모의"
+        - status: "예시 검색어: 서울, 부산, 제주, 가이드로. 주소는 모두 체험용이며 실제 배송에 사용하지 마세요."
+      - text: "화면 안의 UI를 직접 조작해 보세요.React · TS"
+    - region "용어 설명과 코드" [ref=e150]:
+      - tablist "상세 정보":
+        - tab "사용 가이드" [ref=e151] [selected]
+        - tab "직무별 안내" [ref=e152]
+        - tab "코드" [ref=e153]
+      - tabpanel "사용 가이드":
+        - heading "어떤 UI인가요?" [level=3]
+        - text: "검색한 주소를 고르고 동·호수 같은 상세 정보를 이어 적어요."
+        - heading "이럴 때 사용해요" [level=3]
+        - list:
+          - listitem: "실무에서 추천하는 상황 배송지나 방문 장소처럼 표준 주소를 먼저 찾고 상세 위치를 별도로 받아야 할 때 추천합니다. 검색어만 입력한 상태와 확정 주소를 구분하고 결과 선택을 완료한 뒤 상세 입력으로 이동하세요."
+          - listitem: "사용 조건과 범위 체험 주소는 서울시 예시구·부산시 샘플구·제주시 샘플로의 가상 데이터입니다. 2자 이상 검색하며 서울은 서울의 두 주소에만 일치합니다. 실제 배송·우편번호 검증에는 사용할 수 없습니다."
+        - heading "이럴 땐 다른 UI를 추천해요" [level=3]
+        - list:
+          - listitem:
+            - text: "Combobox 주소 데이터가 작고 같은 입력란에서 자동완성 후보 하나를 고르는 과업이면 검색형 선택 입력을 비교하세요."
+            - link "Combobox 바로가기 추천 목록 입력" [ref=e154]
+          - listitem:
+            - text: "Text Field 검증이 필요 없는 짧은 자유 형식 장소 메모라면 일반 텍스트 입력이 단순합니다."
+            - link "Text Field 바로가기 한 줄 입력란" [ref=e155]
+        - heading "사용 흐름과 처리 방법" [level=3]
+        - list:
+          - listitem: "직접 해 볼 동작 검색 버튼이나 Enter로 조회하고 결과 버튼을 Tab·Enter로 선택합니다. 선택 뒤 상세 주소로 초점을 옮기며 주소를 다시 찾으면 이전 상세 주소를 비워 다른 기본 주소에 잘못 붙이지 않습니다."
+          - listitem: "기기와 입력 방식 주소는 긴 한 줄을 강제로 유지하지 않고 도로명과 지번을 구분해 줄바꿈합니다. 모바일 키보드가 열린 상태에서도 선택 주소와 상세 입력을 연결해서 읽을 수 있어야 합니다."
+          - listitem: "결과와 복구 검색 실패와 검색 결과 없음을 구분합니다. 실패 시 검색어를 유지해 다시 조회하고 결과 없음에서는 서울·부산·제주 같은 예제 검색어를 알려줍니다. 상세 주소가 비어 있으면 적용을 막습니다."
+        - text: "직접 확인해 보세요 서울·부산·제주를 검색해 지역이 섞이지 않는지 확인하세요. 서울 주소를 고르고 상세 주소를 입력한 뒤 적용하고, 다시 찾기로 기본 주소를 바꿔보세요."
+        - heading "실수하기 쉬운 부분" [level=3]
+        - list:
+          - listitem: "동작과 데이터의 기준 검색어·선택 주소 ID·우편번호·도로명·지번·상세 주소를 분리합니다. 실제 연동은 승인된 주소 서비스의 응답과 서버 검증을 사용하며 검색어를 확정 배송지로 저장하지 않습니다."
+          - listitem: "놓치기 쉬운 표시·복구 검색 실패와 검색 결과 없음을 구분합니다. 실패 시 검색어를 유지해 다시 조회하고 결과 없음에서는 서울·부산·제주 같은 예제 검색어를 알려줍니다. 상세 주소가 비어 있으면 적용을 막습니다."
+        - text: "PC · 모바일 마우스 · 키보드 · 터치"
+        - link "공식 문서 확인" [ref=e156]
+    - contentinfo: "UI Notes · 동작 프로토타입 예제 데이터로 동작하며 외부 서비스에 전송하지 않아요."

@@ -1,0 +1,31 @@
+- title: "UI Notes — 눈으로 이해하는 UI 사전" [url=https://uiux-guidebook.vercel.app/admin/preview?term=address-search]
+- region "UI 직접 체험" [ref=e142]:
+  - button "직접 체험" [ref=e143]
+  - button "동작 살펴보기" [ref=e144]
+  - text: "LIVE"
+  - button "PC" [ref=e145]
+  - button "모바일" [ref=e146]
+  - button "체험 초기화" [ref=e147]
+  - label:
+    - text: "체험 상태"
+    - combobox "시뮬레이션 상태" [ref=e148]: "서울 예시 주소 검색"
+  - iframe "address-search HTML 직접 체험" [ref=e168]:
+    - heading "배송 주소 찾기" [level=2]
+    - text: "체험용 가상 주소입니다. 실제 배송에 사용하지 마세요."
+    - form:
+      - label:
+        - text: "주소 검색"
+        - textbox "주소 검색" [ref=f43e1] [placeholder="예: 서울, 부산, 제주, 가이드로"]: "서울"
+      - button "검색" [ref=f43e2]
+    - text: "2 / 60자 · 6 byte (UTF-8)"
+    - list:
+      - listitem:
+        - button "[00001] 서울시 예시구 가이드로 12 지번: 예시동 1-2" [ref=f43e3]
+      - listitem:
+        - button "[00002] 서울시 예시구 디자인길 8 지번: 예시동 3-4" [ref=f43e4]
+    - label:
+      - checkbox "조회 실패 모의" [ref=f43e5]
+      - text: "조회\n          실패 모의"
+    - status: "서울 예시 주소 2개 · Tab으로 이동한 뒤 Enter로 선택하세요."
+  - generic "서울 예시 주소 검색 · 상태와 처리 방법" [ref=e158]
+  - text: "화면 안의 UI를 직접 조작해 보세요.HTML · JS"
