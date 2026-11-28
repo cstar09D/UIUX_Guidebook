@@ -1,3 +1,4 @@
+import {NavBarScene, HeroScene, BentoScene, ListDetailScene, ContentsScene, StickySideScene, HorizontalScene, PricingScene, FeatureScene, CtaScene, GalleryScene, MarqueeScene, MaskScene, ColorScene, AutosaveScene, AuthScene, CodeBlockScene, StatusScene, KanbanScene, TourScene, BackTopScene, OptimisticScene, ScrollProgressScene, TransitionScene} from "./wave2";
 import {
   PanelsScene,
   MegaMenuScene,
@@ -116,6 +117,31 @@ import {
   RadioScene,
 } from "./essentials";
 export const sceneMap = {
+  "navigation-bar": NavBarScene,
+  "hero-section": HeroScene,
+  "bento-grid": BentoScene,
+  "list-detail": ListDetailScene,
+  "table-of-contents": ContentsScene,
+  "sticky-sidebar": StickySideScene,
+  "horizontal-scroll": HorizontalScene,
+  "pricing-table": PricingScene,
+  "feature-section": FeatureScene,
+  "cta-section": CtaScene,
+  "image-gallery": GalleryScene,
+  "marquee": MarqueeScene,
+  "input-mask": MaskScene,
+  "color-picker": ColorScene,
+  "autosave": AutosaveScene,
+  "auth-form": AuthScene,
+  "code-block": CodeBlockScene,
+  "status-indicator": StatusScene,
+  "kanban-board": KanbanScene,
+  "product-tour": TourScene,
+  "back-to-top": BackTopScene,
+  "optimistic-ui": OptimisticScene,
+  "scroll-progress": ScrollProgressScene,
+  "view-transition": TransitionScene,
+
   "split-view": PanelsScene,
   "mega-menu": MegaMenuScene,
   "scroll-reveal": RevealScene,

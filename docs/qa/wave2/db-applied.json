@@ -1,0 +1,40 @@
+{
+  "applied": true,
+  "added": [
+    "navigation-bar",
+    "hero-section",
+    "bento-grid",
+    "list-detail",
+    "table-of-contents",
+    "sticky-sidebar",
+    "horizontal-scroll",
+    "pricing-table",
+    "feature-section",
+    "cta-section",
+    "image-gallery",
+    "marquee",
+    "input-mask",
+    "color-picker",
+    "autosave",
+    "auth-form",
+    "code-block",
+    "status-indicator",
+    "kanban-board",
+    "product-tour",
+    "back-to-top",
+    "optimistic-ui",
+    "scroll-progress",
+    "view-transition"
+  ],
+  "skipped": [],
+  "categoriesAdded": [
+    "페이지 구성과 랜딩"
+  ],
+  "checkpoint": {
+    "id": "catalog-1795873223796-0cde26b4-9809-4f20-bbf9-4c47ca72e4e6",
+    "createdAt": "2026-11-28T13:40:23.796Z",
+    "reason": "catalog"
+  },
+  "publicCount": 101,
+  "totalCount": 125
+}

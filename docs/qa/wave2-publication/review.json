@@ -1,0 +1,154 @@
+{
+  "applied": false,
+  "digest": "f2729c51ab2c3fbe54b3d951688256203b34444cc84c2784724a1e039456a87d",
+  "candidates": [
+    {
+      "id": "navigation-bar",
+      "demoId": "navigation-bar",
+      "english": "Navbar / GNB",
+      "revision": 2
+    },
+    {
+      "id": "hero-section",
+      "demoId": "hero-section",
+      "english": "Hero Section",
+      "revision": 2
+    },
+    {
+      "id": "bento-grid",
+      "demoId": "bento-grid",
+      "english": "Bento Grid",
+      "revision": 2
+    },
+    {
+      "id": "list-detail",
+      "demoId": "list-detail",
+      "english": "List–Detail Layout",
+      "revision": 2
+    },
+    {
+      "id": "table-of-contents",
+      "demoId": "table-of-contents",
+      "english": "Table of Contents",
+      "revision": 2
+    },
+    {
+      "id": "sticky-sidebar",
+      "demoId": "sticky-sidebar",
+      "english": "Sticky Sidebar",
+      "revision": 2
+    },
+    {
+      "id": "horizontal-scroll",
+      "demoId": "horizontal-scroll",
+      "english": "Horizontal Scroll",
+      "revision": 2
+    },
+    {
+      "id": "pricing-table",
+      "demoId": "pricing-table",
+      "english": "Pricing Table",
+      "revision": 2
+    },
+    {
+      "id": "feature-section",
+      "demoId": "feature-section",
+      "english": "Feature Section",
+      "revision": 2
+    },
+    {
+      "id": "cta-section",
+      "demoId": "cta-section",
+      "english": "Call to Action Section",
+      "revision": 2
+    },
+    {
+      "id": "image-gallery",
+      "demoId": "image-gallery",
+      "english": "Image Gallery",
+      "revision": 2
+    },
+    {
+      "id": "marquee",
+      "demoId": "marquee",
+      "english": "Marquee / Logo Slider",
+      "revision": 2
+    },
+    {
+      "id": "input-mask",
+      "demoId": "input-mask",
+      "english": "Input Mask",
+      "revision": 2
+    },
+    {
+      "id": "color-picker",
+      "demoId": "color-picker",
+      "english": "Color Picker",
+      "revision": 2
+    },
+    {
+      "id": "autosave",
+      "demoId": "autosave",
+      "english": "Autosave Indicator",
+      "revision": 2
+    },
+    {
+      "id": "auth-form",
+      "demoId": "auth-form",
+      "english": "Login / Sign-up Form",
+      "revision": 2
+    },
+    {
+      "id": "code-block",
+      "demoId": "code-block",
+      "english": "Code Block + Copy",
+      "revision": 2
+    },
+    {
+      "id": "status-indicator",
+      "demoId": "status-indicator",
+      "english": "Status Indicator",
+      "revision": 2
+    },
+    {
+      "id": "kanban-board",
+      "demoId": "kanban-board",
+      "english": "Kanban Board",
+      "revision": 2
+    },
+    {
+      "id": "product-tour",
+      "demoId": "product-tour",
+      "english": "Coachmark / Product Tour",
+      "revision": 2
+    },
+    {
+      "id": "back-to-top",
+      "demoId": "back-to-top",
+      "english": "Back to Top",
+      "revision": 2
+    },
+    {
+      "id": "optimistic-ui",
+      "demoId": "optimistic-ui",
+      "english": "Optimistic UI",
+      "revision": 2
+    },
+    {
+      "id": "scroll-progress",
+      "demoId": "scroll-progress",
+      "english": "Scroll Progress",
+      "revision": 2
+    },
+    {
+      "id": "view-transition",
+      "demoId": "view-transition",
+      "english": "View Transition",
+      "revision": 2
+    }
+  ],
+  "skipped": [],
+  "publicBefore": 101,
+  "publicAfter": 101,
+  "checkpoint": null
+}

@@ -26,7 +26,7 @@ const { render, detailedGuides } = await import(
 );
 rmSync(directory, { recursive: true, force: true });
 
-test("101개 시뮬레이션의 기존 상태를 공통 체험 화면에서 손실 없이 렌더링한다", () => {
+test("125개 시뮬레이션의 기존 상태를 공통 체험 화면에서 손실 없이 렌더링한다", () => {
   for (const [id, guide] of Object.entries(detailedGuides)) {
     for (const example of guide.examples) {
       const html = render(id, example);

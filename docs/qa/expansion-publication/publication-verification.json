@@ -1,0 +1,33 @@
+{
+  "publicBefore": 77,
+  "publicAfter": 101,
+  "existingPreserved": true,
+  "newIds": [
+    "badge",
+    "chip-tag",
+    "avatar",
+    "command-palette",
+    "context-menu",
+    "split-button",
+    "password-field",
+    "otp-input",
+    "multi-select",
+    "number-stepper",
+    "time-picker",
+    "rating",
+    "notification-center",
+    "hover-card",
+    "inline-edit",
+    "infinite-scroll",
+    "swipe-actions",
+    "pull-to-refresh",
+    "split-view",
+    "mega-menu",
+    "scroll-reveal",
+    "stagger-animation",
+    "scroll-snap",
+    "parallax-scroll"
+  ],
+  "runtimePaths": 48,
+  "badge": "99+"
+}

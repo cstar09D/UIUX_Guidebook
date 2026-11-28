@@ -1,6 +1,7 @@
 import { enhanceLayoutGuide } from "./layout-enhancement-guides";
 import { enhanceWorkflowGuide } from "./workflow-enhancement-guides";
 import { enhanceInputGuide } from "./input-enhancement-guides";
+import { wave2Seeds } from "./wave2-content";
 import { expansionSeeds } from "./expansion-content";
 import { upgradeGuide } from "./guide-upgrade";
 import { upgradeHotspotGuide } from "./hotspot-guide";
@@ -1249,6 +1250,164 @@ export async function addLayoutEnhancementDrafts(apply = false) {
         ),
         "save",
       );
+    return { ...result, applied: true };
+  });
+}
+
+/** Publish only reviewed additions; existing published copies are never republished. */
+export async function publishExpansionDrafts(
+  options: { apply?: boolean; reviewedDigest?: string } = {},
+) {
+  return publishReviewedDrafts(expansionSeeds, options);
+}
+export async function publishWaveTwoDrafts(
+  options: { apply?: boolean; reviewedDigest?: string } = {},
+) {
+  return publishReviewedDrafts(wave2Seeds, options);
+}
+async function publishReviewedDrafts(
+  releaseSeeds: Term[],
+  options: { apply?: boolean; reviewedDigest?: string },
+) {
+  return transaction(async () => {
+    const existing = await drafts();
+    const visible = await listTerms();
+    const taxonomy = await getTaxonomy();
+    const candidates: Content[] = [];
+    const skipped: string[] = [];
+    for (const seed of releaseSeeds) {
+      const term = existing.find((item) => item.id === seed.id);
+      if (!term || term.demoId !== seed.demoId)
+        throw new ContentError(`등록된 초안을 확인하세요: ${seed.id}`, 409);
+      if (await published(term.id)) {
+        skipped.push(term.id);
+        continue;
+      }
+      if (term.hidden || term.deleted)
+        throw new ContentError(
+          `숨김·휴지통 초안은 게시하지 않습니다: ${term.id}`,
+          409,
+        );
+      const validated = validateContent(term, taxonomy);
+      const issues = publicationIssues(validated);
+      if (issues.length)
+        throw new ContentError(`${term.id}: ${issues.join(", ")}`, 422);
+      candidates.push(validated);
+    }
+    const available = new Set(
+      [...visible, ...candidates].map((term) => term.demoId),
+    );
+    for (const term of candidates) {
+      for (const alternative of term.guide.alternatives) {
+        if (
+          alternative.targetDemoId &&
+          !available.has(alternative.targetDemoId)
+        )
+          throw new ContentError(
+            `${term.id}: 공개할 수 없는 대안 ${alternative.targetDemoId}`,
+            422,
+          );
+      }
+    }
+    const digest = createHash("sha256")
+      .update(
+        JSON.stringify({
+          releaseIds: releaseSeeds.map((seed) => seed.id),
+          taxonomy,
+          candidates,
+        }),
+      )
+      .digest("hex");
+    const result = {
+      applied: false,
+      digest,
+      candidates: candidates.map((term) => ({
+        id: term.id,
+        demoId: term.demoId,
+        english: term.english,
+        revision: term.revision,
+      })),
+      skipped,
+      publicBefore: visible.length,
+      publicAfter: visible.length,
+      checkpoint: null as Checkpoint | null,
+    };
+    if (!options.apply || !candidates.length) return result;
+    if (options.reviewedDigest !== digest)
+      throw new ContentError(
+        "검토 이후 초안 또는 분류가 변경됐습니다. 다시 검토하세요.",
+        409,
+      );
+    result.checkpoint = await checkpointFile(await exportBackup(), "catalog");
+    for (const term of candidates) await saveContent(term, "publish");
+    const after = await listTerms();
+    if (
+      after.length !== visible.length + candidates.length ||
+      visible.some(
+        (old) =>
+          JSON.stringify(old) !==
+          JSON.stringify(after.find((item) => item.id === old.id)),
+      )
+    )
+      throw new ContentError("기존 게시본 보존 검증에 실패했습니다.", 409);
+    return { ...result, applied: true, publicAfter: after.length };
+  });
+}
+
+/** Explicit second-wave addition. Published snapshots and existing editorial work stay intact. */
+export async function addWaveTwoDrafts(apply = false) {
+  return transaction(async () => {
+    const existing = await drafts();
+    const additions = wave2Seeds.filter((seed) => {
+      const same = existing.find((term) => term.id === seed.id);
+      if (same && same.demoId !== seed.demoId)
+        throw new ContentError(`이미 사용 중인 용어 id: ${seed.id}`, 409);
+      if (!same && existing.some((term) => term.demoId === seed.demoId))
+        throw new ContentError(
+          `다른 용어에 연결된 시뮬레이션: ${seed.demoId}`,
+          409,
+        );
+      return !same;
+    });
+    const previous = await getTaxonomy();
+    const nextCategories = [
+      ...new Set([
+        ...previous.categories,
+        ...additions.map((term) => term.category),
+      ]),
+    ];
+    const taxonomy = {
+      ...previous,
+      categories: nextCategories,
+      revision:
+        previous.revision +
+        (nextCategories.length !== previous.categories.length ? 1 : 0),
+    };
+    let order = Math.max(-1, ...existing.map((term) => term.order)) + 1;
+    const terms = additions.map((seed) =>
+      validateContent(normalizeLegacy({ ...seed, order: order++ }), taxonomy),
+    );
+    for (const term of terms) {
+      const issues = publicationIssues(term);
+      if (issues.length)
+        throw new ContentError(`${term.id}: ${issues.join(", ")}`, 422);
+    }
+    const result = {
+      applied: false,
+      added: terms.map((term) => term.id),
+      skipped: wave2Seeds
+        .filter((seed) => !terms.some((term) => term.id === seed.id))
+        .map((seed) => seed.id),
+      categoriesAdded: nextCategories.filter(
+        (name) => !previous.categories.includes(name),
+      ),
+      checkpoint: null as Checkpoint | null,
+    };
+    if (!apply || !terms.length) return result;
+    result.checkpoint = await checkpointFile(await exportBackup(), "catalog");
+    if (taxonomy.revision !== previous.revision)
+      await setSetting("taxonomy", taxonomy);
+    for (const term of terms) await put(term, "catalog");
     return { ...result, applied: true };
   });
 }

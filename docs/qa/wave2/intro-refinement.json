@@ -1,0 +1,29 @@
+{
+  "changed": [
+    "navigation-bar",
+    "hero-section",
+    "bento-grid",
+    "list-detail",
+    "table-of-contents",
+    "sticky-sidebar",
+    "horizontal-scroll",
+    "pricing-table",
+    "feature-section",
+    "cta-section",
+    "image-gallery",
+    "marquee",
+    "input-mask",
+    "color-picker",
+    "autosave",
+    "auth-form",
+    "code-block",
+    "status-indicator",
+    "kanban-board",
+    "product-tour",
+    "back-to-top",
+    "optimistic-ui",
+    "scroll-progress",
+    "view-transition"
+  ],
+  "publicCount": 101
+}

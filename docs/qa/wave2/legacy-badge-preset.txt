@@ -1,0 +1,24 @@
+- title: "UI Notes — 눈으로 이해하는 UI 사전" [url=http://127.0.0.1:3000/admin/preview?term=badge]
+- region "UI 직접 체험" [ref=e1]:
+  - button "직접 체험" [ref=e2]
+  - button "동작 살펴보기" [ref=e3]
+  - text: "LIVE"
+  - button "PC" [ref=e4]
+  - button "모바일" [ref=e5]
+  - button "체험 초기화" [ref=e6]
+  - label:
+    - text: "체험 상태"
+    - combobox "시뮬레이션 상태" [ref=e7] [focused]: "99+ 표시"
+  - iframe "badge React 직접 체험" [ref=e8]:
+    - heading "숫자로 알려주는 알림" [level=2]
+    - button "알림 137개 확인" [ref=f1e1]: "99+"
+    - text: "내 알림 알림 버튼 옆에서 미확인 개수를 확인해요."
+    - button "알림 추가" [ref=f1e2]
+    - button "1개 읽기" [ref=f1e3]
+    - button "모두 읽기" [ref=f1e4]
+    - label:
+      - checkbox "0개도 표시" [ref=f1e5]
+      - text: "0개도 표시"
+    - status: "미확인 알림 137개 · 화면에는 99+로 표시해요."
+  - generic "99+ 표시 · 상태와 처리 방법" [ref=e16]
+  - text: "화면 안의 UI를 직접 조작해 보세요.React · TS"

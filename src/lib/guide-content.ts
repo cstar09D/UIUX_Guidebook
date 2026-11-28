@@ -1,3 +1,4 @@
+import { wave2Guides } from "./wave2-content";
 import { expansionGuides } from "./expansion-content";
 import { advancedGuides } from "./advanced-guides";
 import { effectGuides } from "./effect-guides";
@@ -58,6 +59,7 @@ export const detailedGuides: Record<DemoId, DetailedGuide> = {
   ...effectGuides,
   ...backgroundGuides,
   ...expansionGuides,
+  ...wave2Guides,
   "date-range-picker": rangeGuide,
   modal: {
     introduction:

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "time-picker",
+    "revision": 3,
+    "summary": "시간과 분을 골라 예약 가능한 시각을 정해요."
+  },
+  {
+    "id": "rating",
+    "revision": 3,
+    "summary": "별점으로 만족도를 평가하고 평균 평점을 확인해요."
+  }
+]

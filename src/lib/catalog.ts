@@ -1,3 +1,4 @@
+import { wave2Seeds } from "./wave2-content";
 import { expansionSeeds } from "./expansion-content";
 import { advancedSeeds } from "./advanced-seeds";
 import { effectSeeds } from "./effect-seeds";
@@ -266,6 +267,7 @@ export const seeds: Term[] = [
   ...backgroundSeeds,
   ...expansionSeeds,
 ];
+export const availableSeeds: Term[] = [...seeds, ...wave2Seeds];
 // Executable metadata has one source of truth in the developer registry.
 export type Guide = {
   steps: readonly string[];

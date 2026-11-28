@@ -1,0 +1,154 @@
+{
+  "applied": false,
+  "digest": "0d355de4608ea6487aa8f2c3670549c2521162342510b8660a32cffc39b68649",
+  "candidates": [
+    {
+      "id": "badge",
+      "demoId": "badge",
+      "english": "Badge",
+      "revision": 2
+    },
+    {
+      "id": "chip-tag",
+      "demoId": "chip-tag",
+      "english": "Chip / Tag",
+      "revision": 2
+    },
+    {
+      "id": "avatar",
+      "demoId": "avatar",
+      "english": "Avatar",
+      "revision": 2
+    },
+    {
+      "id": "command-palette",
+      "demoId": "command-palette",
+      "english": "Command Palette",
+      "revision": 2
+    },
+    {
+      "id": "context-menu",
+      "demoId": "context-menu",
+      "english": "Context Menu",
+      "revision": 3
+    },
+    {
+      "id": "split-button",
+      "demoId": "split-button",
+      "english": "Split Button",
+      "revision": 2
+    },
+    {
+      "id": "password-field",
+      "demoId": "password-field",
+      "english": "Password Field",
+      "revision": 1
+    },
+    {
+      "id": "otp-input",
+      "demoId": "otp-input",
+      "english": "OTP / PIN Input",
+      "revision": 1
+    },
+    {
+      "id": "multi-select",
+      "demoId": "multi-select",
+      "english": "Multi-select / Tag Input",
+      "revision": 1
+    },
+    {
+      "id": "number-stepper",
+      "demoId": "number-stepper",
+      "english": "Number Stepper / Spinbutton",
+      "revision": 1
+    },
+    {
+      "id": "time-picker",
+      "demoId": "time-picker",
+      "english": "Time Picker",
+      "revision": 1
+    },
+    {
+      "id": "rating",
+      "demoId": "rating",
+      "english": "Rating",
+      "revision": 1
+    },
+    {
+      "id": "notification-center",
+      "demoId": "notification-center",
+      "english": "Notification Center",
+      "revision": 2
+    },
+    {
+      "id": "hover-card",
+      "demoId": "hover-card",
+      "english": "Hover Card",
+      "revision": 2
+    },
+    {
+      "id": "inline-edit",
+      "demoId": "inline-edit",
+      "english": "Inline Edit",
+      "revision": 2
+    },
+    {
+      "id": "infinite-scroll",
+      "demoId": "infinite-scroll",
+      "english": "Infinite Scroll",
+      "revision": 2
+    },
+    {
+      "id": "swipe-actions",
+      "demoId": "swipe-actions",
+      "english": "Swipe Actions",
+      "revision": 2
+    },
+    {
+      "id": "pull-to-refresh",
+      "demoId": "pull-to-refresh",
+      "english": "Pull to Refresh",
+      "revision": 2
+    },
+    {
+      "id": "split-view",
+      "demoId": "split-view",
+      "english": "Split View / Resizable Panels",
+      "revision": 1
+    },
+    {
+      "id": "mega-menu",
+      "demoId": "mega-menu",
+      "english": "Mega Menu",
+      "revision": 1
+    },
+    {
+      "id": "scroll-reveal",
+      "demoId": "scroll-reveal",
+      "english": "Scroll Reveal",
+      "revision": 1
+    },
+    {
+      "id": "stagger-animation",
+      "demoId": "stagger-animation",
+      "english": "Stagger Animation",
+      "revision": 1
+    },
+    {
+      "id": "scroll-snap",
+      "demoId": "scroll-snap",
+      "english": "Scroll Snap",
+      "revision": 1
+    },
+    {
+      "id": "parallax-scroll",
+      "demoId": "parallax-scroll",
+      "english": "Parallax Scrolling",
+      "revision": 1
+    }
+  ],
+  "skipped": [],
+  "publicBefore": 77,
+  "publicAfter": 77,
+  "checkpoint": null
+}

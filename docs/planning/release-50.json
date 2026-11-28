@@ -857,6 +857,126 @@
       "candidateId": "parallax-scroll",
       "demoId": "parallax-scroll",
       "implemented": true
+    },
+    {
+      "candidateId": "navigation-bar",
+      "demoId": "navigation-bar",
+      "implemented": true
+    },
+    {
+      "candidateId": "hero-section",
+      "demoId": "hero-section",
+      "implemented": true
+    },
+    {
+      "candidateId": "bento-grid",
+      "demoId": "bento-grid",
+      "implemented": true
+    },
+    {
+      "candidateId": "list-detail",
+      "demoId": "list-detail",
+      "implemented": true
+    },
+    {
+      "candidateId": "table-of-contents",
+      "demoId": "table-of-contents",
+      "implemented": true
+    },
+    {
+      "candidateId": "sticky-sidebar",
+      "demoId": "sticky-sidebar",
+      "implemented": true
+    },
+    {
+      "candidateId": "horizontal-scroll",
+      "demoId": "horizontal-scroll",
+      "implemented": true
+    },
+    {
+      "candidateId": "pricing-table",
+      "demoId": "pricing-table",
+      "implemented": true
+    },
+    {
+      "candidateId": "feature-section",
+      "demoId": "feature-section",
+      "implemented": true
+    },
+    {
+      "candidateId": "cta-section",
+      "demoId": "cta-section",
+      "implemented": true
+    },
+    {
+      "candidateId": "image-gallery",
+      "demoId": "image-gallery",
+      "implemented": true
+    },
+    {
+      "candidateId": "marquee",
+      "demoId": "marquee",
+      "implemented": true
+    },
+    {
+      "candidateId": "input-mask",
+      "demoId": "input-mask",
+      "implemented": true
+    },
+    {
+      "candidateId": "color-picker",
+      "demoId": "color-picker",
+      "implemented": true
+    },
+    {
+      "candidateId": "autosave",
+      "demoId": "autosave",
+      "implemented": true
+    },
+    {
+      "candidateId": "auth-form",
+      "demoId": "auth-form",
+      "implemented": true
+    },
+    {
+      "candidateId": "code-block",
+      "demoId": "code-block",
+      "implemented": true
+    },
+    {
+      "candidateId": "status-indicator",
+      "demoId": "status-indicator",
+      "implemented": true
+    },
+    {
+      "candidateId": "kanban-board",
+      "demoId": "kanban-board",
+      "implemented": true
+    },
+    {
+      "candidateId": "product-tour",
+      "demoId": "product-tour",
+      "implemented": true
+    },
+    {
+      "candidateId": "back-to-top",
+      "demoId": "back-to-top",
+      "implemented": true
+    },
+    {
+      "candidateId": "optimistic-ui",
+      "demoId": "optimistic-ui",
+      "implemented": true
+    },
+    {
+      "candidateId": "scroll-progress",
+      "demoId": "scroll-progress",
+      "implemented": true
+    },
+    {
+      "candidateId": "view-transition",
+      "demoId": "view-transition",
+      "implemented": true
     }
   ]
 }

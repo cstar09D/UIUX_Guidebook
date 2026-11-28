@@ -1,0 +1,151 @@
+[
+  {
+    "id": "autosave",
+    "fmt": "React",
+    "failedValue": "실패해도 보존할 최신 원고",
+    "status": [
+      "입력한 내용은 그대로 있어요. 실패 모의를 해제하고 다시 저장하세요."
+    ]
+  },
+  {
+    "id": "autosave",
+    "fmt": "React",
+    "recovered": [
+      "저장됨"
+    ]
+  },
+  {
+    "id": "autosave",
+    "fmt": "HTML",
+    "failedValue": "실패해도 보존할 최신 원고",
+    "status": [
+      "입력한 내용은 그대로 있어요. 실패 모의를 해제하고 다시 저장하세요."
+    ]
+  },
+  {
+    "id": "autosave",
+    "fmt": "HTML",
+    "recovered": [
+      "저장됨"
+    ]
+  },
+  {
+    "id": "kanban-board",
+    "fmt": "React",
+    "dragDestination": "done"
+  },
+  {
+    "id": "kanban-board",
+    "fmt": "React",
+    "rollback": "done"
+  },
+  {
+    "id": "kanban-board",
+    "fmt": "HTML",
+    "ghost": 1
+  },
+  {
+    "id": "kanban-board",
+    "fmt": "HTML",
+    "destination": "done"
+  },
+  {
+    "id": "kanban-board",
+    "fmt": "HTML",
+    "rollback": "done"
+  },
+  {
+    "id": "optimistic-ui",
+    "fmt": "React",
+    "immediate": [
+      "13"
+    ]
+  },
+  {
+    "id": "optimistic-ui",
+    "fmt": "React",
+    "restored": [
+      "12"
+    ],
+    "pressed": "false"
+  },
+  {
+    "id": "optimistic-ui",
+    "fmt": "HTML",
+    "immediate": [
+      "13"
+    ]
+  },
+  {
+    "id": "optimistic-ui",
+    "fmt": "HTML",
+    "restored": [
+      "12"
+    ],
+    "pressed": "false"
+  },
+  {
+    "id": "code-block",
+    "copy": [
+      "코드를 복사했어요. 버튼은 잠시 후 기본 모양으로 돌아와요."
+    ]
+  },
+  {
+    "id": "code-block",
+    "afterFeedback": [
+      "코드 복사"
+    ]
+  },
+  {
+    "id": "product-tour",
+    "fmt": "React",
+    "closed": "",
+    "focus": true
+  },
+  {
+    "id": "image-gallery",
+    "fmt": "React",
+    "closed": null,
+    "selected": [
+      "2 / 3 · 따뜻한 모래 풍경"
+    ]
+  },
+  {
+    "id": "product-tour",
+    "fmt": "HTML",
+    "closed": "",
+    "focus": true
+  },
+  {
+    "id": "image-gallery",
+    "fmt": "HTML",
+    "closed": null,
+    "selected": [
+      "2 / 3 · 따뜻한 모래 풍경"
+    ]
+  },
+  {
+    "id": "view-transition-final",
+    "fmt": "React",
+    "returned": null
+  },
+  {
+    "id": "view-transition-final",
+    "fmt": "HTML",
+    "returned": null
+  },
+  {
+    "id": "code-block",
+    "fmt": "HTML",
+    "copied": [
+      "코드를 복사했어요. 버튼은 잠시 후 기본 모양으로 돌아와요."
+    ]
+  },
+  {
+    "id": "mobile-page",
+    "viewport": {
+      "width": 390,
+      "scroll": 390
+    }
+  }
+]

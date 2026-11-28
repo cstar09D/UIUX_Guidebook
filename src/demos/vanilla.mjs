@@ -1,3 +1,4 @@
+import {wave2Markup,wave2Script} from "./wave2-vanilla.mjs";
 import { readFileSync } from "node:fs";
 import ts from "typescript";
 const selectEnhancerSource = ts.transpileModule(
@@ -511,6 +512,7 @@ Object.assign(
   markup,
   essentialMarkup,
   expansionMarkup,
+  wave2Markup,
   foundationMarkup,
   patternMarkup,
   advancedMarkup,
@@ -521,6 +523,7 @@ Object.assign(
   script,
   essentialScript,
   expansionScript,
+  wave2Script,
   foundationScript,
   patternScript,
   advancedScript,

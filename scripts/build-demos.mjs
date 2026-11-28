@@ -6,10 +6,11 @@ import { format } from "prettier";
 import { simulationRegistry } from "../src/demos/registry.ts";
 import { markup, script, vanillaDocument } from "../src/demos/vanilla.mjs";
 
-const css =
+let css =
   (await readFile("src/demos/scene.css", "utf8")) +
   "\n" +
   (await readFile("src/demos/select-controls.css", "utf8"));
+const waveCss = await readFile("src/demos/wave2.css", "utf8");
 const sceneModule = await readFile("src/demos/scenes.tsx", "utf8");
 const modules = new Map();
 for (const file of new Set(simulationRegistry.map((demo) => demo.file))) {
@@ -22,6 +23,22 @@ for (const file of new Set(simulationRegistry.map((demo) => demo.file))) {
     ts.ScriptKind.TSX,
   );
   modules.set(file, { component, tree });
+}
+for (const file of [
+  "src/demos/wave2-runtime.ts",
+  "src/demos/scenario-core.ts",
+]) {
+  const component = await readFile(file, "utf8");
+  modules.set(file, {
+    component,
+    tree: ts.createSourceFile(
+      file,
+      component,
+      ts.ScriptTarget.Latest,
+      true,
+      ts.ScriptKind.TS,
+    ),
+  });
 }
 const names = Object.fromEntries(
   simulationRegistry.map((demo) => [demo.id, demo.component]),
@@ -130,17 +147,55 @@ function componentSource(name, file) {
   if (!declarations.has(name))
     throw Error(`${file}: ${name} 함수를 찾을 수 없습니다.`);
   include(name);
-  const body = tree.statements
+  let body = tree.statements
     .filter((node) => needed.has(node))
     .map((node) => node.getText(tree))
     .join("\n\n");
+  if (file === "src/demos/wave2.tsx") {
+    const runtime = modules.get("src/demos/wave2-runtime.ts");
+    const symbols = [...body.matchAll(/\battachWave\w+\b/g)].map(
+      (match) => match[0],
+    );
+    const unique = [...new Set(symbols)];
+    // Extract only the current UI's runtime, keeping code examples standalone.
+    const declarations = new Map();
+    for (const node of runtime.tree.statements) {
+      if (node.name) declarations.set(node.name.text, node);
+      if (ts.isVariableStatement(node))
+        for (const d of node.declarationList.declarations)
+          if (ts.isIdentifier(d.name)) declarations.set(d.name.text, node);
+    }
+    const needed = new Set();
+    function add(symbol) {
+      const node = declarations.get(symbol);
+      if (!node || needed.has(node)) return;
+      needed.add(node);
+      const visit = (child) => {
+        if (ts.isIdentifier(child)) add(child.text);
+        ts.forEachChild(child, visit);
+      };
+      visit(node);
+    }
+    unique.forEach(add);
+    body =
+      runtime.tree.statements
+        .filter((node) => needed.has(node))
+        .map((node) => node.getText(runtime.tree))
+        .join("\n") +
+      "\n" +
+      body;
+  }
+  if (body.includes("createScenarioController"))
+    body = modules.get("src/demos/scenario-core.ts").component + "\n" + body;
   const imports = tree.statements
     .filter(
       (node) =>
         ts.isImportDeclaration(node) &&
         !node.moduleSpecifier.text.startsWith("./input-metrics") &&
         node.moduleSpecifier.text !== "./share-services.mjs" &&
-        node.moduleSpecifier.text !== "./select-controls",
+        node.moduleSpecifier.text !== "./select-controls" &&
+        node.moduleSpecifier.text !== "./scenario-core" &&
+        node.moduleSpecifier.text !== "./wave2-runtime",
     )
     .map((node) => node.getText(tree))
     .join("\n");
@@ -158,6 +213,7 @@ function componentSource(name, file) {
     body
   );
 }
+css += "\n" + waveCss;
 function componentCss(source) {
   // Include shared rules and states used by this UI, excluding other UI classes.
   const words = new Set(source.match(/[A-Za-z_][\w-]*/g));

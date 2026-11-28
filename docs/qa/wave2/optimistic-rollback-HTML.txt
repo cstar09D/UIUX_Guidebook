@@ -1,0 +1,25 @@
+- title: "UI Notes — 눈으로 이해하는 UI 사전" [url=http://127.0.0.1:3000/admin/preview?term=optimistic-ui]
+- region "UI 직접 체험" [ref=e1]:
+  - button "직접 체험" [ref=e2]
+  - button "동작 살펴보기" [ref=e3]
+  - text: "LIVE"
+  - button "PC" [ref=e4]
+  - button "모바일" [ref=e5]
+  - button "체험 초기화" [ref=e6]
+  - label:
+    - text: "체험 상태"
+    - combobox "시뮬레이션 상태" [ref=e7]: "실패 또는 취소로 복구한 상태"
+  - iframe "optimistic-ui HTML 직접 체험" [ref=e8] [focused]:
+    - heading "바로 반영하고 응답 확인하기" [level=2]
+    - article:
+      - text: "UI PATTERNS"
+      - heading "복구 가능한 작업 설계" [level=3]
+      - text: "관심 노트로 저장하면 응답 전 먼저 선택을 반영해요."
+      - button "관심 노트로 저장 12" [ref=f1e1]
+    - label:
+      - checkbox "저장 실패 모의" [ref=f1e2] [checked]
+      - text: "저장 실패\n            모의"
+    - button "다시 저장" [ref=f1e4]
+    - status: "저장하지 못해 바로 전 선택과 개수로 되돌렸어요."
+  - generic "실패 또는 취소로 복구한 상태 · 상태와 처리 방법" [ref=e10]
+  - text: "화면 안의 UI를 직접 조작해 보세요.HTML · JS"

@@ -9,7 +9,7 @@ const directory = mkdtempSync(path.join(tmpdir(), "ui-notes-catalog-"));
 const code = buildSync({
   stdin: {
     contents:
-      "export {seeds,DEMO_IDS} from './src/lib/catalog'; export {normalizeLegacy,validateContent,publicationIssues} from './src/lib/content';",
+      "export {seeds,availableSeeds,DEMO_IDS} from './src/lib/catalog'; export {normalizeLegacy,validateContent,publicationIssues} from './src/lib/content';",
     resolveDir: process.cwd(),
   },
   bundle: true,
@@ -18,21 +18,27 @@ const code = buildSync({
   write: false,
 }).outputFiles[0].text;
 writeFileSync(path.join(directory, "catalog.mjs"), code);
-const { seeds, DEMO_IDS, normalizeLegacy, validateContent, publicationIssues } =
-  await import(pathToFileURL(path.join(directory, "catalog.mjs")).href);
+const {
+  seeds,
+  availableSeeds,
+  DEMO_IDS,
+  normalizeLegacy,
+  validateContent,
+  publicationIssues,
+} = await import(pathToFileURL(path.join(directory, "catalog.mjs")).href);
 rmSync(directory, { recursive: true, force: true });
-test("등록된 101개 UI는 명칭·검색어·전체 가이드·두 코드 형식을 갖춘다", () => {
+test("등록된 125개 UI는 명칭·검색어·전체 가이드·두 코드 형식을 갖춘다", () => {
   assert.equal(seeds.length, 101);
-  assert.equal(new Set(DEMO_IDS).size, 101);
+  assert.equal(new Set(DEMO_IDS).size, 125);
   const sources = JSON.parse(
     readFileSync("src/generated/sources.json", "utf8"),
   );
   const taxonomy = {
     revision: 1,
-    categories: [...new Set(seeds.map((s) => s.category))],
+    categories: [...new Set(availableSeeds.map((s) => s.category))],
     tags: [],
   };
-  for (const seed of seeds) {
+  for (const seed of availableSeeds) {
     const content = validateContent(normalizeLegacy(seed), taxonomy);
     assert.deepEqual(publicationIssues(content), [], seed.id);
     assert.ok(

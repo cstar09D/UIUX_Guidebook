@@ -1,0 +1,14 @@
+{
+  "stateChecks": 200,
+  "mobileChecks": 48,
+  "mobileOverflows": [],
+  "publicApi": {
+    "status": 200,
+    "count": 101
+  },
+  "unauthenticatedAdminApi": 401,
+  "registered": 125,
+  "newDrafts": 24,
+  "tests": 98,
+  "build": "pass"
+}

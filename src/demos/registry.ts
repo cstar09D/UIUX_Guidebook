@@ -1,3 +1,4 @@
+import { wave2Registry } from "./wave2-registry.mjs";
 import { expansionRegistry } from "./expansion-registry.mjs";
 export const backgroundRegistry = [
   {
@@ -867,5 +868,6 @@ export const simulationRegistry = [
   ...effectRegistry,
   ...backgroundRegistry,
   ...expansionRegistry,
+  ...wave2Registry,
 ] as const;
 export type SimulationId = (typeof simulationRegistry)[number]["id"];

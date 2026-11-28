@@ -63,7 +63,7 @@ export const inputExpansionDefinitions = [
     aliases: ["시간 피커", "예약 시간 입력", "Time Slot Picker"],
     keywords: ["시 분 선택", "예약 가능한 시간", "시간 목록"],
     component: "TimeScene",
-    summary: "시각 선택기을 직접 조작하며 입력·오류·복구를 비교해요.",
+    summary: "시간과 분을 골라 예약 가능한 시각을 정해요.",
     source:
       "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/time",
   },
@@ -76,7 +76,7 @@ export const inputExpansionDefinitions = [
     aliases: ["Star Rating", "별점", "평가 점수"],
     keywords: ["별 다섯 개", "별점 선택", "평점 표시"],
     component: "RatingScene",
-    summary: "별점 입력과 평점 표시을 직접 조작하며 입력·오류·복구를 비교해요.",
+    summary: "별점으로 만족도를 평가하고 평균 평점을 확인해요.",
     source: "https://www.w3.org/WAI/ARIA/apg/patterns/radio/",
   },
 ] as const;

@@ -57,14 +57,14 @@ function Experience({
   const explanationOnly = !!example && !isLiveScenario(id, example.id);
   const selectedKey = example?.id || null;
   selectedRef.current = selectedKey;
-  const sendScenario = () => {
+  const sendScenario = (value: string | null = selectedRef.current) => {
     if (!nonce) return;
     frame.current?.contentWindow?.postMessage(
       {
         nonce,
         id,
         command: "scenario",
-        value: selectedRef.current || "default",
+        value: value || "default",
       },
       "*",
     );
@@ -122,9 +122,11 @@ function Experience({
     window.addEventListener("message", receive);
     return () => window.removeEventListener("message", receive);
   }, [id, format, nonce]);
-  useEffect(() => {
-    if (live && ready.current) sendScenario();
-  }, [live, selectedKey]);
+  const chooseScenario = (value: string | null) => {
+    selectedRef.current = value;
+    setSelected(value);
+    if (live && ready.current) sendScenario(value);
+  };
   return (
     <div className="simulation-experience">
       {examples.length > 0 && (
@@ -134,7 +136,7 @@ function Experience({
             aria-label="시뮬레이션 상태"
             aria-controls={panelId}
             value={example?.id || ""}
-            onChange={(event) => setSelected(event.target.value || null)}
+            onChange={(event) => chooseScenario(event.target.value || null)}
           >
             <option value="">기본 체험 · 직접 조작</option>
             {examples.map((item, index) => (
@@ -164,6 +166,7 @@ function Experience({
               title={`${id} ${format === "html" ? "HTML" : "React"} 직접 체험`}
               srcDoc={srcDoc}
               sandbox="allow-scripts allow-forms"
+              allow={id === "code-block" ? "clipboard-write *" : undefined}
             />
           ) : (
             <p className="simulation-loading" role="status">
@@ -188,7 +191,7 @@ function Experience({
                   <button
                     type="button"
                     className="simulation-return"
-                    onClick={() => setSelected(null)}
+                    onClick={() => chooseScenario(null)}
                   >
                     기본 체험으로 돌아가기
                   </button>

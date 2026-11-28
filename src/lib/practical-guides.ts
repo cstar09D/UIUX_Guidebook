@@ -1,3 +1,4 @@
+import { wave2Guides } from "./wave2-content";
 import { expansionGuides } from "./expansion-content";
 import { advancedAdvice } from "./advanced-guides";
 import { effectAdvice } from "./effect-guides";
@@ -23,6 +24,7 @@ export const practicalGuides: Record<DemoId, Advice> = {
   ...effectAdvice,
   ...backgroundAdvice,
   ...expansionGuides,
+  ...wave2Guides,
   modal: advice(
     [
       [

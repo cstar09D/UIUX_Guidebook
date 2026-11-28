@@ -1,6 +1,8 @@
+import { wave2States } from "./wave2-registry.mjs";
 /** Developer-owned state keys. Stored labels never become executable commands. */
 /** @type {Record<string, string[]>} */
 export const scenarioIds = {
+  ...wave2States,
   "split-view": ["balanced", "dragging", "minimum", "maximum", "compact"],
   "mega-menu": ["closed", "products", "resources", "selected", "mobile"],
   "scroll-reveal": ["before", "revealing", "visible", "repeat", "static"],

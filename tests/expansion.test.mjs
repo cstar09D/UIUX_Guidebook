@@ -12,6 +12,10 @@ import {
   scenarioIds,
   isLiveScenario,
 } from "../src/demos/scenario-contract.mjs";
+import { wave2States } from "../src/demos/wave2-registry.mjs";
+const firstWaveIds = Object.keys(scenarioIds).filter(
+  (id) => !Object.hasOwn(wave2States, id),
+);
 const require = createRequire(import.meta.url);
 const compiled = buildSync({
   entryPoints: ["src/demos/expansion.tsx"],
@@ -151,8 +155,8 @@ test("미리보기는 라이브 이벤트·타이머를 실행하지 않고 상�
   assert.equal(calls, 0);
   live.destroy();
 });
-test("신규 24개 상태 계약은 기존 77개 설명 화면에 잘못 적용되지 않는다", () => {
-  assert.equal(Object.keys(scenarioIds).length, 24);
+test("신규 48개 상태 계약은 기존 77개 설명 화면에 잘못 적용되지 않는다", () => {
+  assert.equal(Object.keys(scenarioIds).length, 48);
   assert.equal(isLiveScenario("badge", "unread"), true);
   assert.equal(isLiveScenario("badge", "default"), true);
   assert.equal(isLiveScenario("badge", "unregistered"), false);
@@ -178,7 +182,7 @@ test("신규 추가는 기존 77개·게시본·이력을 보존하며 초안 24
     const r = await import(pathToFileURL(file));
     await r.listTerms();
     const sql = new DatabaseSync(process.env.UI_NOTES_DB_PATH);
-    for (const id of Object.keys(scenarioIds)) {
+    for (const id of firstWaveIds) {
       for (const table of ["terms", "published_terms"])
         sql.prepare(`DELETE FROM ${table} WHERE id=?`).run(id);
       for (const table of ["content_meta", "term_versions"])
@@ -207,7 +211,7 @@ test("신규 추가는 기존 77개·게시본·이력을 보존하며 초안 24
         after.history.find((t) => t.id === old.id),
         old,
       );
-    for (const id of Object.keys(scenarioIds))
+    for (const id of firstWaveIds)
       assert.equal(
         (await r.listTerms(true)).find((t) => t.id === id).status,
         "draft",
@@ -289,41 +293,83 @@ test("상태 안내로 iframe이 리사이즈되어도 열린 작업 메뉴를 �
 
 test("수량은 편집 중 빈 값과 확정 가능한 정수를 구분하고 시간은 형식·간격·예약 불가를 검증한다", () => {
   const module = { exports: {} };
-  runInNewContext(compiled.outputFiles[0].text, {module,exports:module.exports,require});
-  const {validateQuantity,validateTime}=module.exports;
-  for(const n of ['1','4','10']) assert.equal(validateQuantity(n),'');
-  for(const n of ['',' ','0','11','-1','1.5','NaN','Infinity']) assert.notEqual(validateQuantity(n),'',n);
-  for(const t of ['09:00','09:30','11:30','13:00','18:00']) assert.equal(validateTime(t),'',t);
-  for(const t of ['','9:00','24:00','09:77','08:30','18:30','09:15','12:00','12:30']) assert.notEqual(validateTime(t),'',t);
-  assert.match(validateTime('12:00'),/13:00/);
-  assert.match(validateTime('09:15'),/30분/);
+  runInNewContext(compiled.outputFiles[0].text, {
+    module,
+    exports: module.exports,
+    require,
+  });
+  const { validateQuantity, validateTime } = module.exports;
+  for (const n of ["1", "4", "10"]) assert.equal(validateQuantity(n), "");
+  for (const n of ["", " ", "0", "11", "-1", "1.5", "NaN", "Infinity"])
+    assert.notEqual(validateQuantity(n), "", n);
+  for (const t of ["09:00", "09:30", "11:30", "13:00", "18:00"])
+    assert.equal(validateTime(t), "", t);
+  for (const t of [
+    "",
+    "9:00",
+    "24:00",
+    "09:77",
+    "08:30",
+    "18:30",
+    "09:15",
+    "12:00",
+    "12:30",
+  ])
+    assert.notEqual(validateTime(t), "", t);
+  assert.match(validateTime("12:00"), /13:00/);
+  assert.match(validateTime("09:15"), /30분/);
 });
 
 test("입력 가이드 보강은 사용자 원고·게시본을 보존하며 초안에만 한 번 추가한다", async () => {
-  const dir=mkdtempSync(path.join(tmpdir(),'ui-a2-guides-')), previous=process.env.UI_NOTES_DB_PATH;
-  process.env.UI_NOTES_DB_PATH=path.join(dir,'test.sqlite');
+  const dir = mkdtempSync(path.join(tmpdir(), "ui-a2-guides-")),
+    previous = process.env.UI_NOTES_DB_PATH;
+  process.env.UI_NOTES_DB_PATH = path.join(dir, "test.sqlite");
   try {
-    const file=path.join(dir,'repository.mjs');writeFileSync(file,repositoryCode);
-    const r=await import(pathToFileURL(file));
-    const original=(await r.listTerms(true)).find(t=>t.demoId==='checkbox');
-    const guide=structuredClone(original.guide);
-    guide.introduction='사용자가 편집한 고유한 도입 문구';
-    guide.examples=guide.examples.filter(e=>e.id!=='required-consent');
-    guide.flow=guide.flow.filter(e=>e.title!=='필수 2개와 선택 1개 동의');
-    guide.practice='사용자가 작성한 체험 순서';
-    for(const role of Object.values(guide.roles))role.tasks=role.tasks.filter(t=>!t.title.startsWith('입력 보강 검토:'));
-    await r.saveContent({...original,guide},'save');
-    const before=await r.exportBackup();
-    const preview=await r.addInputEnhancementDrafts();assert.deepEqual(preview.updated,[original.id]);assert.equal(preview.applied,false);
-    assert.deepEqual((await r.exportBackup()).terms,before.terms);
-    const result=await r.addInputEnhancementDrafts(true);assert.ok(result.checkpoint);
-    const after=await r.exportBackup(),updated=after.terms.find(t=>t.document.id===original.id),old=before.terms.find(t=>t.document.id===original.id);
-    assert.deepEqual(updated.published,old.published);
-    assert.equal(updated.document.guide.introduction,guide.introduction);
-    assert.equal(updated.document.revision,old.document.revision+1);
+    const file = path.join(dir, "repository.mjs");
+    writeFileSync(file, repositoryCode);
+    const r = await import(pathToFileURL(file));
+    const original = (await r.listTerms(true)).find(
+      (t) => t.demoId === "checkbox",
+    );
+    const guide = structuredClone(original.guide);
+    guide.introduction = "사용자가 편집한 고유한 도입 문구";
+    guide.examples = guide.examples.filter((e) => e.id !== "required-consent");
+    guide.flow = guide.flow.filter(
+      (e) => e.title !== "필수 2개와 선택 1개 동의",
+    );
+    guide.practice = "사용자가 작성한 체험 순서";
+    for (const role of Object.values(guide.roles))
+      role.tasks = role.tasks.filter(
+        (t) => !t.title.startsWith("입력 보강 검토:"),
+      );
+    await r.saveContent({ ...original, guide }, "save");
+    const before = await r.exportBackup();
+    const preview = await r.addInputEnhancementDrafts();
+    assert.deepEqual(preview.updated, [original.id]);
+    assert.equal(preview.applied, false);
+    assert.deepEqual((await r.exportBackup()).terms, before.terms);
+    const result = await r.addInputEnhancementDrafts(true);
+    assert.ok(result.checkpoint);
+    const after = await r.exportBackup(),
+      updated = after.terms.find((t) => t.document.id === original.id),
+      old = before.terms.find((t) => t.document.id === original.id);
+    assert.deepEqual(updated.published, old.published);
+    assert.equal(updated.document.guide.introduction, guide.introduction);
+    assert.equal(updated.document.revision, old.document.revision + 1);
     assert.ok(updated.document.guide.practice.startsWith(guide.practice));
-    for(const other of before.terms.filter(t=>t.document.id!==original.id)) assert.deepEqual(after.terms.find(t=>t.document.id===other.document.id),other);
-    const second=await r.addInputEnhancementDrafts(true);assert.equal(second.updated.length,0);
-    assert.deepEqual((await r.exportBackup()).terms,after.terms);
-  } finally {if(previous===undefined)delete process.env.UI_NOTES_DB_PATH;else process.env.UI_NOTES_DB_PATH=previous;rmSync(dir,{recursive:true,force:true});}
+    for (const other of before.terms.filter(
+      (t) => t.document.id !== original.id,
+    ))
+      assert.deepEqual(
+        after.terms.find((t) => t.document.id === other.document.id),
+        other,
+      );
+    const second = await r.addInputEnhancementDrafts(true);
+    assert.equal(second.updated.length, 0);
+    assert.deepEqual((await r.exportBackup()).terms, after.terms);
+  } finally {
+    if (previous === undefined) delete process.env.UI_NOTES_DB_PATH;
+    else process.env.UI_NOTES_DB_PATH = previous;
+    rmSync(dir, { recursive: true, force: true });
+  }
 });

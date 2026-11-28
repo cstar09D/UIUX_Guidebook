@@ -1,0 +1,290 @@
+[
+  {
+    "id": "badge",
+    "format": "react",
+    "root": "badge",
+    "codeLength": 8353
+  },
+  {
+    "id": "badge",
+    "format": "html",
+    "root": "badge",
+    "codeLength": 1379
+  },
+  {
+    "id": "chip-tag",
+    "format": "react",
+    "root": "chip-tag",
+    "codeLength": 21389
+  },
+  {
+    "id": "chip-tag",
+    "format": "html",
+    "root": "chip-tag",
+    "codeLength": 1172
+  },
+  {
+    "id": "avatar",
+    "format": "react",
+    "root": "avatar",
+    "codeLength": 10925
+  },
+  {
+    "id": "avatar",
+    "format": "html",
+    "root": "avatar",
+    "codeLength": 2750
+  },
+  {
+    "id": "command-palette",
+    "format": "react",
+    "root": "command-palette",
+    "codeLength": 15825
+  },
+  {
+    "id": "command-palette",
+    "format": "html",
+    "root": "command-palette",
+    "codeLength": 2387
+  },
+  {
+    "id": "context-menu",
+    "format": "react",
+    "root": "context-menu",
+    "codeLength": 16212
+  },
+  {
+    "id": "context-menu",
+    "format": "html",
+    "root": "context-menu",
+    "codeLength": 2229
+  },
+  {
+    "id": "split-button",
+    "format": "react",
+    "root": "split-button",
+    "codeLength": 10865
+  },
+  {
+    "id": "split-button",
+    "format": "html",
+    "root": "split-button",
+    "codeLength": 1581
+  },
+  {
+    "id": "password-field",
+    "format": "react",
+    "root": "password-field",
+    "codeLength": 24015
+  },
+  {
+    "id": "password-field",
+    "format": "html",
+    "root": "password-field",
+    "codeLength": 1723
+  },
+  {
+    "id": "otp-input",
+    "format": "react",
+    "root": "otp-input",
+    "codeLength": 12651
+  },
+  {
+    "id": "otp-input",
+    "format": "html",
+    "root": "otp-input",
+    "codeLength": 1509
+  },
+  {
+    "id": "multi-select",
+    "format": "react",
+    "root": "multi-select",
+    "codeLength": 14405
+  },
+  {
+    "id": "multi-select",
+    "format": "html",
+    "root": "multi-select",
+    "codeLength": 1304
+  },
+  {
+    "id": "number-stepper",
+    "format": "react",
+    "root": "number-stepper",
+    "codeLength": 8573
+  },
+  {
+    "id": "number-stepper",
+    "format": "html",
+    "root": "number-stepper",
+    "codeLength": 1265
+  },
+  {
+    "id": "time-picker",
+    "format": "react",
+    "root": "time-picker",
+    "codeLength": 14928
+  },
+  {
+    "id": "time-picker",
+    "format": "html",
+    "root": "time-picker",
+    "codeLength": 1946
+  },
+  {
+    "id": "rating",
+    "format": "react",
+    "root": "rating",
+    "codeLength": 20922
+  },
+  {
+    "id": "rating",
+    "format": "html",
+    "root": "rating",
+    "codeLength": 2012
+  },
+  {
+    "id": "notification-center",
+    "format": "react",
+    "root": "notification-center",
+    "codeLength": 28986
+  },
+  {
+    "id": "notification-center",
+    "format": "html",
+    "root": "notification-center",
+    "codeLength": 2929
+  },
+  {
+    "id": "hover-card",
+    "format": "react",
+    "root": "hover-card",
+    "codeLength": 11660
+  },
+  {
+    "id": "hover-card",
+    "format": "html",
+    "root": "hover-card",
+    "codeLength": 1952
+  },
+  {
+    "id": "inline-edit",
+    "format": "react",
+    "root": "inline-edit",
+    "codeLength": 12807
+  },
+  {
+    "id": "inline-edit",
+    "format": "html",
+    "root": "inline-edit",
+    "codeLength": 1458
+  },
+  {
+    "id": "infinite-scroll",
+    "format": "react",
+    "root": "infinite-scroll",
+    "codeLength": 10764
+  },
+  {
+    "id": "infinite-scroll",
+    "format": "html",
+    "root": "infinite-scroll",
+    "codeLength": 1184
+  },
+  {
+    "id": "swipe-actions",
+    "format": "react",
+    "root": "swipe-actions",
+    "codeLength": 15668
+  },
+  {
+    "id": "swipe-actions",
+    "format": "html",
+    "root": "swipe-actions",
+    "codeLength": 892
+  },
+  {
+    "id": "pull-to-refresh",
+    "format": "react",
+    "root": "pull-to-refresh",
+    "codeLength": 13160
+  },
+  {
+    "id": "pull-to-refresh",
+    "format": "html",
+    "root": "pull-to-refresh",
+    "codeLength": 1166
+  },
+  {
+    "id": "split-view",
+    "format": "react",
+    "root": "split-view",
+    "codeLength": 14597
+  },
+  {
+    "id": "split-view",
+    "format": "html",
+    "root": "split-view",
+    "codeLength": 1800
+  },
+  {
+    "id": "mega-menu",
+    "format": "react",
+    "root": "mega-menu",
+    "codeLength": 10898
+  },
+  {
+    "id": "mega-menu",
+    "format": "html",
+    "root": "mega-menu",
+    "codeLength": 2998
+  },
+  {
+    "id": "scroll-reveal",
+    "format": "react",
+    "root": "scroll-reveal",
+    "codeLength": 22982
+  },
+  {
+    "id": "scroll-reveal",
+    "format": "html",
+    "root": "scroll-reveal",
+    "codeLength": 1852
+  },
+  {
+    "id": "stagger-animation",
+    "format": "react",
+    "root": "stagger-animation",
+    "codeLength": 20863
+  },
+  {
+    "id": "stagger-animation",
+    "format": "html",
+    "root": "stagger-animation",
+    "codeLength": 1322
+  },
+  {
+    "id": "scroll-snap",
+    "format": "react",
+    "root": "scroll-snap",
+    "codeLength": 21481
+  },
+  {
+    "id": "scroll-snap",
+    "format": "html",
+    "root": "scroll-snap",
+    "codeLength": 1832
+  },
+  {
+    "id": "parallax-scroll",
+    "format": "react",
+    "root": "parallax-scroll",
+    "codeLength": 21051
+  },
+  {
+    "id": "parallax-scroll",
+    "format": "html",
+    "root": "parallax-scroll",
+    "codeLength": 1582
+  }
+]
