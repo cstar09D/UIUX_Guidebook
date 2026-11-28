@@ -1,0 +1,386 @@
+[
+  {
+    "id": "navigation-bar",
+    "fmt": "React",
+    "status": [
+      "홈 화면 · 메뉴 닫힘"
+    ],
+    "root": 1
+  },
+  {
+    "id": "navigation-bar",
+    "fmt": "HTML",
+    "status": [
+      "홈 화면 · 메뉴 닫힘"
+    ],
+    "root": 1
+  },
+  {
+    "id": "hero-section",
+    "fmt": "React",
+    "status": [
+      "핵심 문구와 대표 행동을 한 영역에서 비교하세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "hero-section",
+    "fmt": "HTML",
+    "status": [
+      "핵심 문구와 대표 행동을 한 영역에서 비교하세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "bento-grid",
+    "fmt": "React",
+    "status": [
+      "크기가 달라도 같은 수준의 카드 제목은 같은 스타일로 표시해요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "bento-grid",
+    "fmt": "HTML",
+    "status": [
+      "크기가 달라도 같은 수준의 카드 제목은 같은 스타일로 표시해요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "list-detail",
+    "fmt": "React",
+    "status": [
+      "선택한 항목이 없어요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "list-detail",
+    "fmt": "HTML",
+    "status": [
+      "선택한 항목이 없어요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "table-of-contents",
+    "fmt": "React",
+    "status": [
+      "1/4 · 시작하기"
+    ],
+    "root": 1
+  },
+  {
+    "id": "table-of-contents",
+    "fmt": "HTML",
+    "status": [
+      "1/4 · 시작하기"
+    ],
+    "root": 1
+  },
+  {
+    "id": "sticky-sidebar",
+    "fmt": "React",
+    "status": [
+      "요약은 영역 안에서만 따라와요. 본문과 겹치지 않게 간격을 둡니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "sticky-sidebar",
+    "fmt": "HTML",
+    "status": [
+      "요약은 영역 안에서만 따라와요. 본문과 겹치지 않게 간격을 둡니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "horizontal-scroll",
+    "fmt": "React",
+    "status": [
+      "첫 항목 · 오른쪽에 다음 내용이 이어져요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "horizontal-scroll",
+    "fmt": "HTML",
+    "status": [
+      "첫 항목 · 오른쪽에 다음 내용이 이어져요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "pricing-table",
+    "fmt": "React",
+    "status": [
+      "팀 플랜 · 월간 선택. 실제 결제는 하지 않습니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "pricing-table",
+    "fmt": "HTML",
+    "status": [
+      "팀 플랜 · 월간 선택. 실제 결제는 하지 않습니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "feature-section",
+    "fmt": "React",
+    "status": [
+      "한눈에 정리 · 기능 이름보다 해결하는 일을 먼저 설명해요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "feature-section",
+    "fmt": "HTML",
+    "status": [
+      "한눈에 정리 · 기능 이름보다 해결하는 일을 먼저 설명해요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "cta-section",
+    "fmt": "React",
+    "status": [
+      "예: team@example.com · 체험용 주소를 입력해 보세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "cta-section",
+    "fmt": "HTML",
+    "status": [
+      "예: team@example.com · 체험용 주소를 입력해 보세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "image-gallery",
+    "fmt": "React",
+    "status": [
+      "푸른 산 풍경 선택 · 축소판과 큰 이미지가 함께 바뀌어요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "image-gallery",
+    "fmt": "HTML",
+    "status": [
+      "푸른 산 풍경 선택 · 축소판과 큰 이미지가 함께 바뀌어요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "marquee",
+    "fmt": "React",
+    "status": [
+      "기본 방향으로 흐릅니다. 중요한 내용은 정적 목록에서도 제공하세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "marquee",
+    "fmt": "HTML",
+    "status": [
+      "기본 방향으로 흐릅니다. 중요한 내용은 정적 목록에서도 제공하세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "input-mask",
+    "fmt": "React",
+    "status": [
+      "예: 01012345678 · 숫자만 입력하거나 하이픈이 있는 값을 붙여넣어 보세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "input-mask",
+    "fmt": "HTML",
+    "status": [
+      "예: 01012345678 · 숫자만 입력하거나 하이픈이 있는 값을 붙여넣어 보세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "color-picker",
+    "fmt": "React",
+    "status": [
+      "선택한 배경색 #3279F5 · 값과 미리보기가 함께 바뀌어요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "color-picker",
+    "fmt": "HTML",
+    "status": [
+      "선택한 배경색 #3279F5 · 값과 미리보기가 함께 바뀌어요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "autosave",
+    "fmt": "React",
+    "status": [
+      "예제 저장 완료 · 이 체험의 메모리에서만 유지됩니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "autosave",
+    "fmt": "HTML",
+    "status": [
+      "예제 저장 완료 · 이 체험의 메모리에서만 유지됩니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "auth-form",
+    "fmt": "React",
+    "status": [
+      "예제 로그인: team@example.com / notes1234 · 실제 계정은 사용하지 마세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "auth-form",
+    "fmt": "HTML",
+    "status": [
+      "예제 로그인: team@example.com / notes1234 · 실제 계정은 사용하지 마세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "code-block",
+    "fmt": "React",
+    "status": [
+      "HTML 코드 · 긴 줄도 영역 안에서 줄바꿈해 표시해요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "code-block",
+    "fmt": "HTML",
+    "status": [
+      "HTML 코드 · 긴 줄도 영역 안에서 줄바꿈해 표시해요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "status-indicator",
+    "fmt": "React",
+    "status": [
+      "정상 운영 · 색과 문구를 함께 표시해요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "status-indicator",
+    "fmt": "HTML",
+    "status": [
+      "정상 운영 · 색과 문구를 함께 표시해요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "kanban-board",
+    "fmt": "React",
+    "status": [
+      "손잡이를 누른 채 끌거나 카드 아래 선택창으로 다른 열에 이동하세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "kanban-board",
+    "fmt": "HTML",
+    "status": [
+      "손잡이를 누른 채 끌거나 카드 아래 선택창으로 다른 열에 이동하세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "product-tour",
+    "fmt": "React",
+    "status": [
+      "안내를 닫았어요. 작업 내용은 유지됩니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "product-tour",
+    "fmt": "HTML",
+    "status": [
+      "안내를 닫았어요. 작업 내용은 유지됩니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "back-to-top",
+    "fmt": "React",
+    "status": [
+      "문서 위에서는 돌아가기 버튼을 숨겨요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "back-to-top",
+    "fmt": "HTML",
+    "status": [
+      "문서 위에서는 돌아가기 버튼을 숨겨요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "optimistic-ui",
+    "fmt": "React",
+    "status": [
+      "버튼의 선택은 유지되고, 단순 완료 안내와 구분됩니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "optimistic-ui",
+    "fmt": "HTML",
+    "status": [
+      "버튼의 선택은 유지되고, 단순 완료 안내와 구분됩니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "scroll-progress",
+    "fmt": "React",
+    "status": [
+      "0% 읽음 · 별도의 단계나 작업 완료율과 구분하세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "scroll-progress",
+    "fmt": "HTML",
+    "status": [
+      "0% 읽음 · 별도의 단계나 작업 완료율과 구분하세요."
+    ],
+    "root": 1
+  },
+  {
+    "id": "view-transition",
+    "fmt": "React",
+    "status": [
+      "같은 이미지를 이어 보여주는 목록 화면입니다."
+    ],
+    "root": 1
+  },
+  {
+    "id": "view-transition",
+    "fmt": "HTML",
+    "status": [
+      "같은 이미지를 이어 보여주는 목록 화면입니다."
+    ],
+    "root": 1
+  }
+]

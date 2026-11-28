@@ -1,8 +1,8 @@
 # UI UX 용어 사이트 기획안
 
-2차 구현: [실무 UI 24개·공개 101개/전체 초안 포함 125개](../expansion-wave2-review.md).
+2차 구현: [실무 UI 24개 구현·검수 기록](../expansion-wave2-review.md).
 
-최신 공개 상태: **1차 신규 24개 게시 완료 · 공개 101개**. [게시·운영 검수 기록](../expansion-publication-review.md). 아래 초안 검수 기록은 공개 전 진행 이력입니다.
+최신 공개 상태(2026-11-29): **2차 신규 24개 게시 완료 · 공개 125개**. [2차 게시·운영 검수 기록](../wave2-publication-review.md). 1차 기록은 [공개 101개 검수](../expansion-publication-review.md)를 확인하세요. 아래 초안 검수 기록은 공개 전 진행 이력입니다.
 
 구현 진행: [A0·A1 기본 요소/메뉴 6개](../expansion-a1-review.md), [A2 입력 UI 6개·기존 입력 보강](../expansion-a2-review.md), [A3 업무 흐름 6개·표/필터/공유 보강](../expansion-a3-review.md), [A4 배치·스크롤 6개·기존 4개 보강](../expansion-a4-review.md). 모두 Turso 초안으로 검수한다.
 

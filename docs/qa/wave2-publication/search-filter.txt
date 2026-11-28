@@ -1,0 +1,11 @@
+- title: "UI Notes — 눈으로 이해하는 UI 사전" [url=https://uiux-guidebook.vercel.app/]
+- main:
+  - region "UI 용어 목록" [ref=e1]:
+    - heading "“Hero” 검색 결과" [level=2]: "“Hero” 검색 결과 1"
+    - combobox "목록 정렬" [ref=e2]: "관련도순"
+    - article:
+      - text: "페이지 구성과 랜딩"
+      - heading [level=3]: "Hero Section"
+      - text: "히어로 섹션·첫 화면의 대표 영역 핵심 가치와 다음 행동을 첫 화면에서 함께 보여줘요.Hero Banner 대표 소개 영역   PC · 모바일"
+      - link "Hero Section 상세 보기" [ref=e3]
+    - text: "카드를 열어 직접 조작하고 코드를 확인해 보세요.대표 UI  125 개 · 인터랙티브 사전"

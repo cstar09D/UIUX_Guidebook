@@ -1,0 +1,6 @@
+- title: "UI Notes — 눈으로 이해하는 UI 사전" [url=https://uiux-guidebook.vercel.app/?term=optimistic-ui]
+- banner:
+  - text: "피드백과 상태"
+  - heading "Optimistic UI" [level=2]
+  - text: "옵티미스틱 유아이·응답 전 먼저 반영하는 UI"
+  - button "상세 닫기" [ref=e17] [focused]

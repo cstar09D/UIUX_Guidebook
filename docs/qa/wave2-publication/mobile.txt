@@ -1,0 +1,26 @@
+- title: "UI Notes — 눈으로 이해하는 UI 사전" [url=https://uiux-guidebook.vercel.app/]
+- main:
+  - region "UI 용어 목록" [ref=e1]:
+    - heading "페이지 구성과 랜딩" [level=2]: "페이지 구성과 랜딩 4"
+    - combobox "목록 정렬" [ref=e2]: "기본순"
+    - article:
+      - text: "페이지 구성과 랜딩"
+      - heading [level=3]: "Hero Section"
+      - text: "히어로 섹션·첫 화면의 대표 영역 핵심 가치와 다음 행동을 첫 화면에서 함께 보여줘요.Hero Banner 대표 소개 영역   PC · 모바일"
+      - link "Hero Section 상세 보기" [ref=e3]
+    - article:
+      - text: "페이지 구성과 랜딩"
+      - heading [level=3]: "Pricing Table"
+      - text: "프라이싱 테이블·요금제 비교와 선택 같은 기준으로 요금과 제공 범위를 비교하고 플랜을 골라요.Plan Comparison 가격 비교표   PC · 모바일"
+      - link "Pricing Table 상세 보기" [ref=e7]
+    - article:
+      - text: "페이지 구성과 랜딩"
+      - heading [level=3]: "Feature Section"
+      - text: "피처 섹션·특징과 근거를 설명하는 영역 기능이 해결하는 일을 설명과 예시로 나눠 보여줘요.Feature Showcase 기능 소개   PC · 모바일"
+      - link "Feature Section 상세 보기" [ref=e8]
+    - article:
+      - text: "페이지 구성과 랜딩"
+      - heading [level=3]: "Call to Action Section"
+      - text: "콜 투 액션 섹션·핵심 행동을 제안하는 영역 설명을 읽은 사용자가 다음 행동을 시작하도록 안내해요.Call to Action 전환 유도 영역   PC · 모바일"
+      - link "Call to Action Section 상세 보기" [ref=e9]
+    - text: "카드를 열어 직접 조작하고 코드를 확인해 보세요."
