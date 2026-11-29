@@ -1,3 +1,4 @@
+import { isReferenceDemo } from "./presentation.mjs";
 import { buildSync } from "esbuild";
 import { createRequire } from "node:module";
 import { runInNewContext } from "node:vm";
@@ -27,6 +28,7 @@ export const wave2Markup = Object.fromEntries(
 );
 export const wave2Script = Object.fromEntries(
   wave2Registry.map((d) => {
+    if(isReferenceDemo(d.id)) return [d.id, ""];
     const attach =
       "attachWave" +
       d.component

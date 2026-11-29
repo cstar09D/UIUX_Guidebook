@@ -600,73 +600,54 @@ export function W3AddressScene({
     </W3Frame>
   );
 }
-export function W3FooterScene({
-  preview = false,
-  time = 0,
-  reduced = false,
-}: W3Props) {
-  const root = useRef<HTMLDivElement>(null),
-    Link = preview ? "span" : "a";
-  useW3(root, attachWave3Footer, preview, time, [
-    "overview",
-    "support",
-    "policy",
-    "compact",
-  ]);
+export function W3FooterScene({ preview = false, reduced = false }: W3Props) {
+  const root = useRef<HTMLDivElement>(null);
   return (
     <W3Frame
       root={root}
       id="footer"
-      title="페이지 끝의 다음 경로"
+      title="페이지 끝의 보조 정보"
       preview={preview}
       reduced={reduced}
     >
-      <div
-        className="w3-footer-document"
-        data-w3-footer-scroll
-        tabIndex={0}
-        aria-label="푸터 예제 문서"
-      >
-        <article>
-          <h3 data-w3-footer-heading tabIndex={-1}>
-            서비스 소개
-          </h3>
-          <p data-w3-footer-body />
-          <div className="w3-copy-lines" aria-hidden="true">
-            <i />
-            <i />
-            <i />
-          </div>
-          <p>팀이 함께 읽고 검토할 UI 노트를 차근차근 정리해요.</p>
-        </article>
+      <div className="reference-footer-page">
+        <div className="reference-footer-content">
+          <span>페이지 본문</span>
+          <i />
+          <i />
+        </div>
         <footer className="w3-footer">
           <strong>TEAM NOTES</strong>
-          <nav aria-label="예제 서비스 보조 탐색">
-            {[
-              ["overview", "서비스", "소개"],
-              ["support", "지원", "도움말·문의"],
-              ["policy", "정책", "이용·개인정보"],
-            ].map(([id, title, name]) => (
-              <section key={id}>
-                <h4>{title}</h4>
-                <Link href={`#demo-${id}`} data-w3-footer-link={id}>
-                  {name}
-                </Link>
-              </section>
-            ))}
+          <p>팀의 기록을 다음 행동으로 연결합니다.</p>
+          <nav aria-label="푸터 정보 배치 예시">
+            <section>
+              <h4>서비스</h4>
+              <span>제품 소개</span>
+              <span>요금 안내</span>
+              <span>업데이트</span>
+            </section>
+            <section>
+              <h4>지원</h4>
+              <span>사용 가이드</span>
+              <span>문의하기</span>
+              <span>자주 묻는 질문</span>
+            </section>
+            <section>
+              <h4>정책</h4>
+              <span>이용약관</span>
+              <span>개인정보 처리방침</span>
+            </section>
           </nav>
-          <div>
-            <small>© 2026 Team Notes · 예제 서비스</small>
-            <button
-              type="button"
-              data-w3-footer-top
-              aria-label="예제 문서 맨 위로"
-            >
-              <W3Arrow direction="up" />맨 위로
-            </button>
+          <div className="reference-footer-legal">
+            <small>문의 · hello@example.com</small>
+            <small>© 2026 TEAM NOTES</small>
           </div>
         </footer>
       </div>
+      <p className="w3-extra">
+        주요 콘텐츠 아래에 보조 탐색·지원·정책·연락처를 묶어 배치한 예시입니다.
+        링크 이동을 모의하지 않습니다.
+      </p>
     </W3Frame>
   );
 }

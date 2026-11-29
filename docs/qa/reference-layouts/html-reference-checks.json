@@ -1,0 +1,27 @@
+[
+  {
+    "id": "hero-section",
+    "buttons": 0,
+    "stateSelector": 0
+  },
+  {
+    "id": "bento-grid",
+    "buttons": 0,
+    "stateSelector": 0
+  },
+  {
+    "id": "feature-section",
+    "buttons": 0,
+    "stateSelector": 0
+  },
+  {
+    "id": "cta-section",
+    "buttons": 0,
+    "stateSelector": 0
+  },
+  {
+    "id": "footer",
+    "buttons": 0,
+    "stateSelector": 0
+  }
+]

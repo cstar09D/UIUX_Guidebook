@@ -1,3 +1,4 @@
+import { isReferenceDemo } from "../src/demos/presentation.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, mkdtempSync, writeFileSync, rmSync } from "node:fs";
@@ -12,18 +13,18 @@ const names = Object.values(sources).map((source) =>
 );
 
 test("UI별 부분 코드는 문서 틀과 다른 UI를 포함하지 않고 HTML·CSS·JS로 분리된다", () => {
-  for (const source of Object.values(sources)) {
+  for (const [id, source] of Object.entries(sources)) {
     const parts = source.parts.html;
     assert.deepEqual(
       parts.map((part) => part.id),
-      ["markup", "style", "script"],
+      isReferenceDemo(id) ? ["markup", "style"] : ["markup", "style", "script"],
     );
     assert.doesNotMatch(
       parts[0].code,
       /<!doctype\b|<(?:html|head|body|style|script)\b/i,
     );
     assert.match(source.html, /<!doctype html>/i);
-    new vm.Script(parts[2].code);
+    if (parts[2]) new vm.Script(parts[2].code);
     postcss.parse(parts[1].code);
     const component = source.parts.react[0].code;
     assert.equal(

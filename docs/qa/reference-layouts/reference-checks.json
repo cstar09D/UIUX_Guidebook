@@ -1,0 +1,87 @@
+[
+  {
+    "id": "hero-section",
+    "device": "PC",
+    "buttons": 0,
+    "geometry": {
+      "width": 534,
+      "scroll": 534
+    }
+  },
+  {
+    "id": "hero-section",
+    "device": "mobile",
+    "geometry": {
+      "width": 343,
+      "scroll": 343
+    }
+  },
+  {
+    "id": "bento-grid",
+    "device": "PC",
+    "buttons": 0,
+    "geometry": {
+      "width": 534,
+      "scroll": 534
+    }
+  },
+  {
+    "id": "bento-grid",
+    "device": "mobile",
+    "geometry": {
+      "width": 343,
+      "scroll": 343
+    }
+  },
+  {
+    "id": "feature-section",
+    "device": "PC",
+    "buttons": 0,
+    "geometry": {
+      "width": 534,
+      "scroll": 534
+    }
+  },
+  {
+    "id": "feature-section",
+    "device": "mobile",
+    "geometry": {
+      "width": 343,
+      "scroll": 343
+    }
+  },
+  {
+    "id": "cta-section",
+    "device": "PC",
+    "buttons": 0,
+    "geometry": {
+      "width": 534,
+      "scroll": 534
+    }
+  },
+  {
+    "id": "cta-section",
+    "device": "mobile",
+    "geometry": {
+      "width": 343,
+      "scroll": 343
+    }
+  },
+  {
+    "id": "footer",
+    "device": "PC",
+    "buttons": 0,
+    "geometry": {
+      "width": 534,
+      "scroll": 534
+    }
+  },
+  {
+    "id": "footer",
+    "device": "mobile",
+    "geometry": {
+      "width": 343,
+      "scroll": 343
+    }
+  }
+]

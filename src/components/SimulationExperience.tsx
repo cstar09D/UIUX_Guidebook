@@ -1,4 +1,5 @@
 "use client";
+import { isReferenceDemo, referenceDemos } from "@/demos/presentation.mjs";
 import HtmlSimulationFrame from "./HtmlSimulationFrame";
 import type { HtmlSimulation } from "@/lib/html-simulation";
 import { DemoSelect } from "@/demos/select-controls";
@@ -68,7 +69,8 @@ function Experience({
   const selectedRef = useRef<string | null>(null);
   const ready = useRef(false);
   const example = examples.find((item) => item.id === selected);
-  const live = Object.hasOwn(scenarioIds, id);
+  const reference = isReferenceDemo(id);
+  const live = !reference && Object.hasOwn(scenarioIds, id);
   const explanationOnly = !!example && !isLiveScenario(id, example.id);
   const selectedKey = example?.id || null;
   selectedRef.current = selectedKey;
@@ -144,7 +146,7 @@ function Experience({
   };
   return (
     <div className="simulation-experience">
-      {examples.length > 0 && (
+      {!reference && examples.length > 0 && (
         <label className="simulation-state-controls">
           <span>체험 상태</span>
           <DemoSelect
@@ -178,7 +180,7 @@ function Experience({
               }
               key={format}
               hidden={explanationOnly}
-              title={`${id} ${format === "html" ? "HTML" : "React"} 직접 체험`}
+              title={`${id} ${format === "html" ? "HTML" : "React"} ${reference ? "화면 예시" : "직접 체험"}`}
               srcDoc={srcDoc}
               sandbox="allow-scripts allow-forms"
               allow={id === "code-block" ? "clipboard-write *" : undefined}
@@ -232,7 +234,9 @@ function Experience({
         <span>
           {explanationOnly
             ? "선택한 상황의 화면과 처리 방법입니다. UI 조작은 기본 체험에서 확인하세요."
-            : "화면 안의 UI를 직접 조작해 보세요."}
+            : reference
+              ? referenceDemos[id as keyof typeof referenceDemos]
+              : "화면 안의 UI를 직접 조작해 보세요."}
         </span>
         <span className="frame-format">
           {explanationOnly
@@ -255,6 +259,7 @@ export function SimulationPreview({
   examples: ScreenExample[];
   simulation?: HtmlSimulation;
 }) {
+  const reference = isReferenceDemo(id) && !simulation;
   const [view, setView] = useState("live");
   const [mobile, setMobile] = useState(false);
   const [format, setFormat] = useState<"react" | "html">("react");
@@ -268,14 +273,14 @@ export function SimulationPreview({
             aria-pressed={view === "motion"}
             onClick={() => setView("motion")}
           >
-            목록 애니메이션
+            {reference ? "화면 배치" : "목록 애니메이션"}
           </button>
           <button
             type="button"
             aria-pressed={view === "live"}
             onClick={() => setView("live")}
           >
-            직접 체험 · 상태
+            {reference ? "화면 예시" : "직접 체험 · 상태"}
           </button>
         </div>
         {view === "live" && (
@@ -331,9 +336,9 @@ export function SimulationPreview({
         />
       )}
       <p className="studio-simulation-help">
-        기본 체험에서는 UI를 직접 조작하고, 체험 상태를 선택하면 각 상황의
-        화면·발생 조건·처리 방법을 확인할 수 있습니다. 애니메이션과 실제 동작의
-        구조는 시뮬레이션 관리에서 HTML 코드로 편집할 수 있습니다.
+        {reference
+          ? "완성된 화면 예시의 구성과 읽는 순서를 살펴보고 PC·모바일에서 배치를 비교하세요. 이 항목은 가상의 처리 상태나 불필요한 조작을 제공하지 않습니다."
+          : "기본 체험에서는 UI를 직접 조작하고, 체험 상태를 선택하면 각 상황의 화면·발생 조건·처리 방법을 확인할 수 있습니다. 애니메이션과 실제 동작의 구조는 시뮬레이션 관리에서 HTML 코드로 편집할 수 있습니다."}
       </p>
     </div>
   );

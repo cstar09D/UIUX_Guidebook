@@ -1,3 +1,4 @@
+import { isReferenceDemo } from "../demos/presentation.mjs";
 import { validateHtmlSimulation, type HtmlSimulation } from "./html-simulation";
 import { scenarioIds } from "../demos/scenario-contract.mjs";
 import { guides, seeds, type DemoId, type Term } from "./catalog";
@@ -159,9 +160,10 @@ export function publicationIssues(value: Content): string[] {
   ] as const)
     if (!value[key].trim()) issues.push(label);
   const g = value.guide;
-  const requiredStates = value.customSimulation
-    ? undefined
-    : scenarioIds[value.demoId];
+  const requiredStates =
+    value.customSimulation || isReferenceDemo(value.demoId)
+      ? undefined
+      : scenarioIds[value.demoId];
   if (
     requiredStates &&
     (g.examples.some((e) => !requiredStates.includes(e.id)) ||

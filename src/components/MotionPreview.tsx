@@ -1,4 +1,5 @@
 "use client";
+import { isReferenceDemo } from "@/demos/presentation.mjs";
 import { useEffect, useRef, useState } from "react";
 import HtmlSimulationFrame from "./HtmlSimulationFrame";
 import type { HtmlSimulation } from "@/lib/html-simulation";
@@ -23,6 +24,7 @@ export default function MotionPreview({
       el.style.setProperty("--related-scale", String(el.clientWidth / 320)),
     );
     resize.observe(el);
+    if (isReferenceDemo(id) && !simulation) return () => resize.disconnect();
     let visible = false,
       frame = 0,
       last: number | undefined,
@@ -59,7 +61,7 @@ export default function MotionPreview({
       cancelAnimationFrame(frame);
       document.removeEventListener("visibilitychange", update);
     };
-  }, [id, guide.duration, guide.poster]);
+  }, [id, guide.duration, guide.poster, simulation]);
   const Scene = sceneMap[id];
   return (
     <div ref={ref} className="related-preview" aria-hidden="true" inert>

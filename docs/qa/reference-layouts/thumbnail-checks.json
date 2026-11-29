@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Hero Section",
+    "fits": true,
+    "cardHeight": 155.4576416015625,
+    "stageHeight": 165.625
+  },
+  {
+    "name": "Bento Grid",
+    "fits": true,
+    "cardHeight": 152.05328369140625,
+    "stageHeight": 165.625
+  },
+  {
+    "name": "Feature Section",
+    "fits": true,
+    "cardHeight": 126.93035888671875,
+    "stageHeight": 165.625
+  },
+  {
+    "name": "Call to Action Section",
+    "fits": true,
+    "cardHeight": 146.73321533203125,
+    "stageHeight": 165.625
+  },
+  {
+    "name": "Footer",
+    "fits": true,
+    "cardHeight": 143.01907348632812,
+    "stageHeight": 165.625
+  }
+]

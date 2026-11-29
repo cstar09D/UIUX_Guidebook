@@ -1,3 +1,4 @@
+import { isReferenceDemo } from "../demos/presentation.mjs";
 import blueprints from "./wave3-blueprints.json";
 import { wave3Registry, wave3States } from "../demos/wave3-registry.mjs";
 import type { Term, DemoId } from "./catalog";
@@ -30,6 +31,7 @@ export const wave3Seeds: Term[] = wave3Definitions.map((d, index) => ({
 }));
 export const wave3Guides = Object.fromEntries(
   wave3Definitions.map((d) => {
+    const reference = isReferenceDemo(d.id);
     const stateKeys = wave3States[d.id];
     if (
       d.states.length !== stateKeys.length ||
@@ -50,9 +52,15 @@ export const wave3Guides = Object.fromEntries(
         point("사용 조건과 범위", d.rules),
       ],
       flow: [
-        point("직접 해 볼 동작", d.interaction),
+        point(
+          reference ? "화면에서 확인할 구성" : "직접 해 볼 동작",
+          d.interaction,
+        ),
         point("기기와 입력 방식", d.responsive),
-        point("결과와 복구", d.recovery),
+        point(
+          reference ? "연결 화면과의 역할 구분" : "결과와 복구",
+          d.recovery,
+        ),
       ],
       pitfalls: [
         point("동작과 데이터의 기준", d.model),
@@ -68,7 +76,9 @@ export const wave3Guides = Object.fromEntries(
         id,
         label,
         title: label,
-        condition: `${d.korean}에서 ${label}를 비교하거나 해당 상황이 발생했을 때`,
+        condition: reference
+          ? `${d.korean}에서 ${label}의 구성을 확인할 때`
+          : `${d.korean}에서 ${label}를 비교하거나 해당 상황이 발생했을 때`,
         explanation,
         screen: { title: label, body: explanation },
       })),
@@ -102,16 +112,23 @@ export const wave3Guides = Object.fromEntries(
         프론트엔드: role(
           `${d.english}의 실제 조작, 시맨틱 구조와 cleanup을 함께 구현합니다.`,
           [
-            point("입력·키보드·초점", d.interaction),
+            point(
+              reference ? "시맨틱 구조와 읽는 순서" : "입력·키보드·초점",
+              d.interaction,
+            ),
             point(
               "값과 상태 동기화",
               d.model +
-                " 저장된 안내 문구를 실행 코드로 평가하지 않고 등록된 상태 키만 실제 시뮬레이션에 전달합니다.",
+                (reference
+                  ? " section·제목·본문·시각 자료의 구조를 의미에 맞게 작성하고 표현만으로 버튼이나 링크의 동작을 오해하지 않게 하세요."
+                  : " 저장된 안내 문구를 실행 코드로 평가하지 않고 등록된 상태 키만 실제 시뮬레이션에 전달합니다."),
             ),
             point(
               "반응형과 생명주기",
               d.responsive +
-                " 영역을 닫거나 초기화하면 이벤트·타이머·관찰자와 진행 중 효과를 정리해 이전 응답이 다시 화면을 바꾸지 못하게 하세요.",
+                (reference
+                  ? " 불필요한 타이머나 가상의 처리 상태 없이 CSS로 화면 크기에 맞춰 재배치하세요."
+                  : " 영역을 닫거나 초기화하면 이벤트·타이머·관찰자와 진행 중 효과를 정리해 이전 응답이 다시 화면을 바꾸지 못하게 하세요."),
             ),
           ],
           `${d.english}의 HTML·CSS·JavaScript 부분 코드와 React·TypeScript 예제를 제공합니다. ${d.interaction}`,

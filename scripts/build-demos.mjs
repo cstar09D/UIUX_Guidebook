@@ -1,3 +1,4 @@
+import { isReferenceDemo } from "../src/demos/presentation.mjs";
 import { build } from "esbuild";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
 import ts from "typescript";
@@ -10,7 +11,10 @@ let css =
   (await readFile("src/demos/scene.css", "utf8")) +
   "\n" +
   (await readFile("src/demos/select-controls.css", "utf8"));
-const waveCss = (await readFile("src/demos/wave2.css", "utf8"))+"\n"+(await readFile("src/demos/wave3.css", "utf8"));
+const waveCss =
+  (await readFile("src/demos/wave2.css", "utf8")) +
+  "\n" +
+  (await readFile("src/demos/wave3.css", "utf8"));
 const sceneModule = await readFile("src/demos/scenes.tsx", "utf8");
 const modules = new Map();
 for (const file of new Set(simulationRegistry.map((demo) => demo.file))) {
@@ -69,7 +73,7 @@ if (
 for (const demo of simulationRegistry) {
   if (
     !markup[demo.id] ||
-    !script[demo.id] ||
+    (!script[demo.id] && !isReferenceDemo(demo.id)) ||
     sceneConnections.get(demo.id) !== demo.component
   )
     throw Error(`${demo.id}: React·HTML 구현과 sceneMap 등록을 확인하세요.`);
@@ -153,7 +157,7 @@ function componentSource(name, file) {
     .map((node) => node.getText(tree))
     .join("\n\n");
   if (file === "src/demos/wave2.tsx" || file === "src/demos/wave3.tsx") {
-    const runtime = modules.get(file.replace(".tsx","-runtime.ts"));
+    const runtime = modules.get(file.replace(".tsx", "-runtime.ts"));
     const symbols = [...body.matchAll(/\battachWave\w+\b/g)].map(
       (match) => match[0],
     );
@@ -196,7 +200,8 @@ function componentSource(name, file) {
         node.moduleSpecifier.text !== "./share-services.mjs" &&
         node.moduleSpecifier.text !== "./select-controls" &&
         node.moduleSpecifier.text !== "./scenario-core" &&
-        node.moduleSpecifier.text !== "./wave2-runtime" && node.moduleSpecifier.text !== "./wave3-runtime",
+        node.moduleSpecifier.text !== "./wave2-runtime" &&
+        node.moduleSpecifier.text !== "./wave3-runtime",
     )
     .map((node) => node.getText(tree))
     .join("\n");
@@ -293,7 +298,7 @@ for (const [id, name] of Object.entries(names)) {
           filename: "ui.js",
           code: await pretty(script[id], "babel"),
         },
-      ],
+      ].filter((part) => part.code.trim()),
     },
   };
 }

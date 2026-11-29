@@ -1,3 +1,4 @@
+import { isReferenceDemo } from "./presentation.mjs";
 import { buildSync } from "esbuild";
 import { createRequire } from "node:module";
 import { runInNewContext } from "node:vm";
@@ -27,6 +28,7 @@ export const wave3Markup = Object.fromEntries(
 );
 export const wave3Script = Object.fromEntries(
   wave3Registry.map((d) => {
+    if(isReferenceDemo(d.id)) return [d.id, ""];
     const attach =
       "attachWave3" + d.component.replace(/^W3/, "").replace(/Scene$/, "");
     const script = buildSync({

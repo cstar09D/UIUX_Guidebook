@@ -1,3 +1,7 @@
+import {
+  referenceGuideIds,
+  mergeReferenceGuide,
+} from "./reference-guide-update";
 import { validateHtmlSimulation, type HtmlSimulation } from "./html-simulation";
 import { simulationRegistry } from "../demos/registry";
 import { wave3Seeds } from "./wave3-content";
@@ -1550,6 +1554,78 @@ async function addRegisteredDrafts(releaseSeeds: Term[], apply: boolean) {
     if (taxonomy.revision !== previous.revision)
       await setSetting("taxonomy", taxonomy);
     for (const term of terms) await put(term, "catalog");
+    return { ...result, applied: true };
+  });
+}
+
+/** Correct reference explanations without publishing unrelated editorial drafts. */
+export async function refreshReferenceGuides(
+  options: { apply?: boolean; reviewedDigest?: string } = {},
+) {
+  return transaction(async () => {
+    const all = await drafts(),
+      library = await listSimulations();
+    const changes = [];
+    for (const term of all.filter((t) =>
+      referenceGuideIds.includes(t.demoId),
+    )) {
+      if (
+        term.customSimulation ||
+        library.some(
+          (s) => s.id === (term.simulationId || term.demoId) && !s.deleted,
+        )
+      )
+        continue;
+      const pub = await published(term.id);
+      const guide = mergeReferenceGuide(term.guide, term.demoId);
+      const pubGuide = pub
+        ? mergeReferenceGuide(pub.document.guide, term.demoId)
+        : null;
+      const draftChanged = JSON.stringify(guide) !== JSON.stringify(term.guide);
+      const publishedChanged =
+        !!pub &&
+        JSON.stringify(pubGuide) !== JSON.stringify(pub.document.guide);
+      if (draftChanged || publishedChanged)
+        changes.push({
+          term,
+          pub,
+          guide,
+          pubGuide,
+          draftChanged,
+          publishedChanged,
+        });
+    }
+    const digest = hash(changes);
+    const result = {
+      applied: false,
+      digest,
+      changes: changes.map((c) => ({
+        id: c.term.id,
+        english: c.term.english,
+        draft: c.draftChanged,
+        published: c.publishedChanged,
+      })),
+      checkpoint: null as Checkpoint | null,
+    };
+    if (!options.apply || !changes.length) return result;
+    if (options.reviewedDigest !== digest)
+      throw new ContentError(
+        "검토 후 원고가 변경되었습니다. 다시 검토하세요.",
+        409,
+      );
+    result.checkpoint = await checkpointFile(
+      await exportBackup(),
+      "guide-update",
+    );
+    for (const c of changes) {
+      if (c.draftChanged)
+        await put(
+          { ...c.term, guide: c.guide, revision: c.term.revision + 1 },
+          "guide-update",
+        );
+      if (c.pub && c.publishedChanged)
+        await publishSnapshot({ ...c.pub.document, guide: c.pubGuide! });
+    }
     return { ...result, applied: true };
   });
 }

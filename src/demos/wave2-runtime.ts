@@ -95,112 +95,13 @@ export function attachWaveNav(root: HTMLElement, preview = false) {
   return c;
 }
 export function attachWaveHero(root: HTMLElement, preview = false) {
-  let theme = "team";
-  let c: WaveController;
-  const show = (key: string) => {
-    root.dataset.hero = key;
-    waveNode(root, "[data-w2-hero-heading]").textContent =
-      theme === "team"
-        ? "팀의 아이디어를 실행으로"
-        : "자료를 모으고, 연결하고, 발견하세요";
-    waveNode<HTMLButtonElement>(root, "[data-w2-start]").disabled =
-      key === "busy";
-    waveNode(root, "[data-w2-start]").textContent =
-      key === "busy"
-        ? "작업 공간 준비 중…"
-        : key === "complete"
-          ? "준비된 공간 열기"
-          : "무료 작업 공간 만들기";
-    waveNode(root, "[data-w2-hero-result]").hidden = key !== "complete";
-    waveStatus(
-      root,
-      key === "complete"
-        ? "체험용 작업 공간을 준비했어요. 실제 계정은 만들지 않습니다."
-        : key === "busy"
-          ? "처리 중에는 중복 실행을 막아요."
-          : "핵심 문구와 대표 행동을 한 영역에서 비교하세요.",
-    );
-  };
-  c = createScenarioController(
-    root,
-    {
-      default: () => {
-        theme = "team";
-        show("ready");
-      },
-      alternate: () => {
-        theme = "research";
-        show("ready");
-      },
-      busy: () => show("busy"),
-      complete: () => show("complete"),
-    },
-    preview,
-  );
-  waveOn(c, root, "[data-w2-hero-variant]", "click", () => {
-    theme = theme === "team" ? "research" : "team";
-    show("ready");
-    c.state("alternate");
-  });
-  waveOn(c, root, "[data-w2-start]", "click", () => {
-    c.cancel();
-    show("busy");
-    c.state("busy");
-    c.later(() => {
-      show("complete");
-      c.state("complete");
-    }, 650);
-  });
-  waveOn(c, root, "[data-w2-secondary]", "click", () => {
-    waveNode(root, "[data-w2-hero-proof]").hidden = false;
-    waveStatus(root, "예시 프로젝트: 조사 → 정리 → 실행 과정을 확인해 보세요.");
-  });
+  const c = createScenarioController(root, { default: () => {} }, preview);
   c.set("default");
   c.ready();
   return c;
 }
 export function attachWaveBento(root: HTMLElement, preview = false) {
-  const show = (key: string) => {
-    root.dataset.bento = key;
-    waveNode(root, "[data-w2-bento-detail]").hidden = key !== "expanded";
-    waveStatus(
-      root,
-      key === "compact"
-        ? "작은 화면에서는 내용 순서를 지키며 한 열로 읽어요."
-        : key === "expanded"
-          ? "분석 카드의 상세 내용을 열었어요."
-          : "크기가 달라도 같은 수준의 카드 제목은 같은 스타일로 표시해요.",
-    );
-  };
-  const c = createScenarioController(
-    root,
-    {
-      default: () => show("overview"),
-      focus: () => show("focus"),
-      compact: () => show("compact"),
-      expanded: () => show("expanded"),
-    },
-    preview,
-  );
-  root.querySelectorAll("[data-w2-bento-item]").forEach((el) =>
-    c.on(el, "click", () => {
-      show("expanded");
-      waveNode(root, "[data-w2-bento-name]").textContent =
-        el.getAttribute("data-w2-bento-item");
-      waveNode(root, "[data-w2-bento-name]").focus();
-      c.state("expanded");
-    }),
-  );
-  waveOn(c, root, "[data-w2-bento-back]", "click", () => {
-    show("overview");
-    waveNode(root, "[data-w2-bento-item]").focus();
-    c.state("default");
-  });
-  waveOn(c, root, "[data-w2-bento-compact]", "click", () => {
-    const compact = root.dataset.bento !== "compact";
-    show(compact ? "compact" : "overview");
-    c.state(compact ? "compact" : "default");
-  });
+  const c = createScenarioController(root, { default: () => {} }, preview);
   c.set("default");
   c.ready();
   return c;
@@ -546,151 +447,13 @@ export function attachWavePricing(root: HTMLElement, preview = false) {
   return c;
 }
 export function attachWaveFeature(root: HTMLElement, preview = false) {
-  let selected = 0,
-    details = false;
-  let c: WaveController;
-  const titles = ["한눈에 정리", "함께 검토", "자동으로 기록"],
-    bodies = [
-      "노트·자료·담당자를 한 화면에 모아 다음 행동을 정합니다.",
-      "문서의 같은 위치에 의견을 남겨 결정 이유를 함께 이해합니다.",
-      "바뀐 내용을 시간 순서로 남겨 이전 결정과 비교합니다.",
-    ];
-  const show = (index: number, key = "overview") => {
-    selected = index;
-    details = key === "details";
-    root.dataset.feature = key;
-    root.querySelectorAll<HTMLElement>("[data-w2-feature]").forEach((el, i) => {
-      el.setAttribute("aria-selected", String(i === index));
-      el.tabIndex = i === index ? 0 : -1;
-    });
-    waveNode(root, "[data-w2-feature-title]").textContent = titles[index];
-    waveNode(root, "[data-w2-feature-body]").textContent = bodies[index];
-    waveNode(root, "[data-w2-feature-more]").hidden = !details;
-    waveNode(root, "[data-w2-feature-detail]").setAttribute(
-      "aria-expanded",
-      String(details),
-    );
-    waveStatus(
-      root,
-      `${titles[index]} · ${details ? "활용 조건과 예시를 펼쳤어요." : "기능 이름보다 해결하는 일을 먼저 설명해요."}`,
-    );
-  };
-  c = createScenarioController(
-    root,
-    {
-      default: () => show(0),
-      overview: () => show(0),
-      details: () => show(selected, "details"),
-      alternate: () => show(1, "alternate"),
-      compact: () => show(selected, "compact"),
-    },
-    preview,
-  );
-  root.querySelectorAll<HTMLElement>("[data-w2-feature]").forEach((el, i) => {
-    c.on(el, "click", () => {
-      show(i, i === 0 ? "overview" : "alternate");
-      c.state(i === 0 ? "overview" : "alternate");
-    });
-    c.on(el, "keydown", (e: KeyboardEvent) => {
-      if (["ArrowRight", "ArrowLeft", "Home", "End"].includes(e.key)) {
-        e.preventDefault();
-        const next =
-          e.key === "Home"
-            ? 0
-            : e.key === "End"
-              ? 2
-              : (i + (e.key === "ArrowRight" ? 1 : 2)) % 3;
-        show(next);
-        root.querySelectorAll<HTMLElement>("[data-w2-feature]")[next].focus();
-        c.state(next ? "alternate" : "overview");
-      }
-    });
-  });
-  waveOn(c, root, "[data-w2-feature-detail]", "click", () => {
-    show(selected, details ? "overview" : "details");
-    c.state(details ? "details" : "overview");
-  });
+  const c = createScenarioController(root, { default: () => {} }, preview);
   c.set("default");
   c.ready();
   return c;
 }
 export function attachWaveCta(root: HTMLElement, preview = false) {
-  const input = waveNode<HTMLInputElement>(root, "[data-w2-email]"),
-    button = waveNode<HTMLButtonElement>(root, "[data-w2-cta-submit]");
-  let pending = false;
-  let c: WaveController;
-  const paint = (key: string, message = "") => {
-    pending = key === "pending";
-    button.disabled = pending;
-    button.textContent = pending ? "자료 준비 중…" : "설계 체크리스트 받기";
-    input.setAttribute("aria-invalid", String(key === "invalid"));
-    waveNode(root, "[data-w2-cta-error]").textContent =
-      key === "invalid"
-        ? message || "team@example.com처럼 이메일 형식을 확인해 주세요."
-        : "";
-    waveNode(root, "[data-w2-cta-result]").hidden = key !== "success";
-    waveNode(root, "[data-w2-email-metrics]").textContent = formatTextMetrics(
-      input.value,
-    );
-    waveStatus(
-      root,
-      message ||
-        (key === "success"
-          ? "입력을 확인했어요. 실제 이메일은 전송하지 않았습니다."
-          : key === "pending"
-            ? "이중 제출을 막고 입력값을 유지해요."
-            : "예: team@example.com · 체험용 주소를 입력해 보세요."),
-    );
-  };
-  c = createScenarioController(
-    root,
-    {
-      default: () => {
-        input.value = "";
-        paint("ready");
-      },
-      ready: () => {
-        input.value = "";
-        paint("ready");
-      },
-      invalid: () => {
-        input.value = "team@";
-        paint("invalid");
-      },
-      pending: () => {
-        input.value = "team@example.com";
-        paint("pending");
-      },
-      success: () => {
-        input.value = "team@example.com";
-        paint("success");
-      },
-    },
-    preview,
-  );
-  waveOn(c, root, "[data-w2-cta-form]", "submit", (e: Event) => {
-    e.preventDefault();
-    if (pending) return;
-    c.cancel();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value.trim())) {
-      paint("invalid");
-      input.focus();
-      c.state("invalid");
-      return;
-    }
-    paint("pending");
-    c.state("pending");
-    c.later(() => {
-      paint("success");
-      c.state("success");
-    }, 650);
-  });
-  c.on(input, "input", () => {
-    if (!pending) {
-      paint("ready");
-      c.state("ready");
-    }
-  });
+  const c = createScenarioController(root, { default: () => {} }, preview);
   c.set("default");
   c.ready();
   return c;

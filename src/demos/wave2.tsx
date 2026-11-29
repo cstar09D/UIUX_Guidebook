@@ -182,111 +182,129 @@ export function NavBarScene({
     </WaveFrame>
   );
 }
-export function HeroScene({
-  preview = false,
-  time = 0,
-  reduced = false,
-}: WaveProps) {
+export function HeroScene({ preview = false, reduced = false }: WaveProps) {
   const root = useRef<HTMLDivElement>(null);
-  useWave(root, attachWaveHero, preview, time, [
-    "default",
-    "alternate",
-    "busy",
-    "complete",
-  ]);
   return (
     <WaveFrame
       root={root}
       id="hero-section"
-      title="첫 화면에서 시작하기"
+      title="첫 화면의 대표 영역"
       preview={preview}
       reduced={reduced}
     >
-      <section className="w2-hero">
-        <span className="w2-eyebrow">TEAM NOTES</span>
-        <h3 data-w2-hero-heading>팀의 아이디어를 실행으로</h3>
-        <p>흩어진 자료와 결정을 한곳에 모아 다음 행동을 정하세요.</p>
-        <div className="w2-actions">
-          <button type="button" className="w2-primary" data-w2-start>
-            무료 작업 공간 만들기
-          </button>
-          <button type="button" data-w2-secondary>
-            활용 예시 보기
-          </button>
+      <section className="w2-hero reference-hero">
+        <div className="reference-hero-copy">
+          <span className="w2-eyebrow">TEAM NOTES · 팀을 위한 협업 노트</span>
+          <h3>
+            흩어진 아이디어를
+            <br />
+            하나의 실행으로.
+          </h3>
+          <p>
+            자료와 회의 기록을 한곳에 모으고, 담당자와 다음 할 일을 명확하게
+            정리하세요.
+          </p>
+          <div className="reference-actions" aria-label="행동 버튼 배치 예시">
+            <span className="reference-primary">
+              무료로 시작하기 <span aria-hidden="true">→</span>
+            </span>
+            <span className="reference-secondary">제품 둘러보기</span>
+          </div>
+          <small>첫 화면에서 서비스의 가치와 다음 행동을 전달합니다.</small>
         </div>
-        <div className="w2-hero-visual" aria-hidden="true">
-          <span>조사</span>
-          <span>정리</span>
-          <span>실행</span>
+        <div
+          className="reference-product"
+          aria-label="협업 노트 제품 화면 예시"
+        >
+          <div className="reference-product-bar">
+            <i />
+            <i />
+            <i />
+            <span>팀 작업 공간</span>
+          </div>
+          <div className="reference-product-body">
+            <span className="w2-eyebrow">이번 주 프로젝트</span>
+            <strong>다음 출시를 함께 준비해요</strong>
+            <div className="reference-task">
+              <i className="is-done" />
+              자료 조사 정리<span>완료</span>
+            </div>
+            <div className="reference-task">
+              <i className="is-done" />
+              화면 설계 검토<span>완료</span>
+            </div>
+            <div className="reference-task">
+              <i />
+              개발 전달 준비<span>진행 중</span>
+            </div>
+            <div className="reference-product-progress">
+              <i />
+            </div>
+            <small>작업 3개 중 2개 완료</small>
+          </div>
         </div>
-        <p data-w2-hero-proof hidden>
-          팀 프로젝트에서 조사한 자료를 모으고 결정을 기록한 뒤 담당자와 일정을
-          연결해요.
-        </p>
-        <p data-w2-hero-result hidden>
-          작업 공간 준비 완료 · 체험 화면에서만 반영됩니다.
-        </p>
       </section>
-      <button className="w2-extra" type="button" data-w2-hero-variant>
-        문구 유형 바꾸기
-      </button>
+      <div className="reference-labels">
+        <p>
+          <strong>제목·설명</strong>누구에게 어떤 가치를 주는지 알립니다.
+        </p>
+        <p>
+          <strong>대표 행동</strong>가장 중요한 다음 행동을 강조합니다.
+        </p>
+        <p>
+          <strong>시각 자료</strong>제품이 제공하는 경험을 구체적으로
+          보여줍니다.
+        </p>
+      </div>
     </WaveFrame>
   );
 }
-export function BentoScene({
-  preview = false,
-  time = 0,
-  reduced = false,
-}: WaveProps) {
+export function BentoScene({ preview = false, reduced = false }: WaveProps) {
   const root = useRef<HTMLDivElement>(null);
-  useWave(root, attachWaveBento, preview, time, [
-    "default",
-    "focus",
-    "compact",
-    "expanded",
-  ]);
   return (
     <WaveFrame
       root={root}
       id="bento-grid"
-      title="팀의 하루 한눈에"
+      title="크기로 만드는 정보의 위계"
       preview={preview}
       reduced={reduced}
     >
-      <div className="w2-bento">
-        {[
-          ["이번 주 흐름", "완료 12 · 진행 4"],
-          ["분석", "방문 2,430"],
-          ["아이디어", "새 노트 8"],
-          ["함께 일하기", "팀원 5명"],
-        ].map(([name, body], i) => (
-          <button
-            key={name}
-            type="button"
-            data-w2-bento-item={name}
-            className={`w2-bento-item w2-bento-${i}`}
-          >
-            <span>{name}</span>
-            <strong>{body}</strong>
-            <i aria-hidden="true" />
-          </button>
-        ))}
+      <div className="w2-bento reference-bento">
+        <section className="w2-bento-item w2-bento-0">
+          <span>가장 중요한 정보</span>
+          <strong>이번 주 프로젝트</strong>
+          <p>완료한 일과 남은 일을 한눈에 파악하세요.</p>
+          <div className="reference-product-progress">
+            <i />
+          </div>
+          <small>전체 16개 중 12개 완료</small>
+        </section>
+        <section className="w2-bento-item w2-bento-1">
+          <span>요약 지표</span>
+          <strong>75%</strong>
+          <p>작업 완료율</p>
+        </section>
+        <section className="w2-bento-item w2-bento-2">
+          <span>참여자</span>
+          <strong>5명</strong>
+          <p>함께 작업하는 팀원</p>
+        </section>
+        <section className="w2-bento-item w2-bento-3">
+          <span>보조 정보</span>
+          <strong>다음 검토 · 금요일 오후 2시</strong>
+        </section>
       </div>
-      <section className="w2-detail" data-w2-bento-detail hidden>
-        <h3 tabIndex={-1} data-w2-bento-name>
-          분석
-        </h3>
+      <div className="reference-labels">
         <p>
-          선택한 카드의 지표와 관련 기록을 이 자리에서 살펴봐요. 카드 크기는
-          중요도와 내용에 맞춰 정합니다.
+          <strong>큰 카드</strong>핵심 내용을 넓게 배치합니다.
         </p>
-        <button type="button" data-w2-bento-back>
-          요약으로 돌아가기
-        </button>
-      </section>
-      <button type="button" className="w2-extra" data-w2-bento-compact>
-        한 열 배치 비교
-      </button>
+        <p>
+          <strong>작은 카드</strong>보조 지표를 짧게 전달합니다.
+        </p>
+        <p>
+          <strong>같은 격자</strong>간격·모서리·읽는 순서를 통일합니다.
+        </p>
+      </div>
     </WaveFrame>
   );
 }
@@ -594,132 +612,108 @@ export function PricingScene({
     </WaveFrame>
   );
 }
-export function FeatureScene({
-  preview = false,
-  time = 0,
-  reduced = false,
-}: WaveProps) {
-  const root = useRef<HTMLDivElement>(null),
-    uid = useId();
-  useWave(root, attachWaveFeature, preview, time, [
-    "overview",
-    "details",
-    "alternate",
-    "compact",
-  ]);
+export function FeatureScene({ preview = false, reduced = false }: WaveProps) {
+  const root = useRef<HTMLDivElement>(null);
   return (
     <WaveFrame
       root={root}
       id="feature-section"
-      title="기능보다 해결하는 일"
+      title="특징과 근거를 함께 설명하기"
       preview={preview}
       reduced={reduced}
     >
-      <div
-        className="w2-feature-tabs"
-        role="tablist"
-        aria-label="기능 살펴보기"
-      >
-        {["정리", "검토", "기록"].map((name, i) => (
-          <button
-            key={name}
-            type="button"
-            id={`${uid}-tab-${i}`}
-            data-w2-feature
-            role="tab"
-            aria-controls={`${uid}-panel`}
-          >
-            {name}
-          </button>
-        ))}
-      </div>
-      <section
-        className="w2-feature"
-        role="tabpanel"
-        id={`${uid}-panel`}
-        aria-label="선택한 기능 설명"
-      >
-        <div className="w2-feature-visual" aria-hidden="true">
-          <div>노트 정리</div>
-          <i />
-          <i />
-          <span>검토 완료</span>
+      <section className="w2-feature reference-feature">
+        <div
+          className="reference-feature-visual"
+          aria-label="회의 기록 제품 화면 예시"
+        >
+          <span className="w2-eyebrow">회의 노트</span>
+          <strong>기록에서 다음 행동까지</strong>
+          <div className="reference-note-line" />
+          <div className="reference-note-line" />
+          <div className="reference-task">
+            <i className="is-done" />
+            결정한 내용 정리
+          </div>
+          <div className="reference-task">
+            <i />
+            담당자·마감일 연결
+          </div>
         </div>
         <div>
-          <h3 data-w2-feature-title>한눈에 정리</h3>
-          <p data-w2-feature-body>다음 행동을 정리해요.</p>
-          <button
-            type="button"
-            data-w2-feature-detail
-            aria-expanded="false"
-            aria-controls={`${uid}-more`}
-          >
-            활용 조건 보기
-          </button>
-          <p data-w2-feature-more id={`${uid}-more`} hidden>
-            팀의 자료가 여러 곳에 흩어져 있을 때 추천합니다. 자료가 한두
-            개뿐이라면 단순 목록이 관리하기 쉬워요.
+          <span className="w2-eyebrow">기록이 실행으로 이어지도록</span>
+          <h3>
+            회의가 끝나도
+            <br />할 일이 남도록.
+          </h3>
+          <p>
+            논의한 내용과 결정 사항을 같은 노트에 정리하고, 담당자와 마감일을
+            연결하세요.
           </p>
+          <ul>
+            <li>회의 내용과 결정 사항을 함께 보관</li>
+            <li>담당자·마감일을 기록 옆에 표시</li>
+            <li>다음 회의에서 진행 상황 확인</li>
+          </ul>
         </div>
       </section>
+      <div className="reference-labels">
+        <p>
+          <strong>제품 화면</strong>설명하는 기능을 구체적으로 보여줍니다.
+        </p>
+        <p>
+          <strong>사용자 이점</strong>기능 이름보다 해결하는 문제를 전달합니다.
+        </p>
+        <p>
+          <strong>근거</strong>주장을 뒷받침하는 세부 내용을 제시합니다.
+        </p>
+      </div>
     </WaveFrame>
   );
 }
-export function CtaScene({
-  preview = false,
-  time = 0,
-  reduced = false,
-}: WaveProps) {
-  const root = useRef<HTMLDivElement>(null),
-    uid = useId();
-  useWave(root, attachWaveCta, preview, time, [
-    "ready",
-    "invalid",
-    "pending",
-    "success",
-  ]);
+export function CtaScene({ preview = false, reduced = false }: WaveProps) {
+  const root = useRef<HTMLDivElement>(null);
   return (
     <WaveFrame
       root={root}
       id="cta-section"
-      title="다음 화면을 함께 점검해요"
+      title="다음 행동을 명확하게 제안하기"
       preview={preview}
       reduced={reduced}
     >
-      <section className="w2-cta">
-        <h3>바로 쓰는 UI 설계 체크리스트</h3>
-        <p>기획·디자인·개발이 함께 확인할 질문을 정리했어요.</p>
-        <form data-w2-cta-form noValidate>
-          <label className="w2-field" htmlFor={`${uid}-email`}>
-            받을 이메일
-            <input
-              type="email"
-              id={`${uid}-email`}
-              data-w2-email
-              placeholder="예: team@example.com"
-              autoComplete="email"
-              aria-describedby={`${uid}-email-error ${uid}-email-metrics`}
-            />
-          </label>
-          <p
-            data-w2-email-metrics
-            id={`${uid}-email-metrics`}
-            className="w2-metrics"
-          >
-            0자 · 0 byte (UTF-8)
-          </p>
-          <p data-w2-cta-error id={`${uid}-email-error`} className="w2-error" />
-          <button type="submit" data-w2-cta-submit className="w2-primary">
-            설계 체크리스트 받기
-          </button>
-        </form>
-        <p data-w2-cta-result className="w2-success" hidden>
-          신청 내용 확인 완료 · 실제 이메일은 보내지 않아요.
+      <section className="w2-cta reference-cta">
+        <span className="w2-eyebrow">팀의 다음 프로젝트를 준비하세요</span>
+        <h3>
+          흩어진 기록을 모으고,
+          <br />
+          함께 일을 시작하세요.
+        </h3>
+        <p>
+          작은 프로젝트부터 팀 노트로 정리해 보세요.
+          <br />
+          지금 바로 무료로 시작할 수 있습니다.
         </p>
+        <div className="reference-actions" aria-label="행동 버튼 배치 예시">
+          <span className="reference-primary">
+            무료로 시작하기 <span aria-hidden="true">→</span>
+          </span>
+          <span className="reference-secondary">도입 문의</span>
+        </div>
         <small>
-          이 화면은 체험용이며 입력한 주소를 외부로 전송하지 않습니다.
+          주 행동은 하나로 강조하고, 다른 선택은 보조 행동으로 구분합니다.
         </small>
       </section>
+      <div className="reference-labels">
+        <p>
+          <strong>제안</strong>무엇을 시작하는지 구체적으로 전달합니다.
+        </p>
+        <p>
+          <strong>주 행동</strong>읽은 내용을 실행으로 연결합니다.
+        </p>
+        <p>
+          <strong>보조 행동</strong>바로 시작하기 어려운 사용자의 대안을 둡니다.
+        </p>
+      </div>
     </WaveFrame>
   );
 }

@@ -1,4 +1,5 @@
 "use client";
+import { isReferenceDemo } from "@/demos/presentation.mjs";
 import HtmlSimulationFrame from "./HtmlSimulationFrame";
 import { simulationDocument } from "@/lib/html-simulation";
 import { DemoSelect } from "@/demos/select-controls";
@@ -65,10 +66,12 @@ function Preview({
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const g = guides[term.demoId];
-  playback.register(term.id, g);
+  const reference = isReferenceDemo(term.demoId) && !term.customSimulation;
+  if (!reference) playback.register(term.id, g);
   const snapshot = useSyncExternalStore(
-    (fn) => playback.subscribe(term.id, fn),
-    () => playback.getSnapshot(term.id),
+    (fn) => (reference ? () => {} : playback.subscribe(term.id, fn)),
+    () =>
+      reference ? serverSnapshots[term.demoId] : playback.getSnapshot(term.id),
     () => serverSnapshots[term.demoId],
   );
   useEffect(() => {
@@ -240,6 +243,7 @@ function Detail({
     return () => resize.disconnect();
   }, []);
   const custom = term.customSimulation;
+  const reference = isReferenceDemo(term.demoId) && !custom;
   const actualFormat = custom ? "html" : format;
   const parts = custom
     ? [
@@ -332,26 +336,32 @@ function Detail({
             <section
               className="experience-panel"
               data-demo={term.demoId}
-              aria-label="UI 직접 체험"
+              aria-label={reference ? "UI 화면 예시" : "UI 직접 체험"}
             >
               <div className="experience-heading">
-                <div className="mode-tabs">
-                  <button
-                    className={mode === "live" ? "active" : ""}
-                    onClick={() => setMode("live")}
-                  >
-                    <MousePointer2 size={14} />
-                    직접 체험
-                  </button>
-                  <button
-                    className={mode === "observe" ? "active" : ""}
-                    onClick={() => setMode("observe")}
-                  >
-                    <Sparkles size={13} />
-                    동작 살펴보기
-                  </button>
-                </div>
-                <span className="prototype-badge">LIVE</span>
+                {reference ? (
+                  <strong className="reference-panel-title">화면 예시</strong>
+                ) : (
+                  <div className="mode-tabs">
+                    <button
+                      className={mode === "live" ? "active" : ""}
+                      onClick={() => setMode("live")}
+                    >
+                      <MousePointer2 size={14} />
+                      직접 체험
+                    </button>
+                    <button
+                      className={mode === "observe" ? "active" : ""}
+                      onClick={() => setMode("observe")}
+                    >
+                      <Sparkles size={13} />
+                      동작 살펴보기
+                    </button>
+                  </div>
+                )}
+                <span className="prototype-badge">
+                  {reference ? "REFERENCE" : "LIVE"}
+                </span>
               </div>
               <div className="demo-toolbar">
                 <div className="device-switch" aria-label="체험 화면 폭">
@@ -372,7 +382,7 @@ function Detail({
                     <span>모바일</span>
                   </button>
                 </div>
-                {mode === "live" && (
+                {mode === "live" && !reference && (
                   <button
                     className="icon-button"
                     aria-label="체험 초기화"
@@ -382,7 +392,7 @@ function Detail({
                   </button>
                 )}
               </div>
-              {mode === "live" ? (
+              {mode === "live" || reference ? (
                 <SimulationExperience
                   key={term.id}
                   id={term.demoId}
@@ -1042,7 +1052,7 @@ export default function Catalog({
           <div className="collection-bottom">
             <span>
               <MousePointer2 size={14} />
-              카드를 열어 직접 조작하고 코드를 확인해 보세요.
+              카드를 열어 화면 구성과 사용 방법, 코드를 확인해 보세요.
             </span>
             <span>대표 UI {initialTerms.length}개 · 인터랙티브 사전</span>
           </div>
