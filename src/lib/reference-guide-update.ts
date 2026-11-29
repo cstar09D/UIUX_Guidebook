@@ -1,3 +1,4 @@
+import heroBaseline from "./hero-guide-baseline.json";
 import baseline from "./reference-guide-baseline.json";
 import { detailedGuides, type DetailedGuide } from "./guide-content";
 export const referenceGuideIds = Object.keys(baseline);
@@ -34,5 +35,7 @@ export function mergeReferenceGuide(
       );
     return value;
   };
-  return old && next ? merge(current, old, next) : current;
+  if (!old || !next) return current;
+  const updated = merge(current, old, next);
+  return id === "hero-section" ? merge(updated, heroBaseline, next) : updated;
 }

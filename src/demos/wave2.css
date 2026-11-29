@@ -2158,3 +2158,47 @@
 .is-preview .reference-hero .reference-product-progress{margin-top:7px}
 .is-preview:is(.scene-hero-section,.scene-bento-grid,.scene-feature-section,.scene-cta-section) .w2-card{width:370px;max-width:none;flex:none;transform:scale(.78);transform-origin:top center}
 .is-preview.scene-bento-grid .w2-card{width:410px;transform:scale(.7)}
+/* A hero is the prominent introduction of a page, shown in its page context. */
+.canonical-hero-scene{padding:18px;min-height:0;background:#eef3f8;display:block}
+.reference-site-shell{width:100%;max-width:800px;margin:auto;border:1px solid #dce4ed;background:#fff;border-radius:8px;overflow:hidden;color:#243b42;box-shadow:0 5px 18px #203f4807}
+.reference-site-header{height:47px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 22px;background:#fff}
+.reference-site-header>strong{font-family:Georgia,serif;font-size:23px;font-weight:600;letter-spacing:-1px;color:#254e52;white-space:nowrap}
+.reference-site-header>strong>span{font:9px Arial,sans-serif;letter-spacing:1px;margin-left:4px}
+.reference-site-header nav{display:flex;align-items:center;gap:18px;color:#647a7f;font-size:10px;white-space:nowrap}
+.reference-site-menu{display:none;color:#48676c;font-size:18px}
+.canonical-hero{position:relative;min-height:280px;display:flex;align-items:center;isolation:isolate;overflow:hidden}
+.canonical-hero-landscape{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.canonical-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,#102f40b8,#153b4540 65%,#173f4515);z-index:-1}
+.canonical-hero-content{padding:36px 34px;position:relative;max-width:100%;color:#fff}
+.canonical-hero-content>span:first-child{font-size:8px;letter-spacing:2px;color:#e1ebdf}
+.canonical-hero-content h2{font-size:34px;line-height:1.32;font-weight:700;letter-spacing:-1.1px;margin:16px 0;color:#fff}
+.canonical-hero-content p{font-size:12px;line-height:1.7;color:#e1ebe8;margin:0 0 23px;overflow-wrap:anywhere}
+.canonical-hero-cta{display:inline-flex;align-items:center;gap:20px;padding:10px 15px;border:1px solid #f8faf6b3;background:#f9fbf5;color:#234950;font-size:10px;line-height:1.5;border-radius:3px}
+.canonical-after-hero{padding:20px 22px 22px;background:#fff}
+.canonical-after-hero>div:first-child{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.canonical-after-hero strong{font-size:14px;color:#2d4e55}
+.canonical-after-hero>div>span{font-size:9px;color:#91a0a4}
+.canonical-destination-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.canonical-destination-row>i{height:38px;border-radius:3px;background:linear-gradient(135deg,#d3e0dd,#aac4c2)}
+.canonical-destination-row>i:nth-child(2){background:linear-gradient(135deg,#d2d7c2,#aabdaa)}
+.canonical-destination-row>i:nth-child(3){background:linear-gradient(135deg,#e5daca,#c9bca6)}
+@media(max-width:420px){.reference-site-header{padding:0 16px;height:43px}.reference-site-header nav{display:none}.reference-site-menu{display:block}.canonical-hero{min-height:300px}.canonical-hero-content{padding:32px 20px}.canonical-hero-content h2{font-size:29px}.canonical-hero-content p{font-size:11px}.canonical-after-hero{padding:18px 16px}}
+.is-preview.canonical-hero-scene{padding:9px;min-height:200px;height:200px;display:block}
+.is-preview .reference-site-shell{border-radius:6px}
+.is-preview .reference-site-header{height:25px;padding:0 12px}
+.is-preview .reference-site-header>strong{font-size:14px}
+.is-preview .reference-site-header>strong>span{font-size:6px}
+.is-preview .reference-site-header nav{display:flex;font-size:6px;gap:9px}
+.is-preview .reference-site-menu{display:none}
+.is-preview .canonical-hero{min-height:117px}
+.is-preview .canonical-hero-content{padding:14px 18px}
+.is-preview .canonical-hero-content>span:first-child{font-size:5px;letter-spacing:1px}
+.is-preview .canonical-hero-content h2{font-size:18px;letter-spacing:-.5px;margin:7px 0}
+.is-preview .canonical-hero-content p{font-size:6px;margin:0 0 9px;line-height:1.5}
+.is-preview .canonical-hero-cta{font-size:6px;gap:10px;padding:4px 8px}
+.is-preview .canonical-after-hero{padding:9px 12px}
+.is-preview .canonical-after-hero strong{font-size:8px}
+.is-preview .canonical-after-hero>div>span{font-size:5px}
+.is-preview .canonical-destination-row{gap:5px;margin-top:7px}
+.is-preview .canonical-destination-row>i{height:15px}
+.is-preview .reference-site-shell{width:380px;max-width:none;transform:scale(.79);transform-origin:top left}

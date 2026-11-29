@@ -183,80 +183,100 @@ export function NavBarScene({
   );
 }
 export function HeroScene({ preview = false, reduced = false }: WaveProps) {
-  const root = useRef<HTMLDivElement>(null);
   return (
-    <WaveFrame
-      root={root}
-      id="hero-section"
-      title="첫 화면의 대표 영역"
-      preview={preview}
-      reduced={reduced}
+    <div
+      data-expansion="hero-section"
+      className={`scene w2-scene scene-hero-section canonical-hero-scene ${preview ? "is-preview" : ""} ${reduced ? "is-reduced" : ""}`}
     >
-      <section className="w2-hero reference-hero">
-        <div className="reference-hero-copy">
-          <span className="w2-eyebrow">TEAM NOTES · 팀을 위한 협업 노트</span>
-          <h3>
-            흩어진 아이디어를
-            <br />
-            하나의 실행으로.
-          </h3>
-          <p>
-            자료와 회의 기록을 한곳에 모으고, 담당자와 다음 할 일을 명확하게
-            정리하세요.
-          </p>
-          <div className="reference-actions" aria-label="행동 버튼 배치 예시">
-            <span className="reference-primary">
-              무료로 시작하기 <span aria-hidden="true">→</span>
+      <div className="reference-site-shell">
+        <header className="reference-site-header">
+          <strong>
+            morrow<span> travel</span>
+          </strong>
+          <nav aria-label="페이지 헤더 배치 예시">
+            <span>여행지</span>
+            <span>숙소</span>
+            <span>여행 이야기</span>
+          </nav>
+          <span className="reference-site-menu" aria-hidden="true">
+            ☰
+          </span>
+        </header>
+        <section className="canonical-hero" aria-label="히어로 섹션">
+          <svg
+            className="canonical-hero-landscape"
+            viewBox="0 0 800 460"
+            preserveAspectRatio="xMidYMid slice"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="hero-sky" x2="0" y2="1">
+                <stop stopColor="#b4cfd2" />
+                <stop offset="1" stopColor="#e6dfc7" />
+              </linearGradient>
+              <linearGradient id="hero-water" x2="0" y2="1">
+                <stop stopColor="#487f87" />
+                <stop offset="1" stopColor="#234e58" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#hero-sky)" d="M0 0h800v460H0z" />
+            <circle cx="645" cy="95" r="43" fill="#fff2cf" opacity=".8" />
+            <path
+              fill="#73969b"
+              d="m0 256 90-55 55 14 92-92 61 45 72-39 70 80 74-15 80 62 102-87 104 80v211H0z"
+            />
+            <path
+              fill="#476f73"
+              d="m0 252 77-35 55 43 90-42 60 72 66-40 87 53 91-22 72 42 99-84 103 20v201H0z"
+            />
+            <path
+              fill="url(#hero-water)"
+              d="M0 294q220-28 470 25t330-1v142H0z"
+            />
+            <path fill="#c7c6a6" d="M800 259q-101 56-99 94t-121 107h220z" />
+            <path
+              d="M795 294q-80 44-78 64t-109 102"
+              fill="none"
+              stroke="#efead3"
+              strokeWidth="5"
+              opacity=".6"
+            />
+            <path
+              d="M80 355h170m53 28h196m-379 35h226"
+              stroke="#b4ceca"
+              strokeWidth="2"
+              opacity=".22"
+            />
+          </svg>
+          <div className="canonical-hero-shade" />
+          <div className="canonical-hero-content">
+            <span>FIND YOUR NEXT ESCAPE</span>
+            <h2>
+              일상에서 잠시,
+              <br />더 멀리 떠나보세요.
+            </h2>
+            <p>낯선 풍경과 새로운 순간을 만나는 여행.</p>
+            <span className="canonical-hero-cta">
+              여행 둘러보기 <span aria-hidden="true">→</span>
             </span>
-            <span className="reference-secondary">제품 둘러보기</span>
           </div>
-          <small>첫 화면에서 서비스의 가치와 다음 행동을 전달합니다.</small>
-        </div>
-        <div
-          className="reference-product"
-          aria-label="협업 노트 제품 화면 예시"
+        </section>
+        <section
+          className="canonical-after-hero"
+          aria-label="히어로 다음 본문 예시"
         >
-          <div className="reference-product-bar">
-            <i />
-            <i />
-            <i />
-            <span>팀 작업 공간</span>
+          <div>
+            <strong>이번 주 추천 여행</strong>
+            <span>나에게 맞는 여행을 찾아보세요.</span>
           </div>
-          <div className="reference-product-body">
-            <span className="w2-eyebrow">이번 주 프로젝트</span>
-            <strong>다음 출시를 함께 준비해요</strong>
-            <div className="reference-task">
-              <i className="is-done" />
-              자료 조사 정리<span>완료</span>
-            </div>
-            <div className="reference-task">
-              <i className="is-done" />
-              화면 설계 검토<span>완료</span>
-            </div>
-            <div className="reference-task">
-              <i />
-              개발 전달 준비<span>진행 중</span>
-            </div>
-            <div className="reference-product-progress">
-              <i />
-            </div>
-            <small>작업 3개 중 2개 완료</small>
+          <div className="canonical-destination-row" aria-hidden="true">
+            <i />
+            <i />
+            <i />
           </div>
-        </div>
-      </section>
-      <div className="reference-labels">
-        <p>
-          <strong>제목·설명</strong>누구에게 어떤 가치를 주는지 알립니다.
-        </p>
-        <p>
-          <strong>대표 행동</strong>가장 중요한 다음 행동을 강조합니다.
-        </p>
-        <p>
-          <strong>시각 자료</strong>제품이 제공하는 경험을 구체적으로
-          보여줍니다.
-        </p>
+        </section>
       </div>
-    </WaveFrame>
+    </div>
   );
 }
 export function BentoScene({ preview = false, reduced = false }: WaveProps) {
