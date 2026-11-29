@@ -588,13 +588,16 @@ function setupFiltering(rows) {
   const error = document.createElement("p");
   error.className = "advanced-error";
   error.role = "alert";
+  error.hidden = true;
   chips.before(error);
   const allowed = () => {
     if (failure.checked) {
+      error.hidden = false;
       error.textContent =
         "조회에 실패했어요. 적용 조건과 기존 결과를 유지합니다. 실패 모의를 해제하고 다시 선택하세요.";
       return false;
     }
+    error.hidden = true;
     error.textContent = "";
     return true;
   };
@@ -604,7 +607,8 @@ function setupFiltering(rows) {
     open = false,
     active = 0,
     typed = "",
-    typedAt = 0;
+    typedAt = 0,
+    appliedSort = sort.value;
   function place() {
     if (!open) return;
     const r = select.getBoundingClientRect(),
@@ -633,6 +637,7 @@ function setupFiltering(rows) {
     place();
   }
   function render() {
+    error.hidden = true;
     error.textContent = "";
     const shown = sortRows(filterRows(rows, kind, mine), sort.value);
     renderSelect();
@@ -771,6 +776,22 @@ function setupFiltering(rows) {
   });
   window.addEventListener("resize", place);
   window.addEventListener("scroll", place, true);
+  sort.onchange = () => {
+    if (!allowed()) {
+      sort.value = appliedSort;
+      return;
+    }
+    appliedSort = sort.value;
+    render();
+  };
+  root.querySelector("[data-filter-reset]").onclick = () => {
+    kind = "all";
+    mine = false;
+    sort.value = "original";
+    appliedSort = "original";
+    open = false;
+    render();
+  };
   check.onchange = () => {
     if (!allowed()) {
       check.checked = mine;

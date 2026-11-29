@@ -1,0 +1,212 @@
+[
+  {
+    "label": "HTML low sort",
+    "order": [
+      "plan",
+      "research",
+      "guide",
+      "tokens"
+    ],
+    "sort": "low",
+    "error": "",
+    "mine": false
+  },
+  {
+    "label": "HTML failed sort",
+    "order": [
+      "plan",
+      "research",
+      "guide",
+      "tokens"
+    ],
+    "sort": "low",
+    "error": "조회에 실패했어요. 적용 조건과 기존 결과를 유지합니다. 실패 모의를 해제하고 다시 선택하세요.",
+    "mine": false
+  },
+  {
+    "label": "HTML reset",
+    "order": [
+      "guide",
+      "research",
+      "tokens",
+      "plan"
+    ],
+    "sort": "original",
+    "error": "",
+    "mine": false
+  },
+  {
+    "label": "Load More failure",
+    "count": "2 / 6개"
+  },
+  {
+    "label": "Load More retry",
+    "count": "4 / 6개"
+  },
+  {
+    "label": "Load More end",
+    "count": "6 / 6개 · 모두 불러왔어요."
+  },
+  {
+    "label": "Load More cancelled request stays cancelled",
+    "count": "2 / 6개"
+  },
+  {
+    "label": "Infinite failure preserves list",
+    "count": "6 / 18개",
+    "ids": [
+      "post-1",
+      "post-2",
+      "post-3",
+      "post-4",
+      "post-5",
+      "post-6"
+    ],
+    "status": "추가 조회 실패 · 기존 항목과 페이지 위치를 유지했어요. 실패 모의를 해제하고 다시 불러오세요."
+  },
+  {
+    "label": "Infinite retry without duplicates",
+    "count": "12 / 18개",
+    "ids": [
+      "post-1",
+      "post-2",
+      "post-3",
+      "post-4",
+      "post-5",
+      "post-6",
+      "post-7",
+      "post-8",
+      "post-9",
+      "post-10",
+      "post-11",
+      "post-12"
+    ],
+    "status": "6개 추가 · 현재 12개. 초점은 이동하지 않았어요."
+  },
+  {
+    "label": "Infinite end",
+    "count": "18 / 18개",
+    "ids": [
+      "post-1",
+      "post-2",
+      "post-3",
+      "post-4",
+      "post-5",
+      "post-6",
+      "post-7",
+      "post-8",
+      "post-9",
+      "post-10",
+      "post-11",
+      "post-12",
+      "post-13",
+      "post-14",
+      "post-15",
+      "post-16",
+      "post-17",
+      "post-18"
+    ],
+    "status": "18개를 모두 불러왔어요. 마지막 항목입니다."
+  },
+  {
+    "label": "Menu Escape restores trigger",
+    "focus": "동작 메뉴"
+  },
+  {
+    "label": "Menu Tab exits to next action",
+    "focus": "노트 열기"
+  },
+  {
+    "label": "Manual tabs arrow preserves selected panel",
+    "selected": "개요"
+  },
+  {
+    "label": "Manual tabs Enter activates panel",
+    "selected": "활동"
+  },
+  {
+    "label": "Drawer selection moves focus to destination",
+    "focus": "저장한 노트"
+  },
+  {
+    "label": "Drawer Escape restores opener",
+    "focus": "탐색 메뉴 열기"
+  },
+  {
+    "label": "Drag keyboard alternative moves row",
+    "order": [
+      "design",
+      "research",
+      "prototype"
+    ]
+  },
+  {
+    "label": "Drag reset",
+    "order": [
+      "research",
+      "design",
+      "prototype"
+    ]
+  },
+  {
+    "label": "Pointer drag reorders rows",
+    "order": [
+      "design",
+      "research",
+      "prototype"
+    ]
+  },
+  {
+    "label": "HTML mobile keyboard low",
+    "order": [
+      "plan",
+      "research",
+      "guide",
+      "tokens"
+    ],
+    "sort": "low",
+    "error": "",
+    "mine": false
+  },
+  {
+    "label": "HTML mobile physical high",
+    "order": [
+      "guide",
+      "tokens",
+      "research",
+      "plan"
+    ],
+    "sort": "high",
+    "error": "",
+    "mine": false
+  },
+  {
+    "label": "HTML mobile rejected sort preserves high",
+    "order": [
+      "guide",
+      "tokens",
+      "research",
+      "plan"
+    ],
+    "sort": "high",
+    "error": "조회에 실패했어요. 적용 조건과 기존 결과를 유지합니다. 실패 모의를 해제하고 다시 선택하세요.",
+    "mine": false
+  },
+  {
+    "label": "HTML mobile final reset",
+    "order": [
+      "guide",
+      "research",
+      "tokens",
+      "plan"
+    ],
+    "sort": "original",
+    "error": "",
+    "mine": false,
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4,
+    "errorHidden": true
+  }
+]

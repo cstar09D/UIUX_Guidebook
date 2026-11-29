@@ -1,0 +1,1994 @@
+[
+  {
+    "term": "accordion",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "accordion",
+    "device": "PC",
+    "state": "single",
+    "illustration": true
+  },
+  {
+    "term": "accordion",
+    "device": "PC",
+    "state": "multiple",
+    "illustration": true
+  },
+  {
+    "term": "accordion",
+    "device": "PC",
+    "state": "critical",
+    "illustration": true
+  },
+  {
+    "term": "accordion",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "accordion",
+    "device": "모바일",
+    "state": "single",
+    "illustration": true
+  },
+  {
+    "term": "accordion",
+    "device": "모바일",
+    "state": "multiple",
+    "illustration": true
+  },
+  {
+    "term": "accordion",
+    "device": "모바일",
+    "state": "critical",
+    "illustration": true
+  },
+  {
+    "term": "data-grid",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "data-grid",
+    "device": "PC",
+    "state": "browse",
+    "illustration": true
+  },
+  {
+    "term": "data-grid",
+    "device": "PC",
+    "state": "edit",
+    "illustration": true
+  },
+  {
+    "term": "data-grid",
+    "device": "PC",
+    "state": "invalid",
+    "illustration": true
+  },
+  {
+    "term": "data-grid",
+    "device": "PC",
+    "state": "save-error",
+    "illustration": true
+  },
+  {
+    "term": "data-grid",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "data-grid",
+    "device": "모바일",
+    "state": "browse",
+    "illustration": true
+  },
+  {
+    "term": "data-grid",
+    "device": "모바일",
+    "state": "edit",
+    "illustration": true
+  },
+  {
+    "term": "data-grid",
+    "device": "모바일",
+    "state": "invalid",
+    "illustration": true
+  },
+  {
+    "term": "data-grid",
+    "device": "모바일",
+    "state": "save-error",
+    "illustration": true
+  },
+  {
+    "term": "tabs",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "tabs",
+    "device": "PC",
+    "state": "automatic",
+    "illustration": true
+  },
+  {
+    "term": "tabs",
+    "device": "PC",
+    "state": "manual",
+    "illustration": true
+  },
+  {
+    "term": "tabs",
+    "device": "PC",
+    "state": "error",
+    "illustration": true
+  },
+  {
+    "term": "tabs",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "tabs",
+    "device": "모바일",
+    "state": "automatic",
+    "illustration": true
+  },
+  {
+    "term": "tabs",
+    "device": "모바일",
+    "state": "manual",
+    "illustration": true
+  },
+  {
+    "term": "tabs",
+    "device": "모바일",
+    "state": "error",
+    "illustration": true
+  },
+  {
+    "term": "breadcrumb",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "breadcrumb",
+    "device": "PC",
+    "state": "deep",
+    "illustration": true
+  },
+  {
+    "term": "breadcrumb",
+    "device": "PC",
+    "state": "parent",
+    "illustration": true
+  },
+  {
+    "term": "breadcrumb",
+    "device": "PC",
+    "state": "long",
+    "illustration": true
+  },
+  {
+    "term": "breadcrumb",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "breadcrumb",
+    "device": "모바일",
+    "state": "deep",
+    "illustration": true
+  },
+  {
+    "term": "breadcrumb",
+    "device": "모바일",
+    "state": "parent",
+    "illustration": true
+  },
+  {
+    "term": "breadcrumb",
+    "device": "모바일",
+    "state": "long",
+    "illustration": true
+  },
+  {
+    "term": "pagination",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "pagination",
+    "device": "PC",
+    "state": "first",
+    "illustration": true
+  },
+  {
+    "term": "pagination",
+    "device": "PC",
+    "state": "middle",
+    "illustration": true
+  },
+  {
+    "term": "pagination",
+    "device": "PC",
+    "state": "last",
+    "illustration": true
+  },
+  {
+    "term": "pagination",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "pagination",
+    "device": "모바일",
+    "state": "first",
+    "illustration": true
+  },
+  {
+    "term": "pagination",
+    "device": "모바일",
+    "state": "middle",
+    "illustration": true
+  },
+  {
+    "term": "pagination",
+    "device": "모바일",
+    "state": "last",
+    "illustration": true
+  },
+  {
+    "term": "navigation-drawer",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "navigation-drawer",
+    "device": "PC",
+    "state": "open",
+    "illustration": true
+  },
+  {
+    "term": "navigation-drawer",
+    "device": "PC",
+    "state": "destination",
+    "illustration": true
+  },
+  {
+    "term": "navigation-drawer",
+    "device": "PC",
+    "state": "wide",
+    "illustration": true
+  },
+  {
+    "term": "navigation-drawer",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "navigation-drawer",
+    "device": "모바일",
+    "state": "open",
+    "illustration": true
+  },
+  {
+    "term": "navigation-drawer",
+    "device": "모바일",
+    "state": "destination",
+    "illustration": true
+  },
+  {
+    "term": "navigation-drawer",
+    "device": "모바일",
+    "state": "wide",
+    "illustration": true
+  },
+  {
+    "term": "bottom-navigation",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "bottom-navigation",
+    "device": "PC",
+    "state": "home",
+    "illustration": true
+  },
+  {
+    "term": "bottom-navigation",
+    "device": "PC",
+    "state": "return",
+    "illustration": true
+  },
+  {
+    "term": "bottom-navigation",
+    "device": "PC",
+    "state": "desktop",
+    "illustration": true
+  },
+  {
+    "term": "bottom-navigation",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "bottom-navigation",
+    "device": "모바일",
+    "state": "home",
+    "illustration": true
+  },
+  {
+    "term": "bottom-navigation",
+    "device": "모바일",
+    "state": "return",
+    "illustration": true
+  },
+  {
+    "term": "bottom-navigation",
+    "device": "모바일",
+    "state": "desktop",
+    "illustration": true
+  },
+  {
+    "term": "menu-button",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "menu-button",
+    "device": "PC",
+    "state": "open",
+    "illustration": true
+  },
+  {
+    "term": "menu-button",
+    "device": "PC",
+    "state": "pinned",
+    "illustration": true
+  },
+  {
+    "term": "menu-button",
+    "device": "PC",
+    "state": "archive",
+    "illustration": true
+  },
+  {
+    "term": "menu-button",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "menu-button",
+    "device": "모바일",
+    "state": "open",
+    "illustration": true
+  },
+  {
+    "term": "menu-button",
+    "device": "모바일",
+    "state": "pinned",
+    "illustration": true
+  },
+  {
+    "term": "menu-button",
+    "device": "모바일",
+    "state": "archive",
+    "illustration": true
+  },
+  {
+    "term": "stepper",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "stepper",
+    "device": "PC",
+    "state": "current",
+    "illustration": true
+  },
+  {
+    "term": "stepper",
+    "device": "PC",
+    "state": "invalid",
+    "illustration": true
+  },
+  {
+    "term": "stepper",
+    "device": "PC",
+    "state": "review",
+    "illustration": true
+  },
+  {
+    "term": "stepper",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "stepper",
+    "device": "모바일",
+    "state": "current",
+    "illustration": true
+  },
+  {
+    "term": "stepper",
+    "device": "모바일",
+    "state": "invalid",
+    "illustration": true
+  },
+  {
+    "term": "stepper",
+    "device": "모바일",
+    "state": "review",
+    "illustration": true
+  },
+  {
+    "term": "tree-view",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "tree-view",
+    "device": "PC",
+    "state": "closed",
+    "illustration": true
+  },
+  {
+    "term": "tree-view",
+    "device": "PC",
+    "state": "open",
+    "illustration": true
+  },
+  {
+    "term": "tree-view",
+    "device": "PC",
+    "state": "selected",
+    "illustration": true
+  },
+  {
+    "term": "tree-view",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "tree-view",
+    "device": "모바일",
+    "state": "closed",
+    "illustration": true
+  },
+  {
+    "term": "tree-view",
+    "device": "모바일",
+    "state": "open",
+    "illustration": true
+  },
+  {
+    "term": "tree-view",
+    "device": "모바일",
+    "state": "selected",
+    "illustration": true
+  },
+  {
+    "term": "carousel",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "carousel",
+    "device": "PC",
+    "state": "first",
+    "illustration": true
+  },
+  {
+    "term": "carousel",
+    "device": "PC",
+    "state": "second",
+    "illustration": true
+  },
+  {
+    "term": "carousel",
+    "device": "PC",
+    "state": "wrap",
+    "illustration": true
+  },
+  {
+    "term": "carousel",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "carousel",
+    "device": "모바일",
+    "state": "first",
+    "illustration": true
+  },
+  {
+    "term": "carousel",
+    "device": "모바일",
+    "state": "second",
+    "illustration": true
+  },
+  {
+    "term": "carousel",
+    "device": "모바일",
+    "state": "wrap",
+    "illustration": true
+  },
+  {
+    "term": "data-table",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 10
+  },
+  {
+    "term": "data-table",
+    "device": "PC",
+    "state": "rows",
+    "illustration": true
+  },
+  {
+    "term": "data-table",
+    "device": "PC",
+    "state": "none",
+    "illustration": true
+  },
+  {
+    "term": "data-table",
+    "device": "PC",
+    "state": "failed",
+    "illustration": true
+  },
+  {
+    "term": "data-table",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 10
+  },
+  {
+    "term": "data-table",
+    "device": "모바일",
+    "state": "rows",
+    "illustration": true
+  },
+  {
+    "term": "data-table",
+    "device": "모바일",
+    "state": "none",
+    "illustration": true
+  },
+  {
+    "term": "data-table",
+    "device": "모바일",
+    "state": "failed",
+    "illustration": true
+  },
+  {
+    "term": "sorting",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "sorting",
+    "device": "PC",
+    "state": "original",
+    "illustration": true
+  },
+  {
+    "term": "sorting",
+    "device": "PC",
+    "state": "low",
+    "illustration": true
+  },
+  {
+    "term": "sorting",
+    "device": "PC",
+    "state": "high",
+    "illustration": true
+  },
+  {
+    "term": "sorting",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "sorting",
+    "device": "모바일",
+    "state": "original",
+    "illustration": true
+  },
+  {
+    "term": "sorting",
+    "device": "모바일",
+    "state": "low",
+    "illustration": true
+  },
+  {
+    "term": "sorting",
+    "device": "모바일",
+    "state": "high",
+    "illustration": true
+  },
+  {
+    "term": "filtering",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "filtering",
+    "device": "PC",
+    "state": "all",
+    "illustration": true
+  },
+  {
+    "term": "filtering",
+    "device": "PC",
+    "state": "combined",
+    "illustration": true
+  },
+  {
+    "term": "filtering",
+    "device": "PC",
+    "state": "zero",
+    "illustration": true
+  },
+  {
+    "term": "filtering",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "filtering",
+    "device": "모바일",
+    "state": "all",
+    "illustration": true
+  },
+  {
+    "term": "filtering",
+    "device": "모바일",
+    "state": "combined",
+    "illustration": true
+  },
+  {
+    "term": "filtering",
+    "device": "모바일",
+    "state": "zero",
+    "illustration": true
+  },
+  {
+    "term": "load-more",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "load-more",
+    "device": "PC",
+    "state": "start",
+    "illustration": true
+  },
+  {
+    "term": "load-more",
+    "device": "PC",
+    "state": "appended",
+    "illustration": true
+  },
+  {
+    "term": "load-more",
+    "device": "PC",
+    "state": "failed",
+    "illustration": true
+  },
+  {
+    "term": "load-more",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "load-more",
+    "device": "모바일",
+    "state": "start",
+    "illustration": true
+  },
+  {
+    "term": "load-more",
+    "device": "모바일",
+    "state": "appended",
+    "illustration": true
+  },
+  {
+    "term": "load-more",
+    "device": "모바일",
+    "state": "failed",
+    "illustration": true
+  },
+  {
+    "term": "drag-and-drop",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "drag-and-drop",
+    "device": "PC",
+    "state": "before",
+    "illustration": true
+  },
+  {
+    "term": "drag-and-drop",
+    "device": "PC",
+    "state": "candidate",
+    "illustration": true
+  },
+  {
+    "term": "drag-and-drop",
+    "device": "PC",
+    "state": "moved",
+    "illustration": true
+  },
+  {
+    "term": "drag-and-drop",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "drag-and-drop",
+    "device": "모바일",
+    "state": "before",
+    "illustration": true
+  },
+  {
+    "term": "drag-and-drop",
+    "device": "모바일",
+    "state": "candidate",
+    "illustration": true
+  },
+  {
+    "term": "drag-and-drop",
+    "device": "모바일",
+    "state": "moved",
+    "illustration": true
+  },
+  {
+    "term": "command-palette",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "command-palette",
+    "device": "PC",
+    "state": "open",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "command-palette",
+    "device": "PC",
+    "state": "empty",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "command-palette",
+    "device": "PC",
+    "state": "loading",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "command-palette",
+    "device": "PC",
+    "state": "error",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "command-palette",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "command-palette",
+    "device": "모바일",
+    "state": "open",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "command-palette",
+    "device": "모바일",
+    "state": "empty",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "command-palette",
+    "device": "모바일",
+    "state": "loading",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "command-palette",
+    "device": "모바일",
+    "state": "error",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "PC",
+    "state": "initial",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "PC",
+    "state": "ready",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "PC",
+    "state": "loading",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "PC",
+    "state": "error",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "PC",
+    "state": "end",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "모바일",
+    "state": "initial",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "모바일",
+    "state": "ready",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "모바일",
+    "state": "loading",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "모바일",
+    "state": "error",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "infinite-scroll",
+    "device": "모바일",
+    "state": "end",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "swipe-actions",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "swipe-actions",
+    "device": "PC",
+    "state": "closed",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "swipe-actions",
+    "device": "PC",
+    "state": "dragging",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "swipe-actions",
+    "device": "PC",
+    "state": "open",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "swipe-actions",
+    "device": "PC",
+    "state": "pending",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "swipe-actions",
+    "device": "PC",
+    "state": "deleted",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "swipe-actions",
+    "device": "PC",
+    "state": "error",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "swipe-actions",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "swipe-actions",
+    "device": "모바일",
+    "state": "closed",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "swipe-actions",
+    "device": "모바일",
+    "state": "dragging",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "swipe-actions",
+    "device": "모바일",
+    "state": "open",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "swipe-actions",
+    "device": "모바일",
+    "state": "pending",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "swipe-actions",
+    "device": "모바일",
+    "state": "deleted",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "swipe-actions",
+    "device": "모바일",
+    "state": "error",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "PC",
+    "state": "idle",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "PC",
+    "state": "pulling",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "PC",
+    "state": "armed",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "PC",
+    "state": "loading",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "PC",
+    "state": "success",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "PC",
+    "state": "error",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "모바일",
+    "state": "idle",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "모바일",
+    "state": "pulling",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "모바일",
+    "state": "armed",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "모바일",
+    "state": "loading",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "모바일",
+    "state": "success",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "pull-to-refresh",
+    "device": "모바일",
+    "state": "error",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "mega-menu",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "PC",
+    "state": "closed",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "PC",
+    "state": "products",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "PC",
+    "state": "resources",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "PC",
+    "state": "selected",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "PC",
+    "state": "mobile",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "모바일",
+    "state": "closed",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "모바일",
+    "state": "products",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "모바일",
+    "state": "resources",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "모바일",
+    "state": "selected",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "mega-menu",
+    "device": "모바일",
+    "state": "mobile",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 4
+  },
+  {
+    "term": "navigation-bar",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "navigation-bar",
+    "device": "PC",
+    "state": "home",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "navigation-bar",
+    "device": "PC",
+    "state": "products",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "navigation-bar",
+    "device": "PC",
+    "state": "menu",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "navigation-bar",
+    "device": "PC",
+    "state": "compact",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "navigation-bar",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "navigation-bar",
+    "device": "모바일",
+    "state": "home",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "navigation-bar",
+    "device": "모바일",
+    "state": "products",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "navigation-bar",
+    "device": "모바일",
+    "state": "menu",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "navigation-bar",
+    "device": "모바일",
+    "state": "compact",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "table-of-contents",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "PC",
+    "state": "first",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "PC",
+    "state": "middle",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "PC",
+    "state": "last",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "PC",
+    "state": "compact",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "모바일",
+    "state": "first",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "모바일",
+    "state": "middle",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "모바일",
+    "state": "last",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "table-of-contents",
+    "device": "모바일",
+    "state": "compact",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 0
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "PC",
+    "state": "first",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "PC",
+    "state": "middle",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "PC",
+    "state": "last",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "PC",
+    "state": "compact",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "모바일",
+    "state": "first",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "모바일",
+    "state": "middle",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "모바일",
+    "state": "last",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "horizontal-scroll",
+    "device": "모바일",
+    "state": "compact",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "kanban-board",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 8
+  },
+  {
+    "term": "kanban-board",
+    "device": "PC",
+    "state": "initial",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 8
+  },
+  {
+    "term": "kanban-board",
+    "device": "PC",
+    "state": "moving",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 8
+  },
+  {
+    "term": "kanban-board",
+    "device": "PC",
+    "state": "moved",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 8
+  },
+  {
+    "term": "kanban-board",
+    "device": "PC",
+    "state": "empty",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 8
+  },
+  {
+    "term": "kanban-board",
+    "device": "PC",
+    "state": "error",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 8
+  },
+  {
+    "term": "kanban-board",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "kanban-board",
+    "device": "모바일",
+    "state": "initial",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "kanban-board",
+    "device": "모바일",
+    "state": "moving",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "kanban-board",
+    "device": "모바일",
+    "state": "moved",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 5
+  },
+  {
+    "term": "kanban-board",
+    "device": "모바일",
+    "state": "empty",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 3
+  },
+  {
+    "term": "kanban-board",
+    "device": "모바일",
+    "state": "error",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 7
+  },
+  {
+    "term": "back-to-top",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "back-to-top",
+    "device": "PC",
+    "state": "top",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "back-to-top",
+    "device": "PC",
+    "state": "visible",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "back-to-top",
+    "device": "PC",
+    "state": "bottom",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "back-to-top",
+    "device": "PC",
+    "state": "returned",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "back-to-top",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "back-to-top",
+    "device": "모바일",
+    "state": "top",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "back-to-top",
+    "device": "모바일",
+    "state": "visible",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "back-to-top",
+    "device": "모바일",
+    "state": "bottom",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 2
+  },
+  {
+    "term": "back-to-top",
+    "device": "모바일",
+    "state": "returned",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 1
+  },
+  {
+    "term": "calendar-view",
+    "device": "PC",
+    "state": "default",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 37
+  },
+  {
+    "term": "calendar-view",
+    "device": "PC",
+    "state": "month",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 37
+  },
+  {
+    "term": "calendar-view",
+    "device": "PC",
+    "state": "selected",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 38
+  },
+  {
+    "term": "calendar-view",
+    "device": "PC",
+    "state": "empty",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 37
+  },
+  {
+    "term": "calendar-view",
+    "device": "PC",
+    "state": "error",
+    "viewport": 1024,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 6
+  },
+  {
+    "term": "calendar-view",
+    "device": "모바일",
+    "state": "default",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 37
+  },
+  {
+    "term": "calendar-view",
+    "device": "모바일",
+    "state": "month",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 37
+  },
+  {
+    "term": "calendar-view",
+    "device": "모바일",
+    "state": "selected",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 38
+  },
+  {
+    "term": "calendar-view",
+    "device": "모바일",
+    "state": "empty",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 37
+  },
+  {
+    "term": "calendar-view",
+    "device": "모바일",
+    "state": "error",
+    "viewport": 360,
+    "horizontalOverflow": false,
+    "overlaps": [],
+    "controls": 6
+  }
+]
