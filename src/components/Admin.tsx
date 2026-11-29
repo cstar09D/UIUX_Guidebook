@@ -10,6 +10,7 @@ import {
   ExternalLink,
   History,
   Layers2,
+  LogOut,
   Plus,
   RotateCcw,
   Search,
@@ -62,7 +63,6 @@ export default function Admin({
       (status === "all" ||
         (status === "draft" && t.status === "draft") ||
         (status === "published" && t.status === "published") ||
-        (status === "changed" && t.hasUnpublishedChanges) ||
         (status === "hidden" && t.hidden)),
   );
   const refresh = async () => {
@@ -165,17 +165,6 @@ export default function Admin({
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <div>
-            <span className="local-indicator" />
-            {cloud ? "온라인 작업 공간" : "로컬 작업 공간"}
-          </div>
-          <p>
-            초안과 게시본을 분리해
-            <br />
-            {cloud
-              ? "영구 데이터베이스에 보관합니다."
-              : "이 컴퓨터에 보관합니다."}
-          </p>
           {loginEnabled && (
             <button
               type="button"
@@ -192,7 +181,8 @@ export default function Admin({
                 }
               }}
             >
-              로그아웃
+              <LogOut size={16} aria-hidden="true" />
+              <span>로그아웃</span>
             </button>
           )}
           <a href="/" target="_blank" rel="noreferrer">
@@ -222,7 +212,7 @@ export default function Admin({
           ) : page === "backup" ? (
             <BackupPanel state={state} refresh={refresh} />
           ) : page === "simulations" ? (
-            <RegistryPanel state={state} />
+            <RegistryPanel state={state} onChanged={refresh} />
           ) : (
             <>
               <div className="admin-page-heading">
@@ -309,9 +299,8 @@ export default function Admin({
                     onChange={(e) => setStatus(e.target.value)}
                   >
                     <option value="all">모든 상태</option>
-                    <option value="draft">초안</option>
-                    <option value="published">게시본 있음</option>
-                    <option value="changed">미게시 변경</option>
+                    <option value="draft">미게시</option>
+                    <option value="published">게시 중</option>
                     <option value="hidden">숨김</option>
                   </select>
                   <button
@@ -392,17 +381,12 @@ export default function Admin({
                                 {term.deleted
                                   ? "휴지통"
                                   : term.status === "published"
-                                    ? "게시본 있음"
-                                    : "초안"}
+                                    ? "게시 중"
+                                    : "미게시"}
                               </span>
                               {term.hidden && (
                                 <span className="admin-status hidden">
                                   숨김
-                                </span>
-                              )}
-                              {term.hasUnpublishedChanges && (
-                                <span className="admin-status changed">
-                                  미게시 변경
                                 </span>
                               )}
                             </div>
@@ -420,6 +404,16 @@ export default function Admin({
                                 </button>
                               ) : (
                                 <>
+                                  <a
+                                    className="studio-draft-preview"
+                                    href={`/admin/preview?term=${encodeURIComponent(term.id)}`}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    aria-label={`${term.english} 미리보기 (새 탭)`}
+                                  >
+                                    <Eye size={15} aria-hidden="true" />
+                                    미리보기
+                                  </a>
                                   <button
                                     className="admin-icon"
                                     aria-label={`${term.english} ${term.hidden ? "노출" : "숨기기"}`}
@@ -512,6 +506,7 @@ export default function Admin({
           key={editorKey}
           initial={editing}
           taxonomy={taxonomy}
+          simulations={state.simulations || []}
           onClose={() => setEditing(null)}
           onSaved={async () => refresh()}
         />

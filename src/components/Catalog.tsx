@@ -1,4 +1,6 @@
 "use client";
+import HtmlSimulationFrame from "./HtmlSimulationFrame";
+import { simulationDocument } from "@/lib/html-simulation";
 import { DemoSelect } from "@/demos/select-controls";
 import {
   useEffect,
@@ -99,7 +101,11 @@ function Preview({
     <article className="term-card">
       <div className={`card-visual visual-${term.demoId}`} ref={ref}>
         <div className="mini-stage" aria-hidden="true" inert>
-          <Scene preview time={snapshot.time} />
+          {term.customSimulation ? (
+            <HtmlSimulationFrame simulation={term.customSimulation} preview />
+          ) : (
+            <Scene preview time={snapshot.time} />
+          )}
         </div>
       </div>
       <div className="card-body">
@@ -233,13 +239,29 @@ function Detail({
     resize.observe(body);
     return () => resize.disconnect();
   }, []);
-  const parts = sources[term.demoId].parts[format];
+  const custom = term.customSimulation;
+  const actualFormat = custom ? "html" : format;
+  const parts = custom
+    ? [
+        {
+          id: "html",
+          label: "HTML·CSS·JavaScript",
+          filename: "simulation.html",
+          code: custom.html,
+        },
+      ]
+    : sources[term.demoId].parts[format];
   const part = parts[Math.min(partIndex, parts.length - 1)];
-  const code = codeScope === "full" ? sources[term.demoId][format] : part.code;
+  const code =
+    codeScope === "full"
+      ? custom
+        ? simulationDocument(custom)
+        : sources[term.demoId][format]
+      : part.code;
   const filename =
     codeScope === "full"
-      ? format === "html"
-        ? `${term.demoId}.html`
+      ? actualFormat === "html"
+        ? `${custom?.id || term.demoId}.html`
         : "App.tsx"
       : part.filename;
   const copy = async () => {
@@ -364,6 +386,7 @@ function Detail({
                 <SimulationExperience
                   key={term.id}
                   id={term.demoId}
+                  simulation={custom}
                   examples={term.guide.examples}
                   format={format}
                   mobile={mobile}
@@ -374,7 +397,11 @@ function Detail({
                   className={`experience-stage ${mobile ? "mobile-width" : ""}`}
                 >
                   <div className="stage-inner">
-                    <Observation id={term.demoId} />
+                    {custom ? (
+                      <HtmlSimulationFrame simulation={custom} preview />
+                    ) : (
+                      <Observation id={term.demoId} />
+                    )}
                   </div>
                 </div>
               )}
@@ -455,6 +482,7 @@ function Detail({
                   <>
                     <div className="code-format">
                       <button
+                        hidden={!!custom}
                         aria-pressed={format === "react"}
                         className={format === "react" ? "active" : ""}
                         onClick={() => {
@@ -466,8 +494,8 @@ function Detail({
                         React · TypeScript
                       </button>
                       <button
-                        aria-pressed={format === "html"}
-                        className={format === "html" ? "active" : ""}
+                        aria-pressed={actualFormat === "html"}
+                        className={actualFormat === "html" ? "active" : ""}
                         onClick={() => {
                           setFormat("html");
                           setPartIndex(0);
@@ -503,10 +531,10 @@ function Detail({
                     </div>
                     <p className="code-description">
                       {codeScope === "parts"
-                        ? format === "react"
+                        ? actualFormat === "react"
                           ? "이 UI의 컴포넌트와 필요한 CSS를 분리했습니다. 컴포넌트와 ui.css를 같은 폴더에 두고 기본 내보내기를 가져와 사용하세요."
                           : "이 UI에 필요한 HTML·CSS·JavaScript만 제공합니다. HTML은 본문에 넣고 CSS를 연결한 뒤, HTML 뒤에서 JavaScript를 실행하세요. 한 화면에 여러 개를 넣을 때는 id와 선택자를 구분하세요."
-                        : format === "react"
+                        : actualFormat === "react"
                           ? "이 UI와 스타일을 포함한 App.tsx입니다. React 프로젝트에서 실행할 수 있으며 다른 UI 예제는 포함하지 않습니다."
                           : "스타일과 스크립트를 포함한 독립 HTML입니다. 파일로 저장한 뒤 브라우저에서 열어볼 수 있습니다."}
                     </p>
@@ -805,7 +833,7 @@ export default function Catalog({
     <>
       {preview && (
         <div className="draft-preview-banner">
-          저장된 초안 미리보기 · 사이트에는 게시 전까지 반영되지 않습니다.
+          미리보기 · 저장된 내용은 게시 전까지 공개 사이트에 반영되지 않습니다.
         </div>
       )}
       {compactHeader && (

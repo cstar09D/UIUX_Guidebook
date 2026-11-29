@@ -56,7 +56,11 @@ function Points({
                     onNavigate(target);
                   }}
                 >
-                  <MotionPreview key={target.demoId} id={target.demoId} />
+                  <MotionPreview
+                    key={target.demoId}
+                    id={target.demoId}
+                    simulation={target.customSimulation}
+                  />
                   <span className="alternative-card-caption">
                     <strong>{target.english}</strong>
                     <span className="alternative-card-action">

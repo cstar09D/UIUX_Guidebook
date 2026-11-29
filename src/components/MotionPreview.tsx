@@ -1,10 +1,18 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import HtmlSimulationFrame from "./HtmlSimulationFrame";
+import type { HtmlSimulation } from "@/lib/html-simulation";
 import { guides, type DemoId } from "@/lib/catalog";
 import { sceneMap } from "@/demos/scenes";
 
 /** Recommendations have their own clock while the catalogue is paused by the modal. */
-export default function MotionPreview({ id }: { id: DemoId }) {
+export default function MotionPreview({
+  id,
+  simulation,
+}: {
+  id: DemoId;
+  simulation?: HtmlSimulation;
+}) {
   const ref = useRef<HTMLDivElement>(null),
     guide = guides[id];
   const [time, setTime] = useState(guide.poster);
@@ -56,7 +64,11 @@ export default function MotionPreview({ id }: { id: DemoId }) {
   return (
     <div ref={ref} className="related-preview" aria-hidden="true" inert>
       <div className="related-mini-stage">
-        <Scene preview time={time} />
+        {simulation ? (
+          <HtmlSimulationFrame simulation={simulation} preview />
+        ) : (
+          <Scene preview time={time} />
+        )}
       </div>
     </div>
   );

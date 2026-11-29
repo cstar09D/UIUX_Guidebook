@@ -923,3 +923,60 @@
 .studio-simulation-preview .simulation-state-controls select{background:#202e43;border-color:#3b4a61;color:#d3dff1}
 .studio-simulation-preview .experience-caption{background:#182233;color:#9daec7;border-color:#344055;font-size:11px;padding:10px;line-height:1.6}
 .studio-simulation-preview .simulation-live-guide{background:#182233;border-color:#344055;color:#a4b4cd}.studio-simulation-preview .simulation-live-guide summary{color:#aacbff}.studio-simulation-preview .simulation-live-guide strong{color:#d1e0f5}
+
+/* Sidebar actions and per-term draft access. */
+.sidebar-bottom { display: flex; flex-direction: column; gap: 12px; }
+.sidebar-bottom .studio-logout,
+.row-actions .studio-draft-preview {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 8px 11px;
+  border: 1px solid #34435b;
+  border-radius: 7px;
+  background: #202b3d;
+  color: #b8cbed;
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+}
+.sidebar-bottom .studio-logout { width: 100%; justify-content: flex-start; }
+.sidebar-bottom .studio-logout:hover,
+.row-actions .studio-draft-preview:hover { background: #2a3a54; border-color: #617fae; }
+.sidebar-bottom .studio-logout:focus-visible,
+.row-actions .studio-draft-preview:focus-visible { outline: 2px solid #8bb5ff; outline-offset: 3px; }
+.row-actions { flex-wrap: wrap; gap: 6px; }
+.simulation-manager-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.simulation-editor-dialog{width:min(1400px,96vw);height:min(900px,94dvh);max-width:none;max-height:94dvh;padding:0;background:#171c24;color:#c3d0e5;border:1px solid #34435b;border-radius:14px;overflow:hidden}
+.simulation-editor-dialog::backdrop{background:#080d16b3}
+.simulation-editor-dialog[open]{display:flex;flex-direction:column}
+.simulation-editor-dialog>header,.simulation-editor-dialog>footer{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 24px;background:#1b2330;flex-shrink:0}
+.simulation-editor-dialog h2{font-size:22px;margin:0 0 8px}
+.simulation-editor-dialog p,.simulation-editor-dialog summary{font-size:13px;line-height:1.7}
+.simulation-editor-dialog>header p{margin:0;color:#8b9bb6}
+.simulation-editor-dialog>footer{justify-content:flex-end}
+.simulation-editor-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;padding:24px;overflow:auto;min-height:0}
+.simulation-editor-body>section{min-width:0}
+.simulation-editor-body .studio-field{margin-bottom:16px}
+.simulation-html-editor{height:330px!important;min-height:240px;font:12px/1.6 monospace!important;tab-size:2}
+.simulation-code-preview{margin:16px auto;width:100%;max-width:100%;height:560px;background:#f5f8fd;border:1px solid #34435b;border-radius:10px;overflow:hidden}
+.simulation-code-preview.is-mobile{max-width:375px}
+.simulation-editor-dialog .studio-error{padding:0 24px;flex-shrink:0}
+.simulation-delete-confirm{margin-top:14px;padding:14px;border:1px solid #885164;border-radius:8px}
+.simulation-delete-confirm button+button{margin-left:8px}
+@media(max-width:900px){.simulation-editor-body{grid-template-columns:1fr}.simulation-manager-heading{flex-direction:column}}
+.admin-app .studio-primary,.simulation-editor-dialog .studio-primary,
+.admin-app .studio-secondary,.simulation-editor-dialog .studio-secondary{
+ display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:9px 13px;font:inherit;font-size:13px;line-height:1.5;border-radius:7px;border:1px solid #3b4a63;background:#263248;color:#bcd0f0;cursor:pointer;text-decoration:none;
+}
+.admin-app .studio-primary,.simulation-editor-dialog .studio-primary{background:#3069ce;border-color:#477fe1;color:#fff}
+.admin-app .studio-primary:hover,.simulation-editor-dialog .studio-primary:hover{background:#3978e5}
+.admin-app .studio-secondary:hover,.simulation-editor-dialog .studio-secondary:hover{background:#334560}
+.simulation-editor-dialog button[aria-pressed="true"]{background:#315383;border-color:#749edb;color:#e4eeff}
+.admin-app .studio-primary:disabled,.simulation-editor-dialog button:disabled{opacity:.5;cursor:default}
+.simulation-editor-dialog button:focus-visible,.admin-app .studio-primary:focus-visible,.admin-app .studio-secondary:focus-visible{outline:2px solid #8bb5ff;outline-offset:3px}

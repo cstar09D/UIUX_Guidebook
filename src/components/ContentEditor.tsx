@@ -10,6 +10,7 @@ import {
   Trash2,
   X,
 } from "lucide-react";
+import type { HtmlSimulation } from "@/lib/html-simulation";
 import { simulationRegistry } from "@/demos/registry";
 import {
   detailedGuides,
@@ -472,11 +473,13 @@ const tabs = [
 export default function ContentEditor({
   initial,
   taxonomy,
+  simulations = [],
   onClose,
   onSaved,
 }: {
   initial: Content | ManagedTerm;
   taxonomy: Taxonomy;
+  simulations?: HtmlSimulation[];
   onClose: () => void;
   onSaved: (term: ManagedTerm) => Promise<void>;
 }) {
@@ -611,7 +614,7 @@ export default function ContentEditor({
           </h2>
           <p>
             {metadata
-              ? `v${metadata.revision} · ${metadata.status === "published" ? "게시본 있음" : "초안"}${metadata.hasUnpublishedChanges ? " · 미게시 변경 있음" : ""}`
+              ? `v${metadata.revision} · ${metadata.status === "published" ? "게시 중" : "미게시"}${metadata.hasUnpublishedChanges ? " · 미게시 변경 있음" : ""}`
               : "새 콘텐츠 · 게시 전에는 사이트에 표시되지 않습니다."}
             {dirty ? " · 저장하지 않은 변경" : ""}
           </p>
@@ -764,12 +767,19 @@ export default function ContentEditor({
             />
             <div className="studio-note">
               <strong>기본 가이드로 시작하기</strong>
+              {document.simulationId && (
+                <p>
+                  새 HTML 시뮬레이션의 사용 가이드와 직무별 안내는 해당 UI에
+                  맞게 직접 작성하세요.
+                </p>
+              )}
               <p>
                 선택한 시뮬레이션의 사용 가이드·상태별 화면·직무별 안내·출처로
                 현재 편집 내용을 교체합니다. 저장 전에는 취소할 수 있습니다.
               </p>
               <button
                 className="admin-secondary"
+                disabled={!!document.simulationId}
                 onClick={() => {
                   update({
                     guide: structuredClone(detailedGuides[document.demoId]),
@@ -832,14 +842,42 @@ export default function ContentEditor({
                 <span>연결할 시뮬레이션</span>
                 <select
                   aria-label="연결할 시뮬레이션"
-                  value={document.demoId}
-                  onChange={(e) => update({ demoId: e.target.value as DemoId })}
+                  value={document.simulationId || document.demoId}
+                  onChange={(e) => {
+                    const selected = simulations.find(
+                      (s) => s.id === e.target.value && !s.deleted,
+                    );
+                    const builtin = simulationRegistry.find(
+                      (s) => s.id === e.target.value,
+                    );
+                    update({
+                      demoId: builtin ? builtin.id : "modal",
+                      simulationId: builtin ? undefined : selected?.id,
+                      customSimulation: selected,
+                    });
+                  }}
                 >
-                  {simulationRegistry.map((demo) => (
-                    <option key={demo.id} value={demo.id}>
-                      {demo.name}
-                    </option>
-                  ))}
+                  {simulationRegistry
+                    .filter(
+                      (d) =>
+                        !simulations.some((s) => s.id === d.id && s.deleted),
+                    )
+                    .map((demo) => (
+                      <option key={demo.id} value={demo.id}>
+                        {demo.name}
+                      </option>
+                    ))}
+                  {simulations
+                    .filter(
+                      (s) =>
+                        !s.deleted &&
+                        !simulationRegistry.some((d) => d.id === s.id),
+                    )
+                    .map((s) => (
+                      <option key={s.id} value={s.id}>
+                        {s.name} · HTML
+                      </option>
+                    ))}
                 </select>
                 <small>
                   목록 애니메이션과 직접 체험에 같은 UI가 연결됩니다. 상태별
@@ -849,6 +887,7 @@ export default function ContentEditor({
               <SimulationPreview
                 key={document.id}
                 id={document.demoId}
+                simulation={document.customSimulation}
                 examples={document.guide.examples}
               />
             </section>
@@ -1046,7 +1085,7 @@ export default function ContentEditor({
                 rel="noreferrer"
               >
                 <ExternalLink size={14} />
-                저장된 초안 보기
+                미리보기
               </a>
             )}
             <button

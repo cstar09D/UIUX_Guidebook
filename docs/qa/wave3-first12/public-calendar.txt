@@ -1,0 +1,125 @@
+- title: "UI Notes — 눈으로 이해하는 UI 사전" [url=https://uiux-guidebook.vercel.app/?term=calendar-view]
+- region "UI 직접 체험" [ref=e159]:
+  - button "직접 체험" [ref=e160]
+  - button "동작 살펴보기" [ref=e161]
+  - text: "LIVE"
+  - button "PC" [ref=e162]
+  - button "모바일" [ref=e163]
+  - button "체험 초기화" [ref=e164]
+  - label:
+    - text: "체험 상태"
+    - combobox "시뮬레이션 상태" [ref=e165]: "날짜의 일정 보기"
+  - iframe "calendar-view React 직접 체험" [ref=e166] [focused]:
+    - heading "팀 일정 달력" [level=2]
+    - button "이전 달" [ref=f2e1]
+    - heading "2026년 11월" [level=3]
+    - button "다음 달" [ref=f2e2]
+    - button "예제 달" [ref=f2e3]
+    - grid "2026년 11월":
+      - row "일월화수목금토":
+        - columnheader "일" [ref=f2e4]
+        - columnheader "월" [ref=f2e5]
+        - columnheader "화" [ref=f2e6]
+        - columnheader "수" [ref=f2e7]
+        - columnheader "목" [ref=f2e8]
+        - columnheader "금" [ref=f2e9]
+        - columnheader "토" [ref=f2e10]
+      - row:
+        - gridcell:
+          - button "11월 1일" [ref=f2e11]: "1"
+        - gridcell:
+          - button "11월 2일" [ref=f2e12]: "2"
+        - gridcell:
+          - button "11월 3일" [ref=f2e13]: "3"
+        - gridcell:
+          - button "11월 4일" [ref=f2e14]: "4"
+        - gridcell:
+          - button "11월 5일 · 일정 1개" [ref=f2e15]: "5"
+        - gridcell:
+          - button "11월 6일" [ref=f2e16]: "6"
+        - gridcell:
+          - button "11월 7일" [ref=f2e17]: "7"
+      - row:
+        - gridcell:
+          - button "11월 8일" [ref=f2e18]: "8"
+        - gridcell:
+          - button "11월 9일" [ref=f2e19]: "9"
+        - gridcell:
+          - button "11월 10일" [ref=f2e20]: "10"
+        - gridcell:
+          - button "11월 11일" [ref=f2e21]: "11"
+        - gridcell [selected]:
+          - button "11월 12일 · 일정 1개" [ref=f2e22] [focused]: "12"
+        - gridcell:
+          - button "11월 13일" [ref=f2e23]: "13"
+        - gridcell:
+          - button "11월 14일" [ref=f2e24]: "14"
+      - row:
+        - gridcell:
+          - button "11월 15일" [ref=f2e25]: "15"
+        - gridcell:
+          - button "11월 16일" [ref=f2e26]: "16"
+        - gridcell:
+          - button "11월 17일" [ref=f2e27]: "17"
+        - gridcell:
+          - button "11월 18일" [ref=f2e28]: "18"
+        - gridcell:
+          - button "11월 19일 · 일정 1개" [ref=f2e29]: "19"
+        - gridcell:
+          - button "11월 20일" [ref=f2e30]: "20"
+        - gridcell:
+          - button "11월 21일" [ref=f2e31]: "21"
+      - row:
+        - gridcell:
+          - button "11월 22일" [ref=f2e32]: "22"
+        - gridcell:
+          - button "11월 23일" [ref=f2e33]: "23"
+        - gridcell:
+          - button "11월 24일" [ref=f2e34]: "24"
+        - gridcell:
+          - button "11월 25일" [ref=f2e35]: "25"
+        - gridcell:
+          - button "11월 26일 · 일정 1개" [ref=f2e36]: "26"
+        - gridcell:
+          - button "11월 27일" [ref=f2e37]: "27"
+        - gridcell:
+          - button "11월 28일" [ref=f2e38]: "28"
+      - row:
+        - gridcell:
+          - button "11월 29일" [ref=f2e39]: "29"
+        - gridcell:
+          - button "11월 30일" [ref=f2e40]: "30"
+        - gridcell
+        - gridcell
+        - gridcell
+        - gridcell
+        - gridcell
+      - row:
+        - gridcell
+        - gridcell
+        - gridcell
+        - gridcell
+        - gridcell
+        - gridcell
+        - gridcell
+    - region:
+      - heading "11월 12일" [level=3]
+      - list:
+        - listitem "팀 디자인 리뷰 일정 삭제" [ref=f2e41]:
+          - text: "팀 디자인 리뷰"
+          - button "팀 디자인 리뷰 일정 삭제" [ref=f2e42]: "삭제"
+      - label:
+        - text: "새 일정"
+        - textbox "새 일정" [ref=f2e43] [placeholder="예: 팀 리뷰"]
+      - text: "0 / 40자 · 0 byte (UTF-8)"
+      - button "일정 추가" [ref=f2e44]
+    - label:
+      - checkbox "빈 일정 모의" [ref=f2e45]
+      - text: "빈 일정 모의"
+    - label:
+      - checkbox "조회 실패 모의" [ref=f2e46]
+      - text: "조회 실패 모의"
+    - text: "방향키로 날짜 이동 · Enter로 선택 · PageUp/Down으로 월 이동"
+    - status: "2026-11-12 · 일정 1개"
+  - generic "날짜의 일정 보기 · 상태와 처리 방법" [ref=e168]
+  - text: "화면 안의 UI를 직접 조작해 보세요.React · TS"

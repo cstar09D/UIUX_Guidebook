@@ -1,3 +1,4 @@
+import { validateHtmlSimulation, type HtmlSimulation } from "./html-simulation";
 import { scenarioIds } from "../demos/scenario-contract.mjs";
 import { guides, seeds, type DemoId, type Term } from "./catalog";
 import { pointerOnlyEffects } from "./effect-seeds";
@@ -40,10 +41,12 @@ export type AdminState = {
   terms: ManagedTerm[];
   taxonomy: Taxonomy;
   checkpoints: Checkpoint[];
+  simulations?: HtmlSimulation[];
 };
 export type Backup = {
   format: "ui-notes-backup";
   version: 2;
+  simulations?: HtmlSimulation[];
   exportedAt: string;
   taxonomy: Taxonomy;
   terms: {
@@ -156,7 +159,9 @@ export function publicationIssues(value: Content): string[] {
   ] as const)
     if (!value[key].trim()) issues.push(label);
   const g = value.guide;
-  const requiredStates = scenarioIds[value.demoId];
+  const requiredStates = value.customSimulation
+    ? undefined
+    : scenarioIds[value.demoId];
   if (
     requiredStates &&
     (g.examples.some((e) => !requiredStates.includes(e.id)) ||
@@ -349,6 +354,20 @@ export function validateContent(value: unknown, taxonomy: Taxonomy): Content {
   const demoId = text(v.demoId, "시뮬레이션 id", 100) as DemoId;
   if (!Object.hasOwn(guides, demoId))
     throw new ContentError(`등록되지 않은 시뮬레이션: ${demoId}`);
+  let customSimulation: HtmlSimulation | undefined;
+  if (v.customSimulation !== undefined) {
+    try {
+      customSimulation = validateHtmlSimulation(v.customSimulation);
+    } catch (e) {
+      throw new ContentError((e as Error).message);
+    }
+  }
+  const simulationId =
+    v.simulationId === undefined
+      ? undefined
+      : text(v.simulationId, "HTML 시뮬레이션 id", 100);
+  if (simulationId && !/^[a-zA-Z0-9_-]+$/.test(simulationId))
+    throw new ContentError("HTML 시뮬레이션 id를 확인하세요.");
   const category = text(v.category, "카테고리", 80);
   if (!taxonomy.categories.includes(category))
     throw new ContentError("존재하는 카테고리를 선택하세요.");
@@ -378,6 +397,8 @@ export function validateContent(value: unknown, taxonomy: Taxonomy): Content {
   return {
     id,
     demoId,
+    ...(simulationId ? { simulationId } : {}),
+    ...(customSimulation ? { customSimulation } : {}),
     category,
     english,
     pronunciation: text(v.pronunciation, "발음", 150),

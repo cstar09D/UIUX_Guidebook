@@ -145,6 +145,16 @@ test("후속 초안 12개는 기존 공개 125개·사용자 초안·이력·분
       );
     assert.equal((await repo.addWaveThreeDrafts(true)).added.length, 0);
     assert.deepEqual((await repo.exportBackup()).history, after.history);
+    const publication = await repo.publishWaveThreeDrafts();
+    assert.equal(publication.candidates.length, 12);
+    await assert.rejects(repo.publishWaveThreeDrafts({apply:true,reviewedDigest:"stale"}), e=>e.status===409);
+    const oldPublic = await repo.listTerms();
+    const published = await repo.publishWaveThreeDrafts({apply:true,reviewedDigest:publication.digest});
+    assert.equal(published.publicAfter,137);
+    assert.ok(published.checkpoint);
+    for(const term of oldPublic) assert.deepEqual((await repo.listTerms()).find(t=>t.id===term.id),term);
+    assert.equal((await repo.publishWaveThreeDrafts()).candidates.length,0);
+    assert.equal((await repo.listTerms(true)).find(t=>t.id==="modal").summary,"기존 사용자 편집을 보존합니다.");
     const db = new DatabaseSync(process.env.UI_NOTES_DB_PATH);
     const collision = (await repo.listTerms(true)).find(
       (t) => t.id === "contact-form",

@@ -1,3 +1,4 @@
+import type { HtmlSimulation } from "./html-simulation";
 import { wave3Seeds } from "./wave3-content";
 import { wave2Seeds } from "./wave2-content";
 import { expansionSeeds } from "./expansion-content";
@@ -12,6 +13,8 @@ export type DemoId = SimulationId;
 export type Term = {
   id: string;
   demoId: DemoId;
+  simulationId?: string;
+  customSimulation?: HtmlSimulation;
   english: string;
   pronunciation: string;
   korean: string;

@@ -1,4 +1,6 @@
 "use client";
+import HtmlSimulationFrame from "./HtmlSimulationFrame";
+import type { HtmlSimulation } from "@/lib/html-simulation";
 import { DemoSelect } from "@/demos/select-controls";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { DemoId } from "@/lib/catalog";
@@ -16,13 +18,26 @@ export default function SimulationExperience({
   format = "react",
   mobile = false,
   reset = 0,
+  simulation,
 }: {
   id: DemoId;
   examples: ScreenExample[];
   format?: "react" | "html";
   mobile?: boolean;
   reset?: number;
+  simulation?: HtmlSimulation;
 }) {
+  if (simulation)
+    return (
+      <div className={`experience-stage ${mobile ? "mobile-width" : ""}`}>
+        <div className="stage-inner">
+          <HtmlSimulationFrame
+            key={`${simulation.id}-${simulation.revision}-${reset}`}
+            simulation={simulation}
+          />
+        </div>
+      </div>
+    );
   // Remount on a different demo or reset, while keeping device/format changes local.
   return (
     <Experience
@@ -234,9 +249,11 @@ function Experience({
 export function SimulationPreview({
   id,
   examples,
+  simulation,
 }: {
   id: DemoId;
   examples: ScreenExample[];
+  simulation?: HtmlSimulation;
 }) {
   const [view, setView] = useState("live");
   const [mobile, setMobile] = useState(false);
@@ -277,7 +294,7 @@ export function SimulationPreview({
             >
               모바일
             </button>
-            <label>
+            <label hidden={!!simulation}>
               <span className="sr-only">미리보기 코드 형식</span>
               <DemoSelect
                 value={format}
@@ -289,6 +306,7 @@ export function SimulationPreview({
                 <option value="html">HTML · JS</option>
               </DemoSelect>
             </label>
+            {simulation && <span>HTML · CSS · JavaScript</span>}
             <button
               type="button"
               onClick={() => setReset((value) => value + 1)}
@@ -300,11 +318,12 @@ export function SimulationPreview({
       </div>
       {view === "motion" ? (
         <div className="studio-motion-preview">
-          <MotionPreview key={id} id={id} />
+          <MotionPreview key={id} id={id} simulation={simulation} />
         </div>
       ) : (
         <SimulationExperience
           id={id}
+          simulation={simulation}
           examples={examples}
           format={format}
           mobile={mobile}
@@ -314,7 +333,7 @@ export function SimulationPreview({
       <p className="studio-simulation-help">
         기본 체험에서는 UI를 직접 조작하고, 체험 상태를 선택하면 각 상황의
         화면·발생 조건·처리 방법을 확인할 수 있습니다. 애니메이션과 실제 동작의
-        구조를 변경하려면 개발 소스를 수정해야 합니다.
+        구조는 시뮬레이션 관리에서 HTML 코드로 편집할 수 있습니다.
       </p>
     </div>
   );

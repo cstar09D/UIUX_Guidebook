@@ -8,7 +8,6 @@ import {
   Plus,
   Upload,
 } from "lucide-react";
-import { simulationRegistry } from "@/demos/registry";
 import {
   type AdminState,
   type ImportPreview,
@@ -503,76 +502,4 @@ export function BackupPanel({
     </>
   );
 }
-export function RegistryPanel({ state }: { state: AdminState }) {
-  return (
-    <>
-      <div className="studio-page-intro">
-        <h2>시뮬레이션 등록부</h2>
-        <p>
-          등록된 동작을 용어의 기본 정보에서 선택할 수 있습니다. 실행 코드와
-          복사 예제는 같은 원본에서 생성합니다.
-        </p>
-      </div>
-      <div className="studio-registry-grid">
-        {simulationRegistry.map((demo) => (
-          <section key={demo.id} className="studio-panel">
-            <span className="studio-eyebrow">{demo.id}</span>
-            <h3>{demo.name}</h3>
-            <p>{demo.description}</p>
-            <dl>
-              <dt>연결 콘텐츠</dt>
-              <dd>
-                {
-                  state.terms.filter((t) => t.demoId === demo.id && !t.deleted)
-                    .length
-                }
-                개
-              </dd>
-              <dt>시연 주기</dt>
-              <dd>{(demo.duration / 1000).toFixed(1)}초</dd>
-              <dt>코드</dt>
-              <dd>React·TypeScript / HTML·CSS·JavaScript</dd>
-            </dl>
-          </section>
-        ))}
-      </div>
-      <section className="studio-panel">
-        <h3>개발자의 새 동작 등록 절차</h3>
-        <ol className="studio-steps">
-          <li>
-            <strong>동작 구현</strong>
-            <p>
-              React 체험과 자동 시연을 만들고 HTML·JavaScript 예제 및 스타일을
-              추가합니다.
-            </p>
-          </li>
-          <li>
-            <strong>등록부 연결</strong>
-            <p>
-              registry.ts에 고유 id, 이름, 컴포넌트, 주기·대표 장면·단계 설명을
-              등록하고 sceneMap에 연결합니다.
-            </p>
-          </li>
-          <li>
-            <strong>콘텐츠 작성과 검사</strong>
-            <p>
-              기본 가이드를 준비한 뒤 npm run demos, npm test, npm run build로
-              등록·예제·타입을 확인합니다.
-            </p>
-          </li>
-          <li>
-            <strong>관리자에서 연결</strong>
-            <p>
-              서버를 다시 실행하면 선택 목록에 나타납니다. 용어를 작성해 저장된
-              초안을 확인하고 게시합니다.
-            </p>
-          </li>
-        </ol>
-        <p className="studio-muted">
-          파일별 절차와 검사 기준은 프로젝트의 docs/simulation-registration.md에
-          정리했습니다.
-        </p>
-      </section>
-    </>
-  );
-}
+export { default as RegistryPanel } from "./SimulationManager";

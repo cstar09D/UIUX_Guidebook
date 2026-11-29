@@ -1,0 +1,86 @@
+{
+  "applied": true,
+  "digest": "3c4a1d32443cc9ba0d9eb28c858ed2ef9d5f186f53200cfe95f0240ceb834831",
+  "candidates": [
+    {
+      "id": "dashboard-layout",
+      "demoId": "dashboard-layout",
+      "english": "Dashboard Layout",
+      "revision": 1
+    },
+    {
+      "id": "charts",
+      "demoId": "charts",
+      "english": "Charts (Bar / Line / Donut)",
+      "revision": 1
+    },
+    {
+      "id": "calendar-view",
+      "demoId": "calendar-view",
+      "english": "Calendar View",
+      "revision": 1
+    },
+    {
+      "id": "timeline",
+      "demoId": "timeline",
+      "english": "Timeline",
+      "revision": 1
+    },
+    {
+      "id": "comment-thread",
+      "demoId": "comment-thread",
+      "english": "Comment Thread",
+      "revision": 1
+    },
+    {
+      "id": "address-search",
+      "demoId": "address-search",
+      "english": "Address Search",
+      "revision": 1
+    },
+    {
+      "id": "footer",
+      "demoId": "footer",
+      "english": "Footer",
+      "revision": 1
+    },
+    {
+      "id": "contact-form",
+      "demoId": "contact-form",
+      "english": "Contact Form",
+      "revision": 1
+    },
+    {
+      "id": "newsletter-form",
+      "demoId": "newsletter-form",
+      "english": "Newsletter / Waitlist Form",
+      "revision": 1
+    },
+    {
+      "id": "chat-thread",
+      "demoId": "chat-thread",
+      "english": "Chat Bubbles / Conversation",
+      "revision": 1
+    },
+    {
+      "id": "consent-banner",
+      "demoId": "consent-banner",
+      "english": "Consent Banner",
+      "revision": 1
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "demoId": "sticky-bottom-bar",
+      "english": "Sticky Bottom Bar",
+      "revision": 1
+    }
+  ],
+  "skipped": [],
+  "publicBefore": 125,
+  "publicAfter": 137,
+  "checkpoint": {
+    "id": "catalog-1795922114133-a3a3e8c6-8e55-481d-aaa3-ab7d5207b01a",
+    "createdAt": "2026-11-29T03:15:14.133Z",
+    "reason": "catalog"
+  }
+}

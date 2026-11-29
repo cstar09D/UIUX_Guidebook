@@ -1,3 +1,5 @@
+import { validateHtmlSimulation, type HtmlSimulation } from "./html-simulation";
+import { simulationRegistry } from "../demos/registry";
 import { wave3Seeds } from "./wave3-content";
 import { enhanceLayoutGuide } from "./layout-enhancement-guides";
 import { enhanceWorkflowGuide } from "./workflow-enhancement-guides";
@@ -387,6 +389,7 @@ export async function listTerms(
       LEFT JOIN published_terms p ON p.id=t.id`,
     )
     .all();
+  const simulations = admin ? await listSimulations() : [];
   return rows
     .flatMap<Content>((row) => {
       const term: Content = JSON.parse(row.body);
@@ -396,13 +399,15 @@ export async function listTerms(
       if (admin)
         return [
           {
-            ...term,
+            ...attachSimulation(term, simulations),
             status: pub ? "published" : "draft",
             publishedAt: row.published_at || null,
             publishedRevision: pub?.revision || null,
             updatedAt: row.updated_at || "",
             hasUnpublishedChanges:
-              !!pub && comparable(term) !== comparable(pub),
+              !!pub &&
+              comparable(attachSimulation(term, simulations)) !==
+                comparable(pub),
           } as ManagedTerm,
         ];
       return !term.hidden && !term.deleted && pub
@@ -412,11 +417,94 @@ export async function listTerms(
     .sort((a, b) => a.order - b.order || a.id.localeCompare(b.id));
 }
 
+export async function listSimulations(): Promise<HtmlSimulation[]> {
+  return JSON.parse((await setting("html-simulations")) || "[]");
+}
+function attachSimulation<T extends Content>(
+  term: T,
+  items: HtmlSimulation[],
+): T {
+  const simulation = items.find(
+    (s) => s.id === (term.simulationId || term.demoId) && !s.deleted,
+  );
+  return simulation ? { ...term, customSimulation: simulation } : term;
+}
+export async function saveSimulation(input: unknown): Promise<HtmlSimulation> {
+  return transaction(async () => {
+    let value: HtmlSimulation;
+    try {
+      value = validateHtmlSimulation(input);
+    } catch (e) {
+      throw new ContentError((e as Error).message);
+    }
+    const items = await listSimulations();
+    const previous = items.find((s) => s.id === value.id);
+    if (!previous && items.length >= 1000)
+      throw new ContentError(
+        "시뮬레이션은 최대 1,000개까지 등록할 수 있습니다.",
+      );
+    if ((previous?.revision || 0) !== value.revision)
+      throw new ContentError(
+        "다른 작업에서 수정했습니다. 새로고침하세요.",
+        409,
+      );
+    if (
+      !previous &&
+      !value.id.startsWith("custom-") &&
+      !simulationRegistry.some((s) => s.id === value.id)
+    )
+      throw new ContentError("시뮬레이션 ID를 확인하세요.");
+    await checkpointFile(await exportBackup(), "simulation");
+    const next = { ...value, revision: value.revision + 1, deleted: false };
+    await setSetting("html-simulations", [
+      ...items.filter((s) => s.id !== value.id),
+      next,
+    ]);
+    return next;
+  });
+}
+export async function deleteSimulation(id: string, revision: number) {
+  return transaction(async () => {
+    const items = await listSimulations();
+    const previous = items.find((s) => s.id === id);
+    if ((previous?.revision || 0) !== revision)
+      throw new ContentError(
+        "시뮬레이션이 변경되었습니다. 새로고침하세요.",
+        409,
+      );
+    const linked = [...(await drafts()), ...(await listTerms())].filter(
+      (t) => (t.simulationId || t.demoId) === id,
+    );
+    if (linked.length)
+      throw new ContentError(
+        "연결된 용어가 있습니다. 용어의 시뮬레이션 연결을 바꾸고 기존 게시본도 갱신하거나 게시 취소한 뒤 삭제하세요.",
+        409,
+      );
+    if (!previous && !simulationRegistry.some((s) => s.id === id))
+      throw new ContentError("시뮬레이션을 찾을 수 없습니다.", 404);
+    await checkpointFile(await exportBackup(), "simulation");
+    const base = previous || {
+      id,
+      name: id,
+      description: "",
+      html: "<div></div>",
+      steps: [],
+      duration: 6000,
+      revision: 0,
+    };
+    await setSetting("html-simulations", [
+      ...items.filter((s) => s.id !== id),
+      { ...base, deleted: true, revision: revision + 1 },
+    ]);
+    return { deleted: true };
+  });
+}
 export async function getAdminState(): Promise<AdminState> {
   return {
     terms: await listTerms(true),
     taxonomy: await getTaxonomy(),
     checkpoints: await listCheckpoints(),
+    simulations: await listSimulations(),
   };
 }
 export async function saveContent(
@@ -424,7 +512,22 @@ export async function saveContent(
   mode: "save" | "publish" = "save",
 ): Promise<ManagedTerm> {
   return await transaction(async () => {
-    const value = validateContent(input, await getTaxonomy());
+    let value = validateContent(input, await getTaxonomy());
+    const simulations = await listSimulations();
+    const selected = simulations.find(
+      (s) => s.id === (value.simulationId || value.demoId),
+    );
+    if (selected?.deleted || (value.simulationId && !selected))
+      throw new ContentError(
+        "선택한 시뮬레이션이 삭제되었습니다. 다시 연결하세요.",
+        409,
+      );
+    const { customSimulation: ignored, ...base } = value;
+    value =
+      selected && !selected.deleted
+        ? { ...base, customSimulation: selected }
+        : base;
+
     const existing = value.id ? await current(value.id) : null;
     if (existing) expected(existing, value.revision);
     else if (value.revision !== 0)
@@ -679,6 +782,7 @@ export async function exportBackup(): Promise<Backup> {
       format: "ui-notes-backup",
       version: 2,
       exportedAt: now(),
+      simulations: await listSimulations(),
       taxonomy: await getTaxonomy(),
       terms: records
         .map((row) => ({
@@ -928,6 +1032,24 @@ function normalizeBackup(input: unknown): {
       format: "ui-notes-backup",
       version: 2,
       exportedAt: date(value.exportedAt),
+      simulations: (() => {
+        try {
+          if (value.simulations === undefined) return [];
+          if (
+            !Array.isArray(value.simulations) ||
+            value.simulations.length > 1000
+          )
+            throw Error("시뮬레이션 백업을 확인하세요.");
+          const list = value.simulations.map(validateHtmlSimulation);
+          if (
+            new Set(list.map((s: HtmlSimulation) => s.id)).size !== list.length
+          )
+            throw Error("중복된 시뮬레이션 ID입니다.");
+          return list;
+        } catch (e) {
+          throw new ContentError((e as Error).message);
+        }
+      })(),
       taxonomy,
       terms,
       history,
@@ -1009,6 +1131,14 @@ export async function importBackup(
       );
     }
     await setSetting("taxonomy", taxonomy);
+    const savedSimulations = mode === "merge" ? await listSimulations() : [];
+    const importedSimulations = backup.simulations || [];
+    await setSetting("html-simulations", [
+      ...savedSimulations.filter(
+        (s) => !importedSimulations.some((n) => n.id === s.id),
+      ),
+      ...importedSimulations,
+    ]);
     const historical = new Set(
       (mode === "merge" ? before.history : []).map((v) =>
         hash({
@@ -1265,6 +1395,11 @@ export async function publishWaveTwoDrafts(
   options: { apply?: boolean; reviewedDigest?: string } = {},
 ) {
   return publishReviewedDrafts(wave2Seeds, options);
+}
+export async function publishWaveThreeDrafts(
+  options: { apply?: boolean; reviewedDigest?: string } = {},
+) {
+  return publishReviewedDrafts(wave3Seeds, options);
 }
 async function publishReviewedDrafts(
   releaseSeeds: Term[],
