@@ -1,5 +1,5 @@
-import {wave3Markup,wave3Script} from "./wave3-vanilla.mjs";
-import {wave2Markup,wave2Script} from "./wave2-vanilla.mjs";
+import { wave3Markup, wave3Script } from "./wave3-vanilla.mjs";
+import { wave2Markup, wave2Script } from "./wave2-vanilla.mjs";
 import { readFileSync } from "node:fs";
 import ts from "typescript";
 const selectEnhancerSource = ts.transpileModule(
@@ -55,7 +55,7 @@ export const markup = {
       "나의 작업 공간",
       '<p id="saved">설정을 열고 배경과 포커스를 확인하세요.</p><button class="demo-primary" id="open">설정 열기</button>',
     ) +
-    '<dialog class="demo-dialog" id="dialog" aria-labelledby="title"><button class="demo-close" data-close aria-label="모달 닫기"><svg class="demo-close-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button><span class="demo-symbol">✦</span><h2 id="title">작업 공간 설정</h2><p>함께 일하는 공간에 이름을 지어주세요.</p><label class="demo-label">공간 이름<input id="name" value="나의 작업 공간" data-hard-limit="30"></label><div class="demo-actions"><button data-close>취소</button><button id="save" class="demo-primary">변경 저장</button></div></dialog>',
+    '<dialog class="demo-dialog modal-window" id="dialog" aria-labelledby="title"><button class="demo-close" data-close aria-label="모달 닫기"><svg class="demo-close-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button><span class="demo-symbol">✦</span><h2 id="title">작업 공간 설정</h2><p>함께 일하는 공간에 이름을 지어주세요.</p><label class="demo-label">공간 이름<input id="name" value="나의 작업 공간" data-hard-limit="30"></label><div class="demo-actions"><button data-close>취소</button><button id="save" class="demo-primary">변경 저장</button></div></dialog>',
   "bottom-sheet":
     base(
       "sheet",
@@ -115,6 +115,10 @@ export const markup = {
 for (const id of ["modal", "bottom-sheet"])
   markup[id] =
     markup[id].replace("</div></div><dialog", "</div><dialog") + "</div>";
+markup.modal = markup.modal.replace(
+  /<div class="demo-center">[\s\S]*?<\/div>/,
+  '<div class="mock-app"><div class="mock-top"><span class="mock-brand"></span><span class="mock-dot"></span><span class="mock-dot"></span></div><div class="mock-lines"><i></i><i></i><i></i></div><strong class="modal-background-name">나의 작업 공간</strong><button class="mock-action modal-launch" id="open">작업 공간 설정</button><p id="saved" class="modal-background-status" role="status">작업 공간 설정에서 이름을 변경할 수 있어요.</p></div>',
+);
 function setupDialog(kind) {
   const dialog = document.querySelector("#dialog"),
     reduced =
@@ -138,8 +142,9 @@ function setupDialog(kind) {
   }
   document.querySelector("#open").onclick = () => {
     if (kind === "modal")
-      document.querySelector("#name").value =
-        document.querySelector(".demo-center h2").textContent;
+      document.querySelector("#name").value = document.querySelector(
+        ".modal-background-name",
+      ).textContent;
     dialog.showModal();
     if (!reduced)
       dialog.animate(
@@ -162,7 +167,7 @@ function setupDialog(kind) {
   dialog.querySelectorAll("[data-close]").forEach((b) => (b.onclick = close));
   if (kind === "modal")
     document.querySelector("#save").onclick = () => {
-      document.querySelector(".demo-center h2").textContent =
+      document.querySelector(".modal-background-name").textContent =
         document.querySelector("#name").value;
       document.querySelector("#saved").textContent = "변경 사항을 저장했어요.";
       close();
@@ -235,6 +240,7 @@ function setupDialog(kind) {
       dialog.style.transform = "";
     };
   }
+  if (kind === "modal") dialog.showModal();
 }
 function setupAccordion() {
   const buttons = [...document.querySelectorAll("[data-accordion]")];
@@ -405,9 +411,9 @@ function setupCombo() {
       hide();
     }
   };
-  wrap.onfocusout = (e) => {
+  wrap.addEventListener("focusout", (e) => {
     if (!wrap.contains(e.relatedTarget)) hide();
-  };
+  });
   document.addEventListener("pointerdown", (e) => {
     if (!wrap.contains(e.target)) hide();
   });

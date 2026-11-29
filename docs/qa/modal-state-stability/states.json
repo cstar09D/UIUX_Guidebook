@@ -1,0 +1,362 @@
+[
+  {
+    "label": "react-pc-open",
+    "pane": [
+      1383,
+      717,
+      1383,
+      717
+    ],
+    "frame": "width: 584px; height: 424px;",
+    "scale": "1",
+    "open": true,
+    "background": [
+      232,
+      160,
+      560,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          251,
+          297,
+          522,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "react-pc-closed",
+    "pane": [
+      1383,
+      717,
+      1383,
+      717
+    ],
+    "frame": "width: 584px; height: 424px;",
+    "scale": "1",
+    "open": false,
+    "background": [
+      232,
+      160,
+      560,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          251,
+          297,
+          522,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "react-pc-reopened",
+    "pane": [
+      1383,
+      717,
+      1383,
+      717
+    ],
+    "frame": "width: 584px; height: 424px;",
+    "scale": "1",
+    "open": true,
+    "background": [
+      232,
+      160,
+      560,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          251,
+          297,
+          522,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "react-mobile-open",
+    "pane": [
+      1383,
+      1101,
+      1383,
+      1101
+    ],
+    "frame": "width: 380px; height: 808px;",
+    "scale": "1",
+    "open": true,
+    "background": [
+      16,
+      180,
+      328,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          35,
+          317,
+          290,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "react-mobile-closed",
+    "pane": [
+      1383,
+      1101,
+      1383,
+      1101
+    ],
+    "frame": "width: 380px; height: 808px;",
+    "scale": "1",
+    "open": false,
+    "background": [
+      16,
+      180,
+      328,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          35,
+          317,
+          290,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "react-mobile-reopened",
+    "pane": [
+      1383,
+      1101,
+      1383,
+      1101
+    ],
+    "frame": "width: 380px; height: 808px;",
+    "scale": "1",
+    "open": true,
+    "background": [
+      16,
+      180,
+      328,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          35,
+          317,
+          290,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "html-mobile-open",
+    "pane": [
+      1383,
+      1101,
+      1383,
+      1101
+    ],
+    "frame": "width: 380px; height: 808px;",
+    "scale": "1",
+    "open": true,
+    "background": [
+      16,
+      180,
+      328,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          35,
+          317,
+          290,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "html-mobile-closed",
+    "pane": [
+      1383,
+      1101,
+      1383,
+      1101
+    ],
+    "frame": "width: 380px; height: 808px;",
+    "scale": "1",
+    "open": false,
+    "background": [
+      16,
+      180,
+      328,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          35,
+          317,
+          290,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "html-mobile-reopened",
+    "pane": [
+      1383,
+      1101,
+      1383,
+      1101
+    ],
+    "frame": "width: 380px; height: 808px;",
+    "scale": "1",
+    "open": true,
+    "background": [
+      16,
+      180,
+      328,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          35,
+          317,
+          290,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "html-pc-open",
+    "pane": [
+      1383,
+      717,
+      1383,
+      717
+    ],
+    "frame": "width: 584px; height: 424px;",
+    "scale": "1",
+    "open": true,
+    "background": [
+      232,
+      160,
+      560,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          251,
+          297,
+          522,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "html-pc-closed",
+    "pane": [
+      1383,
+      717,
+      1383,
+      717
+    ],
+    "frame": "width: 584px; height: 424px;",
+    "scale": "1",
+    "open": false,
+    "background": [
+      232,
+      160,
+      560,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          251,
+          297,
+          522,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  },
+  {
+    "label": "html-pc-reopened",
+    "pane": [
+      1383,
+      717,
+      1383,
+      717
+    ],
+    "frame": "width: 584px; height: 424px;",
+    "scale": "1",
+    "open": true,
+    "background": [
+      232,
+      160,
+      560,
+      400
+    ],
+    "launcher": [
+      {
+        "text": "작업 공간 설정",
+        "rect": [
+          251,
+          297,
+          522,
+          40
+        ]
+      }
+    ],
+    "oldLauncher": false
+  }
+]

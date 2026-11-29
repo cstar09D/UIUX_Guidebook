@@ -399,16 +399,16 @@ function setupSnackbar() {
     hover = false;
     schedule();
   };
-  bar.onfocusin = () => {
+  bar.addEventListener("focusin", () => {
     focused = true;
     stop();
-  };
-  bar.onfocusout = (e) => {
+  });
+  bar.addEventListener("focusout", (e) => {
     if (!bar.contains(e.relatedTarget)) {
       focused = false;
       schedule();
     }
-  };
+  });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && open) {
       e.preventDefault();
@@ -757,12 +757,12 @@ function setupFiltering(rows) {
     option.onmousedown = (e) => e.preventDefault();
     option.onclick = () => choose(i);
   });
-  wrapper.onfocusout = (e) => {
+  wrapper.addEventListener("focusout", (e) => {
     if (!wrapper.contains(e.relatedTarget)) {
       open = false;
       renderSelect();
     }
-  };
+  });
   document.addEventListener("pointerdown", (e) => {
     if (!wrapper.contains(e.target)) {
       open = false;

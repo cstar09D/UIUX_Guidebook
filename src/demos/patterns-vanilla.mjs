@@ -864,9 +864,9 @@ function setupMenu() {
       }
     };
   });
-  wrapper.onfocusout = (e) => {
+  wrapper.addEventListener("focusout", (e) => {
     if (!wrapper.contains(e.relatedTarget)) close(false);
-  };
+  });
   document.addEventListener("pointerdown", (e) => {
     if (!wrapper.contains(e.target)) close(false);
   });

@@ -3,7 +3,13 @@ import { createRoot } from "react-dom/client";
 import { sceneMap } from "./scenes";
 declare global {
   interface Window {
-    __DEMO__: { id: keyof typeof sceneMap; reduced: boolean; nonce: string };
+    __DEMO__: {
+      id: keyof typeof sceneMap;
+      reduced: boolean;
+      nonce: string;
+      observe?: boolean;
+      duration?: number;
+    };
   }
 }
 function DemoApp() {
@@ -35,7 +41,33 @@ function DemoApp() {
       document.removeEventListener("visibilitychange", visible);
     };
   }, [config.nonce]);
+  const [time, setTime] = useState(0);
+  useEffect(() => {
+    if (!config.observe || paused) return;
+    let frame = 0,
+      last: number | undefined;
+    const tick = (now: number) => {
+      if (last !== undefined) {
+        const delta = now - last;
+        setTime((t) => (t + delta) % (config.duration || 4800));
+      }
+      last = now;
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [config.observe, config.duration, paused]);
   const Scene = sceneMap[config.id];
-  return <Scene key={reset} reduced={reduced} paused={paused} />;
+  return (
+    <div className={config.observe ? "observed-frame" : undefined}>
+      <Scene
+        key={reset}
+        preview={!!config.observe}
+        time={time}
+        reduced={reduced}
+        paused={paused}
+      />
+    </div>
+  );
 }
 createRoot(document.getElementById("root")!).render(<DemoApp />);

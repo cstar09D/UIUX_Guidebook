@@ -552,10 +552,10 @@ function setupHotspot() {
   image.onpointerleave = () => {
     if (mode === "bubble" && pinned < 0) show(-1);
   };
-  image.onfocusout = (e) => {
+  image.addEventListener("focusout", (e) => {
     if (mode === "bubble" && pinned < 0 && !image.contains(e.relatedTarget))
       show(-1);
-  };
+  });
   image.onkeydown = (e) => {
     if (e.key === "Escape" && active >= 0) {
       e.preventDefault();

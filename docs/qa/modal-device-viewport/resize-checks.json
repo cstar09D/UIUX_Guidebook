@@ -1,0 +1,67 @@
+[
+  {
+    "browser": 1920,
+    "inner": 1024,
+    "value": "브라우저 폭 유지 검수",
+    "status": [
+      "편집 75% · 결과 25% · 25~75% 범위"
+    ],
+    "layout": {
+      "columns": "1104px 599px",
+      "below": false,
+      "overflow": false
+    }
+  },
+  {
+    "browser": 1440,
+    "inner": 1024,
+    "value": "브라우저 폭 유지 검수",
+    "status": [
+      "편집 75% · 결과 25% · 25~75% 범위"
+    ],
+    "layout": {
+      "columns": "1391px",
+      "below": true,
+      "overflow": false
+    }
+  },
+  {
+    "browser": 1024,
+    "inner": 1024,
+    "value": "브라우저 폭 유지 검수",
+    "status": [
+      "편집 75% · 결과 25% · 25~75% 범위"
+    ],
+    "layout": {
+      "columns": "975px",
+      "below": true,
+      "overflow": false
+    }
+  },
+  {
+    "browser": 768,
+    "inner": 1024,
+    "value": "브라우저 폭 유지 검수",
+    "status": [
+      "편집 75% · 결과 25% · 25~75% 범위"
+    ],
+    "layout": {
+      "columns": "719px",
+      "below": true,
+      "overflow": false
+    }
+  },
+  {
+    "browser": 390,
+    "inner": 1024,
+    "value": "브라우저 폭 유지 검수",
+    "status": [
+      "편집 75% · 결과 25% · 25~75% 범위"
+    ],
+    "layout": {
+      "columns": "375px",
+      "below": true,
+      "overflow": false
+    }
+  }
+]

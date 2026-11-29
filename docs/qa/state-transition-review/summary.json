@@ -1,0 +1,9 @@
+{
+  "terms": 31,
+  "cases": 304,
+  "liveCases": 218,
+  "illustrationCases": 86,
+  "horizontalOverflowCases": 0,
+  "rawOverlapCases": 4,
+  "overlapClassification": "Time Picker candidates below the 180px internally scrolling list are clipped; DOM rectangles overlap the following form controls but rendered pixels do not. Verified by screenshot."
+}

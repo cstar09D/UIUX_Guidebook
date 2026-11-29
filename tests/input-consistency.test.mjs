@@ -74,11 +74,11 @@ test('React 콤보박스는 닫힌 목록의 아래/위 방향키에서 첫/마�
 });
 
 function nativeCombo() {
-  const make = () => ({ attrs: {}, children: [], hidden: false, value: '', textContent: '', setAttribute(k, v) { this.attrs[k] = String(v); }, removeAttribute(k) { delete this.attrs[k]; }, replaceChildren() { this.children = []; this.textContent = ''; }, append(child) { this.children.push(child); }, focus() { this.onfocus?.(); }, contains() { return true; } });
+  const make = () => ({ attrs: {}, children: [], listeners: {}, addEventListener(name, handler) { this.listeners[name] = handler; }, hidden: false, value: '', textContent: '', setAttribute(k, v) { this.attrs[k] = String(v); }, removeAttribute(k) { delete this.attrs[k]; }, replaceChildren() { this.children = []; this.textContent = ''; }, append(child) { this.children.push(child); }, focus() { this.onfocus?.(); }, contains() { return true; } });
   const nodes = Object.fromEntries(['#city', '#cities', '#combo', '#expand', '#status'].map(id => [id, make()]));
   nodes['#cities'].hidden = true;
   runInNewContext(script.combobox, { document: { querySelector: selector => nodes[selector], createElement: make, addEventListener() {}, querySelectorAll:()=>[] }, MutationObserver:class {observe(){}},queueMicrotask:fn=>fn() });
-  return { input: nodes['#city'], list: nodes['#cities'], status: nodes['#status'] };
+  return { input: nodes['#city'], list: nodes['#cities'], status: nodes['#status'], wrapper: nodes['#combo'] };
 }
 test('HTML 콤보박스도 조합 중 서울 한 개만 표시하고 이전 선택 완료 안내를 지운다', () => {
   const { input, list, status } = nativeCombo();
@@ -141,10 +141,10 @@ test('모달 설정은 저장 뒤 다시 편집하다 취소해도 마지막 저
   const button = label => one(render(), n => n.type === 'button' && text(n) === label);
   const input = () => one(render(), n => n.type === 'input');
   input().props.onChange(change('저장한 이름')); button('변경 저장').props.onClick();
-  button('설정 열기').props.onClick(); input().props.onChange(change('취소할 이름'));
+  button('작업 공간 설정').props.onClick(); input().props.onChange(change('취소할 이름'));
   button('취소').props.onClick();
-  assert.equal(text(one(render(), n => n.type === 'h2' && !n.props.id)), '저장한 이름');
-  button('설정 열기').props.onClick(); assert.equal(input().props.value, '저장한 이름');
+  assert.equal(text(one(render(), n => n.props.className === 'modal-background-name')), '저장한 이름');
+  button('작업 공간 설정').props.onClick(); assert.equal(input().props.value, '저장한 이름');
 });
 
 test('커스텀 셀렉트는 후보 탐색·Esc 취소·선택 확정·설정 적용을 분리한다', () => {
@@ -243,4 +243,41 @@ test('공유 목록은 서비스 선택·Esc 닫기 후 포커스 복귀를 지�
  assert.deepEqual(all(render(),n=>n.props['data-share-service']).map(n=>n.props['data-share-service']),['카카오톡','페이스북','X','밴드','링크 복사']);
  one(render(),n=>n.props['data-share-service']==='카카오톡').props.onClick();assert.equal(trigger().props['aria-expanded'],false);assert.match(text(render()),/카카오톡 공유/);
  trigger().props.onClick();one(render(),n=>n.props.role==='dialog').props.onKeyDown(key('Escape'));assert.equal(trigger().props['aria-expanded'],false);
+});
+
+
+test('저장 토스트는 기록을 열지 않아도 즉시 표시되고 닫아도 기록은 남는다', () => {
+  const render = component('src/demos/essentials.tsx', 'ToastScene');
+  const button = label => one(render(), n => n.type === 'button' && text(n) === label);
+  const history = () => one(render(), n => n.type === 'ul' && n.props.className === 'essential-history');
+  const notice = () => all(render(), n => n.props.className === 'essential-toast');
+  assert.equal(history().props.hidden, true);
+  button('저장 완료 알림').props.onClick();
+  assert.equal(notice().length, 1);
+  assert.match(text(notice()), /노트 1 저장을 완료/);
+  assert.equal(history().props.hidden, true);
+  one(render(), n => n.props['aria-label'] === '알림 닫기').props.onClick();
+  assert.equal(notice().length, 0);
+  button('최근 알림 보기').props.onClick();
+  assert.equal(history().props.hidden, false);
+  assert.match(text(history()), /노트 1 저장을 완료/);
+  button('저장 실패 보기').props.onClick();
+  assert.equal(notice().length, 0);
+  assert.match(text(one(render(), n => n.props.className === 'essential-inline-error')), /노트를 저장하지 못했어요/);
+  button('다시 저장').props.onClick();
+  assert.match(text(notice()), /노트 2 저장을 완료/);
+  assert.equal(all(render(), n => n.props.className === 'essential-inline-error').length, 0);
+});
+
+
+test('HTML combo closes when keyboard focus leaves, but keeps internal navigation open', () => {
+ const { input, list, wrapper } = nativeCombo();
+ input.onkeydown({ key: 'ArrowDown', preventDefault() {} });
+ assert.equal(list.hidden, false);
+ wrapper.contains = target => target === input;
+ wrapper.listeners.focusout({ relatedTarget: input });
+ assert.equal(list.hidden, false);
+ wrapper.listeners.focusout({ relatedTarget: null });
+ assert.equal(list.hidden, true);
+ assert.equal(input.attrs['aria-expanded'], 'false');
 });

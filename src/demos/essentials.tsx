@@ -1033,110 +1033,112 @@ export function ToastScene({
     <div
       className={`scene essential-scene scene-toast ${preview ? "is-preview" : ""} ${reduced ? "is-reduced" : ""}`}
     >
-      <div className="essential-card">
-        <span className="essential-eyebrow">SAVE & FEEDBACK</span>
-        <h2>디자인 노트</h2>
-        <div className="toast-note-preview">
-          <i />
-          <i />
-          <i />
-          <span>새로운 아이디어를 기록했어요.</span>
-        </div>
-        <div className="essential-actions">
-          <button ref={trigger} className="demo-primary" onClick={notify}>
-            저장 완료 알림
-          </button>
-          {!preview && (
-            <button
-              onClick={() => {
-                setError(true);
-                setVisible(false);
-              }}
-            >
-              저장 실패 보기
+      <div className="toast-example-surface">
+        <div className="essential-card">
+          <span className="essential-eyebrow">SAVE & FEEDBACK</span>
+          <h2>디자인 노트</h2>
+          <div className="toast-note-preview">
+            <i />
+            <i />
+            <i />
+            <span>새로운 아이디어를 기록했어요.</span>
+          </div>
+          <div className="essential-actions">
+            <button ref={trigger} className="demo-primary" onClick={notify}>
+              저장 완료 알림
             </button>
+            {!preview && (
+              <button
+                onClick={() => {
+                  setError(true);
+                  setVisible(false);
+                }}
+              >
+                저장 실패 보기
+              </button>
+            )}
+          </div>
+          {!preview && (
+            <>
+              <p className="essential-caption">
+                알림은 5초 뒤 사라져요. 마우스·포커스가 알림 안에 있으면 시간을
+                멈춥니다.
+              </p>
+              {error && (
+                <div className="essential-inline-error" role="alert">
+                  <strong>노트를 저장하지 못했어요.</strong>
+                  <p>작성한 내용은 남아 있어요. 다시 저장해 주세요.</p>
+                  <button onClick={notify}>다시 저장</button>
+                </div>
+              )}
+              <button
+                className="essential-help-button"
+                aria-expanded={showHistory}
+                aria-controls={`${uid}-history`}
+                onClick={() => setShowHistory((v) => !v)}
+              >
+                최근 알림 {showHistory ? "접기" : "보기"}
+              </button>
+              <ul
+                id={`${uid}-history`}
+                className="essential-history"
+                hidden={!showHistory}
+              >
+                {history.length ? (
+                  history.map((item, index) => <li key={index}>{item}</li>)
+                ) : (
+                  <li>아직 알림이 없어요.</li>
+                )}
+              </ul>
+            </>
           )}
         </div>
-        {!preview && (
-          <>
-            <p className="essential-caption">
-              알림은 5초 뒤 사라져요. 마우스·포커스가 알림 안에 있으면 시간을
-              멈춥니다.
-            </p>
-            {error && (
-              <div className="essential-inline-error" role="alert">
-                <strong>노트를 저장하지 못했어요.</strong>
-                <p>작성한 내용은 남아 있어요. 다시 저장해 주세요.</p>
-                <button onClick={notify}>다시 저장</button>
-              </div>
-            )}
-            <button
-              className="essential-help-button"
-              aria-expanded={showHistory}
-              aria-controls={`${uid}-history`}
-              onClick={() => setShowHistory((v) => !v)}
-            >
-              최근 알림 {showHistory ? "접기" : "보기"}
-            </button>
-            <ul
-              id={`${uid}-history`}
-              className="essential-history"
-              hidden={!showHistory}
-            >
-              {history.length ? (
-                history.map((item, index) => <li key={index}>{item}</li>)
-              ) : (
-                <li>아직 알림이 없어요.</li>
-              )}
-            </ul>
-          </>
-        )}
-      </div>
-      <div
-        className="essential-toast-slot"
-        onMouseEnter={() => setHover(true)}
-        onMouseLeave={() => setHover(false)}
-        onFocusCapture={() => setFocus(true)}
-        onBlurCapture={(e) => {
-          if (!e.currentTarget.contains(e.relatedTarget as Node | null))
-            setFocus(false);
-        }}
-      >
         <div
-          className="demo-sr-only"
-          role={preview ? undefined : "status"}
-          aria-live="polite"
-          aria-atomic="true"
+          className="essential-toast-slot"
+          onMouseEnter={() => setHover(true)}
+          onMouseLeave={() => setHover(false)}
+          onFocusCapture={() => setFocus(true)}
+          onBlurCapture={(e) => {
+            if (!e.currentTarget.contains(e.relatedTarget as Node | null))
+              setFocus(false);
+          }}
         >
-          {shown ? message : ""}
-        </div>
-        {shown && (
-          <div className="essential-toast">
-            <span className="toast-check">✓</span>
-            <div aria-hidden="true">{message}</div>
-            <button
-              aria-label="알림 닫기"
-              onClick={() => {
-                setVisible(false);
-                trigger.current?.focus();
-              }}
-            >
-              <svg
-                className="demo-close-glyph"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="m6 6 12 12M18 6 6 18" />
-              </svg>
-            </button>
+          <div
+            className="demo-sr-only"
+            role={preview ? undefined : "status"}
+            aria-live="polite"
+            aria-atomic="true"
+          >
+            {shown ? message : ""}
           </div>
-        )}
+          {shown && (
+            <div className="essential-toast">
+              <span className="toast-check">✓</span>
+              <div aria-hidden="true">{message}</div>
+              <button
+                aria-label="알림 닫기"
+                onClick={() => {
+                  setVisible(false);
+                  trigger.current?.focus();
+                }}
+              >
+                <svg
+                  className="demo-close-glyph"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="m6 6 12 12M18 6 6 18" />
+                </svg>
+              </button>
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );

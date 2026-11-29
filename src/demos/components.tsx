@@ -113,7 +113,7 @@ export function ModalScene({
   reduced = false,
 }: SceneProps) {
   const metricUid = useId();
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(!preview);
   const [saved, setSaved] = useState(false);
   const [savedName, setSavedName] = useState("나의 작업 공간");
   const [name, setName] = useState("나의 작업 공간");
@@ -137,13 +137,14 @@ export function ModalScene({
         </svg>
       </button>
       <span className="demo-symbol">✦</span>
-      <h2 id="modal-title">작업 공간 설정</h2>
+      <h2 id={`${metricUid}-modal-title`}>작업 공간 설정</h2>
       <p>함께 일하는 공간에 이름을 지어주세요.</p>
       <label className="demo-label">
         공간 이름
         <input
           id={`${metricUid}-name`}
           value={name}
+          readOnly={preview}
           onChange={(event) => setName(limitText(event.target.value, 30))}
         />
       </label>
@@ -168,59 +169,43 @@ export function ModalScene({
       className={`scene scene-modal ${preview ? "is-preview" : ""} ${reduced ? "is-reduced" : ""}`}
     >
       <MockApp>
-        <div className="mock-action">작업 공간 설정</div>
+        <strong className="modal-background-name">{savedName}</strong>
+        <button
+          className="mock-action modal-launch"
+          onClick={() => {
+            setName(savedName);
+            setOpen(true);
+          }}
+        >
+          작업 공간 설정
+        </button>
+        <p
+          className="modal-background-status"
+          role={preview ? undefined : "status"}
+        >
+          {saved
+            ? "변경 사항을 저장했어요."
+            : "작업 공간 설정에서 이름을 변경할 수 있어요."}
+        </p>
       </MockApp>
-      {!preview && (
-        <div className="demo-center">
-          <span className="demo-eyebrow">WORKSPACE</span>
-          <h2>{savedName}</h2>
-          <p>
-            {saved
-              ? "변경 사항을 저장했어요."
-              : "설정을 열고, 배경과 포커스의 변화를 확인하세요."}
-          </p>
-          <button
-            className="demo-primary"
-            onClick={() => {
-              setName(savedName);
-              setOpen(true);
-            }}
-          >
-            설정 열기
-          </button>
-          <span className="demo-help" role="status">
-            {saved ? "저장 완료" : "Esc로 닫을 수 있어요"}
-          </span>
-        </div>
-      )}
       {preview ? (
         <>
           <div className="mini-backdrop" style={{ opacity: e }} />
           <div
-            className="mini-modal"
+            className="modal-window modal-preview-window"
             style={{
               opacity: e,
-              transform: `translateY(calc(-50% + ${(1 - e) * 8}px)) scale(${0.98 + 0.02 * e})`,
+              transform: `translate(-50%, -50%) scale(${0.46 * (0.98 + 0.02 * e)})`,
             }}
           >
-            <span className="mini-symbol">✦</span>
-            <strong>작업 공간 설정</strong>
-            <label className="mini-modal-input">
-              <span>공간 이름</span>
-              <input readOnly value="나의 작업 공간" tabIndex={-1} />
-            </label>
-            <div>
-              <b>취소</b>
-              <b className="mini-blue">변경 저장</b>
-            </div>
+            {content}
           </div>
-          {time > 2280 && <span className="mini-saved">설정을 저장했어요</span>}
         </>
       ) : (
         <dialog
           ref={ref}
-          className="demo-dialog"
-          aria-labelledby="modal-title"
+          className="demo-dialog modal-window"
+          aria-labelledby={`${metricUid}-modal-title`}
           onCancel={(event) => {
             event.preventDefault();
             close();

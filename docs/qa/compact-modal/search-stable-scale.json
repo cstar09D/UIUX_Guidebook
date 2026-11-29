@@ -1,0 +1,62 @@
+[
+  {
+    "label": "idle",
+    "outer": {
+      "scale": "1",
+      "stageHeight": 520,
+      "stageScroll": 520,
+      "controlsHeight": 54,
+      "headerHeight": 113.75
+    },
+    "input": {
+      "font": "16px",
+      "height": 48,
+      "width": 333.7734375
+    }
+  },
+  {
+    "label": "loading",
+    "outer": {
+      "scale": "1",
+      "stageHeight": 520,
+      "stageScroll": 520,
+      "controlsHeight": 54,
+      "headerHeight": 113.75
+    },
+    "input": {
+      "font": "16px",
+      "height": 48,
+      "width": 333.7734375
+    }
+  },
+  {
+    "label": "result",
+    "outer": {
+      "scale": "1",
+      "stageHeight": 520,
+      "stageScroll": 520,
+      "controlsHeight": 54,
+      "headerHeight": 113.75
+    },
+    "input": {
+      "font": "16px",
+      "height": 48,
+      "width": 333.7734375
+    }
+  },
+  {
+    "label": "empty",
+    "outer": {
+      "scale": "1",
+      "stageHeight": 520,
+      "stageScroll": 520,
+      "controlsHeight": 54,
+      "headerHeight": 113.75
+    },
+    "input": {
+      "font": "16px",
+      "height": 48,
+      "width": 333.7734375
+    }
+  }
+]

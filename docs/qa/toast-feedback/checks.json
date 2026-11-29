@@ -1,0 +1,99 @@
+[
+  {
+    "label": "fresh-react-pc-success",
+    "visible": true,
+    "contained": true,
+    "historyHidden": true,
+    "records": [
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  },
+  {
+    "label": "fresh-react-pc-after-5s",
+    "visible": false,
+    "contained": true,
+    "historyHidden": true,
+    "records": [
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  },
+  {
+    "label": "final-history-after-close",
+    "visible": false,
+    "contained": true,
+    "historyHidden": false,
+    "records": [
+      "노트 2 저장을 완료했어요.",
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  },
+  {
+    "label": "final-retry",
+    "visible": true,
+    "contained": true,
+    "historyHidden": false,
+    "records": [
+      "노트 3 저장을 완료했어요.",
+      "노트 2 저장을 완료했어요.",
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  },
+  {
+    "label": "react-mobile-success",
+    "visible": true,
+    "contained": true,
+    "historyHidden": false,
+    "records": [
+      "노트 4 저장을 완료했어요.",
+      "노트 3 저장을 완료했어요.",
+      "노트 2 저장을 완료했어요.",
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  },
+  {
+    "label": "html-pc-success",
+    "visible": true,
+    "contained": true,
+    "historyHidden": true,
+    "records": [
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  },
+  {
+    "label": "html-mobile-success",
+    "visible": true,
+    "contained": true,
+    "historyHidden": true,
+    "records": [
+      "노트 2 저장을 완료했어요.",
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  },
+  {
+    "label": "fixed-html-focus-pauses-timer",
+    "visible": true,
+    "contained": true,
+    "historyHidden": true,
+    "records": [
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  },
+  {
+    "label": "fixed-html-after-focus-release",
+    "visible": false,
+    "contained": false,
+    "historyHidden": true,
+    "records": [
+      "노트 1 저장을 완료했어요."
+    ],
+    "error": false
+  }
+]

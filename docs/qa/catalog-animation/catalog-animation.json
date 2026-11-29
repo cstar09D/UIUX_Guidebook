@@ -1,0 +1,90 @@
+{
+  "initial": [
+    {
+      "hidden": false,
+      "opacity": "1",
+      "style": "opacity: 1; transform: translate(-50%, -50%) scale(0.46);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "1",
+      "style": "opacity: 1; transform: translate(-50%, -50%) scale(0.46);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "0",
+      "style": "opacity: 0; transform: translate(-50%, -50%) scale(0.4508);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "0",
+      "style": "opacity: 0; transform: translate(-50%, -50%) scale(0.4508);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "1",
+      "style": "opacity: 1; transform: translate(-50%, -50%) scale(0.46);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "1",
+      "style": "opacity: 1; transform: translate(-50%, -50%) scale(0.46);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "0",
+      "style": "opacity: 0; transform: translate(-50%, -50%) scale(0.4508);",
+      "top": 349.890625
+    }
+  ],
+  "afterDetailClose": [
+    {
+      "hidden": false,
+      "opacity": "0",
+      "style": "opacity: 0; transform: translate(-50%, -50%) scale(0.4508);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "1",
+      "style": "opacity: 1; transform: translate(-50%, -50%) scale(0.46);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "1",
+      "style": "opacity: 1; transform: translate(-50%, -50%) scale(0.46);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "0",
+      "style": "opacity: 0; transform: translate(-50%, -50%) scale(0.4508);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "0",
+      "style": "opacity: 0; transform: translate(-50%, -50%) scale(0.4508);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "1",
+      "style": "opacity: 1; transform: translate(-50%, -50%) scale(0.46);",
+      "top": 349.890625
+    },
+    {
+      "hidden": false,
+      "opacity": "1",
+      "style": "opacity: 1; transform: translate(-50%, -50%) scale(0.46);",
+      "top": 349.890625
+    }
+  ]
+}

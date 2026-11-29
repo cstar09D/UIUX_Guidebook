@@ -1,0 +1,31 @@
+[
+  {
+    "case": "HTML combo keyboard exit",
+    "closed": true
+  },
+  {
+    "case": "HTML combo keyboard selection",
+    "closed": true
+  },
+  {
+    "case": "OTP invalid submit",
+    "invalid": "true"
+  },
+  {
+    "case": "OTP correct retry",
+    "invalid": null
+  },
+  {
+    "case": "Password invalid submit",
+    "invalid": "true"
+  },
+  {
+    "case": "Password valid retry",
+    "invalid": "false"
+  },
+  {
+    "case": "HTML combo explicit open then keyboard exit",
+    "opened": "true",
+    "closed": "false"
+  }
+]

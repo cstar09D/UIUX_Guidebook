@@ -1,9 +1,12 @@
 "use client";
 import { isReferenceDemo, referenceDemos } from "@/demos/presentation.mjs";
+import DemoViewport from "./DemoViewport";
+import { demoFrameFitScript } from "@/lib/demo-frame-fit";
 import HtmlSimulationFrame from "./HtmlSimulationFrame";
 import type { HtmlSimulation } from "@/lib/html-simulation";
 import { DemoSelect } from "@/demos/select-controls";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
 import type { DemoId } from "@/lib/catalog";
 import type { ScreenExample } from "@/lib/guide-content";
 import sources from "@/generated/sources.json";
@@ -20,24 +23,24 @@ export default function SimulationExperience({
   mobile = false,
   reset = 0,
   simulation,
+  controlsHost,
 }: {
   id: DemoId;
   examples: ScreenExample[];
   format?: "react" | "html";
   mobile?: boolean;
   reset?: number;
+  controlsHost?: HTMLElement | null;
   simulation?: HtmlSimulation;
 }) {
   if (simulation)
     return (
-      <div className={`experience-stage ${mobile ? "mobile-width" : ""}`}>
-        <div className="stage-inner">
-          <HtmlSimulationFrame
-            key={`${simulation.id}-${simulation.revision}-${reset}`}
-            simulation={simulation}
-          />
-        </div>
-      </div>
+      <DemoViewport mobile={mobile}>
+        <HtmlSimulationFrame
+          key={`${simulation.id}-${simulation.revision}-${reset}`}
+          simulation={simulation}
+        />
+      </DemoViewport>
     );
   // Remount on a different demo or reset, while keeping device/format changes local.
   return (
@@ -47,6 +50,7 @@ export default function SimulationExperience({
       examples={examples}
       format={format}
       mobile={mobile}
+      controlsHost={controlsHost}
     />
   );
 }
@@ -55,11 +59,13 @@ function Experience({
   examples,
   format,
   mobile,
+  controlsHost,
 }: {
   id: DemoId;
   examples: ScreenExample[];
   format: "react" | "html";
   mobile: boolean;
+  controlsHost?: HTMLElement | null;
 }) {
   const [selected, setSelected] = useState<string | null>(null);
   const [nonce, setNonce] = useState<string | null>(null);
@@ -93,9 +99,9 @@ function Experience({
         : format === "html"
           ? sources[id].html.replace(
               "</head>",
-              `<script>window.__DEMO__=${JSON.stringify({ id, reduced: false, nonce })};<\/script></head>`,
+              `<script>window.__DEMO__=${JSON.stringify({ id, reduced: false, nonce })};<\/script>${demoFrameFitScript}</head>`,
             )
-          : `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{margin:0;background:#fbfcfe}[hidden]{display:none!important}${styles.css}</style></head><body><div id="root"></div><script>window.__DEMO__=${JSON.stringify({ id, reduced: false, nonce })};<\/script><script src="${typeof window !== "undefined" ? window.location.origin : ""}/demo-bundle.js"><\/script></body></html>`,
+          : `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{margin:0;background:#fbfcfe}[hidden]{display:none!important}${styles.css}</style></head><body><div id="root"></div><script>window.__DEMO__=${JSON.stringify({ id, reduced: false, nonce })};<\/script><script src="${typeof window !== "undefined" ? window.location.origin : ""}/demo-bundle.js"><\/script>${demoFrameFitScript}</body></html>`,
     [id, format, nonce],
   );
   useEffect(() => {
@@ -144,31 +150,31 @@ function Experience({
     setSelected(value);
     if (live && ready.current) sendScenario(value);
   };
+  const stateControl = !reference && examples.length > 0 && (
+    <label className="simulation-state-controls">
+      <span>체험 상태</span>
+      <DemoSelect
+        aria-label="시뮬레이션 상태"
+        aria-controls={panelId}
+        value={example?.id || ""}
+        onChange={(event) => chooseScenario(event.target.value || null)}
+      >
+        <option value="">기본 체험 · 직접 조작</option>
+        {examples.map((item, index) => (
+          <option key={item.id} value={item.id}>
+            {item.label || `상태 ${index + 1}`}
+          </option>
+        ))}
+      </DemoSelect>
+    </label>
+  );
   return (
     <div className="simulation-experience">
-      {!reference && examples.length > 0 && (
-        <label className="simulation-state-controls">
-          <span>체험 상태</span>
-          <DemoSelect
-            aria-label="시뮬레이션 상태"
-            aria-controls={panelId}
-            value={example?.id || ""}
-            onChange={(event) => chooseScenario(event.target.value || null)}
-          >
-            <option value="">기본 체험 · 직접 조작</option>
-            {examples.map((item, index) => (
-              <option key={item.id} value={item.id}>
-                {item.label || `상태 ${index + 1}`}
-              </option>
-            ))}
-          </DemoSelect>
-        </label>
-      )}
-      <div
-        className={`experience-stage ${mobile ? "mobile-width" : ""}`}
-        id={panelId}
-      >
-        <div className="stage-inner">
+      {controlsHost && stateControl
+        ? createPortal(stateControl, controlsHost)
+        : stateControl}
+      <div id={panelId} className="simulation-viewport-slot">
+        <DemoViewport mobile={mobile} fitContent={!explanationOnly}>
           {nonce ? (
             <iframe
               ref={frame}
@@ -216,7 +222,7 @@ function Experience({
               </figure>
             </div>
           )}
-        </div>
+        </DemoViewport>
       </div>
       {live && example && !explanationOnly && (
         <details className="simulation-live-guide">

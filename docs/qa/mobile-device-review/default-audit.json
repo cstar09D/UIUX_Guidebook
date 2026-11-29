@@ -1,0 +1,988 @@
+[
+  {
+    "id": "modal",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "bottom-sheet",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "accordion",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "skeleton",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "combobox",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "data-grid",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "tooltip",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "popover",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "toast",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "tabs",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "select",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "switch",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "checkbox",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "radio-group",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "button",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "icon-button",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "toggle-button",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "segmented-control",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "text-field",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "textarea",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "search-field",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "slider",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "breadcrumb",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "pagination",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "disclosure",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "inline-alert",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "floating-action-button",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "date-picker",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "file-upload",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "navigation-drawer",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "bottom-navigation",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "menu-button",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "stepper",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "card",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "list",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "alert-dialog",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "progress-bar",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "loading-spinner",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "date-range-picker",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "tree-view",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "carousel",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "data-table",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "snackbar",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "empty-state",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "sorting",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "filtering",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "load-more",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "drag-and-drop",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "responsive-layout",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "sticky-header",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "easing",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "magnetic-button",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "image-trail",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "hover-reveal",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "blend-cursor",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "spotlight",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "tilt-card",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "cursor-label",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "ripple",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "cursor-trail",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "masonry",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "lightbox",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "before-after-slider",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "ken-burns",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "image-magnifier",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "image-accordion",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "image-hotspot",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "halftone",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "mesh-gradient",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "aurora",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "grain",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "dot-grid",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "beams",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "blob",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "glow-orb",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "particles",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "starfield",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "badge",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "chip-tag",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "avatar",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "command-palette",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "context-menu",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "split-button",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "password-field",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "otp-input",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "multi-select",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "number-stepper",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "time-picker",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "rating",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "notification-center",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "hover-card",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "inline-edit",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "infinite-scroll",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": [
+      [
+        "디자인 기록 04",
+        "다음 6개 불러오기"
+      ]
+    ]
+  },
+  {
+    "id": "swipe-actions",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": [
+      [
+        "자료 조사 삭제",
+        "자료 조사 작업 열기"
+      ],
+      [
+        "화면 설계 삭제",
+        "화면 설계 작업 열기"
+      ],
+      [
+        "프로토타입 삭제",
+        "프로토타입 작업 열기"
+      ]
+    ]
+  },
+  {
+    "id": "pull-to-refresh",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "split-view",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "mega-menu",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "scroll-reveal",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "stagger-animation",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "scroll-snap",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [
+      "노트 확인",
+      "노트 확인",
+      "노트 확인"
+    ],
+    "overlaps": []
+  },
+  {
+    "id": "parallax-scroll",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "navigation-bar",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "hero-section",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "bento-grid",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "list-detail",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "table-of-contents",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "sticky-sidebar",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "horizontal-scroll",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "pricing-table",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "feature-section",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "cta-section",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "image-gallery",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "marquee",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "input-mask",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "color-picker",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "autosave",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "auth-form",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "code-block",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "status-indicator",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "kanban-board",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "product-tour",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "back-to-top",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "optimistic-ui",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "scroll-progress",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "view-transition",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "dashboard-layout",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "charts",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "calendar-view",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "timeline",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "comment-thread",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "address-search",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "footer",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "contact-form",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "newsletter-form",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "chat-thread",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "consent-banner",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": []
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "viewport": 360,
+    "overflow": false,
+    "outside": [],
+    "overlaps": [
+      [
+        "INPUT",
+        "예제에 담기"
+      ]
+    ]
+  }
+]

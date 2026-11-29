@@ -124,6 +124,13 @@ export const essentialMarkup = {
     '</div><div class="essential-toast-slot" id="toast-slot"><div class="demo-sr-only" id="toast-announcer" role="status" aria-live="polite" aria-atomic="true"></div><div class="essential-toast" id="toast-notice" hidden><span class="toast-check">✓</span><div id="toast-message" aria-hidden="true"></div><button id="toast-close" aria-label="알림 닫기"><svg class="demo-close-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div></div></div>',
   ),
 };
+// Keep the floating notice inside the same measurable example surface.
+essentialMarkup.toast = essentialMarkup.toast
+  .replace(
+    '<div class="essential-card">',
+    '<div class="toast-example-surface"><div class="essential-card">',
+  )
+  .replace(/<\/div>$/, "</div></div>");
 function setupCheckbox() {
   const parent = document.querySelector("#check-all"),
     items = [...document.querySelectorAll("[data-choice]")],
@@ -421,9 +428,9 @@ function setupSelect() {
     option.onmousedown = (event) => event.preventDefault();
     option.onclick = () => choose(index);
   });
-  wrapper.onfocusout = (event) => {
+  wrapper.addEventListener("focusout", (event) => {
     if (!wrapper.contains(event.relatedTarget)) close();
-  };
+  });
   document.addEventListener("pointerdown", (event) => {
     if (!wrapper.contains(event.target)) close();
   });
@@ -650,16 +657,16 @@ function setupToast() {
     hover = false;
     start();
   };
-  slot.onfocusin = () => {
+  slot.addEventListener("focusin", () => {
     focus = true;
     stop();
-  };
-  slot.onfocusout = (event) => {
+  });
+  slot.addEventListener("focusout", (event) => {
     if (!slot.contains(event.relatedTarget)) {
       focus = false;
       start();
     }
-  };
+  });
   document.addEventListener("visibilitychange", () =>
     document.hidden ? stop() : start(),
   );

@@ -1,5 +1,6 @@
 "use client";
 import { isReferenceDemo } from "@/demos/presentation.mjs";
+import DemoObservation from "./DemoObservation";
 import HtmlSimulationFrame from "./HtmlSimulationFrame";
 import { simulationDocument } from "@/lib/html-simulation";
 import { DemoSelect } from "@/demos/select-controls";
@@ -23,20 +24,19 @@ import {
   Search,
   Smartphone,
   Sparkles,
-  Repeat2,
   X,
 } from "lucide-react";
-import { guides, type DemoId } from "@/lib/catalog";
+import { guides } from "@/lib/catalog";
 import { GuideContent, RoleContent } from "./GuideContent";
 import { roleNames, type RoleName } from "@/lib/guide-content";
 import type { Content as Term } from "@/lib/content";
 import { scoreTerm } from "@/lib/search.mjs";
-import { advanceLoop, createPlayback } from "@/lib/playback.mjs";
+import { createPlayback } from "@/lib/playback.mjs";
 import { sceneMap } from "@/demos/scenes";
 import sources from "@/generated/sources.json";
 import SimulationExperience from "./SimulationExperience";
 
-const playback = createPlayback(guides);
+type Playback = ReturnType<typeof createPlayback>;
 const serverSnapshots = Object.fromEntries(
   Object.entries(guides).map(([id, g]) => [
     id,
@@ -60,8 +60,10 @@ function Logo() {
 function Preview({
   term,
   onOpen,
+  playback,
 }: {
   term: Term;
+  playback: Playback;
   onOpen: (trigger: HTMLAnchorElement) => void;
 }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -98,7 +100,7 @@ function Preview({
       resize.disconnect();
       playback.setVisible(term.id, false);
     };
-  }, [term.id]);
+  }, [term.id, playback]);
   const Scene = sceneMap[term.demoId];
   return (
     <article className="term-card">
@@ -159,46 +161,6 @@ function Preview({
     </article>
   );
 }
-function Observation({ id }: { id: DemoId }) {
-  const guide = guides[id];
-  const [time, setTime] = useState(0);
-  useEffect(() => {
-    let frame = 0,
-      last: number | undefined,
-      elapsed = 0;
-    const tick = (now: number) => {
-      if (document.hidden) {
-        last = undefined;
-      } else {
-        if (last !== undefined) {
-          elapsed = advanceLoop(elapsed, now - last, guide.duration);
-          setTime(elapsed);
-        }
-        last = now;
-      }
-      frame = requestAnimationFrame(tick);
-    };
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, [guide.duration]);
-  const Scene = sceneMap[id];
-  return (
-    <>
-      <div className="observed-stage" aria-hidden="true" inert>
-        <Scene preview time={time} />
-      </div>
-      <div className="observation-caption">
-        <span>
-          {guide.steps[Math.min(3, Math.floor((time / guide.duration) * 4))]}
-        </span>
-        <span>
-          <Repeat2 size={13} />
-          자동 반복 재생
-        </span>
-      </div>
-    </>
-  );
-}
 
 function Detail({
   term,
@@ -213,9 +175,28 @@ function Detail({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [tab, setTab] = useState("guide");
+  const [viewingReference, setViewingReference] = useState(false);
+  const jumpToSection = (target: string) => {
+    if (target !== "simulation") setTab(target);
+    requestAnimationFrame(() => {
+      const body = dialog.current?.querySelector<HTMLElement>(".detail-body");
+      const section = dialog.current?.querySelector<HTMLElement>(
+        target === "simulation" ? ".experience-panel" : ".reference-panel",
+      );
+      if (!body || !section) return;
+      body.scrollTo({
+        top:
+          section.getBoundingClientRect().top -
+          body.getBoundingClientRect().top +
+          body.scrollTop,
+        behavior: "smooth",
+      });
+    });
+  };
   const [mode, setMode] = useState("live");
   const [format, setFormat] = useState<"react" | "html">("react");
   const [mobile, setMobile] = useState(false);
+  const [controlsHost, setControlsHost] = useState<HTMLDivElement | null>(null);
   const [reset, setReset] = useState(0);
   const [copyState, setCopyState] = useState("");
   const [role, setRole] = useState<RoleName>("기획");
@@ -230,18 +211,7 @@ function Detail({
       document.body.style.overflow = old;
     };
   }, []);
-  useEffect(() => {
-    const body = dialog.current?.querySelector<HTMLElement>(".detail-body");
-    if (!body) return;
-    const resize = new ResizeObserver(() =>
-      dialog.current?.style.setProperty(
-        "--detail-available-height",
-        `${body.clientHeight}px`,
-      ),
-    );
-    resize.observe(body);
-    return () => resize.disconnect();
-  }, []);
+
   const custom = term.customSimulation;
   const reference = isReferenceDemo(term.demoId) && !custom;
   const actualFormat = custom ? "html" : format;
@@ -331,66 +301,107 @@ function Detail({
             <X size={21} />
           </button>
         </header>
-        <div className="detail-body">
+        <nav className="detail-section-nav" aria-label="상세 섹션 바로가기">
+          {[
+            ["simulation", "UI 시뮬레이션"],
+            ["guide", "사용 가이드"],
+            ["roles", "직무별 안내"],
+            ["code", "코드"],
+          ].map(([key, label]) => (
+            <button
+              key={key}
+              aria-controls={
+                key === "simulation" ? "detail-simulation" : "detail-reference"
+              }
+              aria-pressed={
+                key === "simulation"
+                  ? !viewingReference
+                  : viewingReference && tab === key
+              }
+              onClick={() => jumpToSection(key)}
+            >
+              {label}
+            </button>
+          ))}
+        </nav>
+        <div
+          className="detail-body"
+          onScroll={(event) => {
+            const body = event.currentTarget;
+            const panel = body.querySelector<HTMLElement>(".reference-panel");
+            if (panel)
+              setViewingReference(
+                panel.getBoundingClientRect().top <=
+                  body.getBoundingClientRect().top + 48,
+              );
+          }}
+        >
           <div className="detail-columns">
             <section
               className="experience-panel"
+              id="detail-simulation"
               data-demo={term.demoId}
               aria-label={reference ? "UI 화면 예시" : "UI 직접 체험"}
             >
-              <div className="experience-heading">
-                {reference ? (
-                  <strong className="reference-panel-title">화면 예시</strong>
-                ) : (
-                  <div className="mode-tabs">
+              <div className="experience-controls">
+                <div className="experience-heading">
+                  {reference ? (
+                    <strong className="reference-panel-title">화면 예시</strong>
+                  ) : (
+                    <div className="mode-tabs">
+                      <button
+                        className={mode === "live" ? "active" : ""}
+                        onClick={() => setMode("live")}
+                      >
+                        <MousePointer2 size={14} />
+                        직접 체험
+                      </button>
+                      <button
+                        className={mode === "observe" ? "active" : ""}
+                        onClick={() => setMode("observe")}
+                      >
+                        <Sparkles size={13} />
+                        동작 살펴보기
+                      </button>
+                    </div>
+                  )}
+                  <span className="prototype-badge">
+                    {reference ? "REFERENCE" : "LIVE"}
+                  </span>
+                </div>
+                <div className="demo-toolbar">
+                  <div className="device-switch" aria-label="체험 화면 폭">
                     <button
-                      className={mode === "live" ? "active" : ""}
-                      onClick={() => setMode("live")}
+                      aria-pressed={!mobile}
+                      className={!mobile ? "active" : ""}
+                      onClick={() => setMobile(false)}
                     >
-                      <MousePointer2 size={14} />
-                      직접 체험
+                      <Monitor size={15} />
+                      <span>PC</span>
                     </button>
                     <button
-                      className={mode === "observe" ? "active" : ""}
-                      onClick={() => setMode("observe")}
+                      aria-pressed={mobile}
+                      className={mobile ? "active" : ""}
+                      onClick={() => setMobile(true)}
                     >
-                      <Sparkles size={13} />
-                      동작 살펴보기
+                      <Smartphone size={14} />
+                      <span>모바일</span>
                     </button>
                   </div>
-                )}
-                <span className="prototype-badge">
-                  {reference ? "REFERENCE" : "LIVE"}
-                </span>
-              </div>
-              <div className="demo-toolbar">
-                <div className="device-switch" aria-label="체험 화면 폭">
-                  <button
-                    aria-pressed={!mobile}
-                    className={!mobile ? "active" : ""}
-                    onClick={() => setMobile(false)}
-                  >
-                    <Monitor size={15} />
-                    <span>PC</span>
-                  </button>
-                  <button
-                    aria-pressed={mobile}
-                    className={mobile ? "active" : ""}
-                    onClick={() => setMobile(true)}
-                  >
-                    <Smartphone size={14} />
-                    <span>모바일</span>
-                  </button>
+                  <span className="device-viewport-label">
+                    {mobile ? "모바일 화면 · 360px" : "PC 화면 · 1024px"}
+                  </span>
+                  {mode === "live" && !reference && (
+                    <button
+                      className="icon-button"
+                      aria-label="체험 초기화"
+                      onClick={() => setReset((v) => v + 1)}
+                    >
+                      <RotateCcw size={15} />
+                    </button>
+                  )}
                 </div>
-                {mode === "live" && !reference && (
-                  <button
-                    className="icon-button"
-                    aria-label="체험 초기화"
-                    onClick={() => setReset((v) => v + 1)}
-                  >
-                    <RotateCcw size={15} />
-                  </button>
-                )}
+                <div className="experience-state-host" ref={setControlsHost} />
               </div>
               {mode === "live" || reference ? (
                 <SimulationExperience
@@ -401,22 +412,21 @@ function Detail({
                   format={format}
                   mobile={mobile}
                   reset={reset}
+                  controlsHost={controlsHost}
                 />
               ) : (
-                <div
-                  className={`experience-stage ${mobile ? "mobile-width" : ""}`}
-                >
-                  <div className="stage-inner">
-                    {custom ? (
-                      <HtmlSimulationFrame simulation={custom} preview />
-                    ) : (
-                      <Observation id={term.demoId} />
-                    )}
-                  </div>
-                </div>
+                <DemoObservation
+                  id={term.demoId}
+                  mobile={mobile}
+                  simulation={custom}
+                />
               )}
             </section>
-            <section className="reference-panel" aria-label="용어 설명과 코드">
+            <section
+              className="reference-panel"
+              id="detail-reference"
+              aria-label="용어 설명과 코드"
+            >
               <div
                 className="reference-tabs"
                 role="tablist"
@@ -618,6 +628,8 @@ export default function Catalog({
   initialCategories: string[];
   preview?: boolean;
 }) {
+  // Each catalogue owns its clock and pause state, including route transitions.
+  const [playback] = useState(() => createPlayback(guides));
   const groupNames = ["전체", ...initialCategories];
   const [query, setQuery] = useState("");
   const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
@@ -716,8 +728,11 @@ export default function Catalog({
       playback.setScheduler(() => {});
       document.removeEventListener("visibilitychange", visible);
     };
-  }, []);
-  useEffect(() => playback.setContext({ blocked: !!selected }), [selected]);
+  }, [playback]);
+  useEffect(
+    () => playback.setContext({ blocked: !!selected }),
+    [playback, selected],
+  );
   useEffect(() => {
     const shortcut = (event: globalThis.KeyboardEvent) => {
       const tag = (event.target as HTMLElement)?.tagName;
@@ -1030,6 +1045,7 @@ export default function Catalog({
                 <Preview
                   key={term.id}
                   term={term}
+                  playback={playback}
                   onOpen={(trigger) => open(term, trigger)}
                 />
               ))}
