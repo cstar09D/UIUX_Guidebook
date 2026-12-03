@@ -1,0 +1,236 @@
+[
+  {
+    "id": "testimonial",
+    "format": "React",
+    "width": 1024,
+    "geometry": {
+      "x": 62,
+      "right": 962,
+      "width": 900,
+      "height": 456.78125,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "testimonial",
+    "format": "HTML",
+    "width": 1024,
+    "geometry": {
+      "x": 62,
+      "right": 962,
+      "width": 900,
+      "height": 456.78125,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "testimonial",
+    "format": "Mini",
+    "width": 1024,
+    "geometry": {
+      "x": 16,
+      "right": 304,
+      "width": 288,
+      "height": 146.1699981689453,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "testimonial",
+    "format": "React",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 344,
+      "width": 328,
+      "height": 766.171875,
+      "client": 326,
+      "scroll": 326
+    }
+  },
+  {
+    "id": "testimonial",
+    "format": "HTML",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 344,
+      "width": 328,
+      "height": 766.171875,
+      "client": 326,
+      "scroll": 326
+    }
+  },
+  {
+    "id": "testimonial",
+    "format": "Mini",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 304,
+      "width": 288,
+      "height": 146.1699981689453,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "logo-cloud",
+    "format": "React",
+    "width": 1024,
+    "geometry": {
+      "x": 62,
+      "right": 962,
+      "width": 900,
+      "height": 342.484375,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "logo-cloud",
+    "format": "HTML",
+    "width": 1024,
+    "geometry": {
+      "x": 62,
+      "right": 962,
+      "width": 900,
+      "height": 342.484375,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "logo-cloud",
+    "format": "Mini",
+    "width": 1024,
+    "geometry": {
+      "x": 16,
+      "right": 304,
+      "width": 288,
+      "height": 109.59500122070312,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "logo-cloud",
+    "format": "React",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 344,
+      "width": 328,
+      "height": 421.78125,
+      "client": 326,
+      "scroll": 326
+    }
+  },
+  {
+    "id": "logo-cloud",
+    "format": "HTML",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 344,
+      "width": 328,
+      "height": 421.78125,
+      "client": 326,
+      "scroll": 326
+    }
+  },
+  {
+    "id": "logo-cloud",
+    "format": "Mini",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 304,
+      "width": 288,
+      "height": 109.59500122070312,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "stats-section",
+    "format": "React",
+    "width": 1024,
+    "geometry": {
+      "x": 62,
+      "right": 962,
+      "width": 900,
+      "height": 431.171875,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "stats-section",
+    "format": "HTML",
+    "width": 1024,
+    "geometry": {
+      "x": 62,
+      "right": 962,
+      "width": 900,
+      "height": 431.171875,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "stats-section",
+    "format": "Mini",
+    "width": 1024,
+    "geometry": {
+      "x": 16,
+      "right": 304,
+      "width": 288,
+      "height": 137.97499084472656,
+      "client": 898,
+      "scroll": 898
+    }
+  },
+  {
+    "id": "stats-section",
+    "format": "React",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 344,
+      "width": 328,
+      "height": 738.671875,
+      "client": 326,
+      "scroll": 326
+    }
+  },
+  {
+    "id": "stats-section",
+    "format": "HTML",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 344,
+      "width": 328,
+      "height": 738.671875,
+      "client": 326,
+      "scroll": 326
+    }
+  },
+  {
+    "id": "stats-section",
+    "format": "Mini",
+    "width": 360,
+    "geometry": {
+      "x": 16,
+      "right": 304,
+      "width": 288,
+      "height": 137.97499084472656,
+      "client": 898,
+      "scroll": 898
+    }
+  }
+]

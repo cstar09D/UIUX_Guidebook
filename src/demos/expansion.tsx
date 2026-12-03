@@ -206,13 +206,16 @@ export function attachChips(root: HTMLElement, preview = false) {
   let selected = new Set<string>(),
     removed = new Set<string>();
   const render = () => {
+    const readonly = select.value === "readonly";
     list.replaceChildren();
     for (const label of labels) {
       if (removed.has(label)) continue;
       const wrap = document.createElement("span");
-      wrap.className = "expansion-chip";
+      wrap.className = readonly
+        ? "expansion-chip expansion-chip-readonly"
+        : "expansion-chip";
       const chip = document.createElement(
-        select.value === "readonly" ? "span" : "button",
+        readonly ? "span" : "button",
       );
       chip.textContent = label;
       chip.className = "expansion-chip-label";
@@ -373,7 +376,12 @@ export function attachAvatar(root: HTMLElement, preview = false) {
     panel = root.querySelector<HTMLElement>("[data-members]")!,
     trigger = root.querySelector<HTMLButtonElement>("[data-members-open]")!,
     status = root.querySelector<HTMLElement>("[data-status]")!;
+  const modeButtons = root.querySelectorAll<HTMLButtonElement>("[data-avatar-mode]");
   const show = (mode: string) => {
+    const activeMode = mode === "expanded" ? "group" : mode;
+    for (const button of modeButtons) {
+      button.setAttribute("aria-pressed", String(button.dataset.avatarMode === activeMode));
+    }
     single.hidden = mode === "group" || mode === "expanded";
     group.hidden = !single.hidden;
     image.hidden = mode === "fallback" || mode === "missing";
@@ -523,10 +531,10 @@ export function AvatarScene({ preview = false, time = 0 }: ExpansionProps) {
         </div>
       </div>
       <div className="expansion-controls">
-        <button data-avatar-mode="default">사진</button>
-        <button data-avatar-mode="fallback">사진 실패</button>
-        <button data-avatar-mode="missing">정보 없음</button>
-        <button data-avatar-mode="group">참여자 그룹</button>
+        <button data-avatar-mode="default" aria-pressed={true}>사진</button>
+        <button data-avatar-mode="fallback" aria-pressed={false}>사진 실패</button>
+        <button data-avatar-mode="missing" aria-pressed={false}>정보 없음</button>
+        <button data-avatar-mode="group" aria-pressed={false}>참여자 그룹</button>
       </div>
       <p
         data-status
@@ -3139,6 +3147,8 @@ export function attachInlineEdit(root: HTMLElement, preview = false) {
       committed;
     save.disabled = pending;
     fail.disabled = pending;
+    fail.closest<HTMLElement>("label")!.hidden = !editing;
+    if (!editing) fail.checked = false;
     input.readOnly = pending;
     save.textContent = pending ? "저장 중…" : "변경 저장";
     form.setAttribute("aria-busy", String(pending));
@@ -3365,6 +3375,8 @@ export function attachInfinite(root: HTMLElement, preview = false) {
     observer: IntersectionObserver | null = null;
   const render = () => {
     button.disabled = pending || cursor >= 18;
+    auto.closest<HTMLElement>("label")!.hidden = cursor >= 18;
+    fail.closest<HTMLElement>("label")!.hidden = cursor >= 18;
     button.textContent = pending
       ? "불러오는 중…"
       : phase === "error"
@@ -5287,21 +5299,22 @@ export function attachParallax(root: HTMLElement, preview = false) {
     back = root.querySelector<HTMLElement>("[data-depth-back]")!,
     front = root.querySelector<HTMLElement>("[data-depth-front]")!,
     mode = root.querySelector<HTMLSelectElement>("[data-depth-mode]")!;
+  const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let frame = 0,
     active = true;
   const render = () => {
     const max = viewport.scrollHeight - viewport.clientHeight,
       p = max > 0 ? Math.max(0, Math.min(1, viewport.scrollTop / max)) : 0,
       reduce =
-        !preview && matchMedia("(prefers-reduced-motion: reduce)").matches,
+        motion.matches,
       factor =
         reduce || mode.value === "static"
           ? 0
           : mode.value === "strong"
             ? 1
             : 0.45;
-    back.style.transform = `translateY(${Math.round(p * 48 * factor)}px)`;
-    front.style.transform = `translateY(${Math.round(-p * 30 * factor)}px)`;
+    back.style.transform = `translateY(${Math.round(p * (preview ? 28 : 56) * factor)}px)`;
+    front.style.transform = `translateY(${Math.round(-p * (preview ? 28 : 56) * factor)}px)`;
     root.querySelector<HTMLElement>("[data-layout-status]")!.textContent =
       `${Math.round(p * 100)}% · ${factor === 0 ? "정적 배경" : mode.value === "strong" ? "강한 시차" : "약한 시차"}`;
   };
@@ -5327,6 +5340,14 @@ export function attachParallax(root: HTMLElement, preview = false) {
     preview,
   );
   c.on(viewport, "scroll", schedule, { passive: true });
+  c.on(motion, "change", render);
+  c.on(root.querySelector("[data-depth-next]")!, "click", () => {
+    const end = viewport.scrollHeight - viewport.clientHeight;
+    viewport.scrollTop = viewport.scrollTop >= end - 1
+      ? 0
+      : Math.min(end, viewport.scrollTop + viewport.clientHeight * 0.7);
+    render();
+  });
   c.on(mode, "change", () => {
     render();
     c.state(mode.value);
@@ -5367,16 +5388,27 @@ export function attachParallax(root: HTMLElement, preview = false) {
   });
   c.set("default");
   c.ready();
-  return c;
+  return Object.assign(c, {
+    showProgress(progress: number) {
+      set(motion.matches ? "static" : "strong", (viewport.scrollHeight - viewport.clientHeight) * (motion.matches ? 0 : progress));
+    },
+  });
 }
 export function ParallaxScene({ preview = false, time = 0 }: ExpansionProps) {
   const root = useRef<HTMLDivElement>(null);
-  useExpansion(
-    root,
-    attachParallax,
-    preview,
-    ["static", "weak", "strong", "weak"][Math.floor(time / 1200) % 4],
-  );
+  const controller = useRef<ReturnType<typeof attachParallax> | null>(null);
+  useEffect(() => {
+    if (!root.current) return;
+    const current = attachParallax(root.current, preview);
+    controller.current = current;
+    return () => {
+      current.destroy();
+      controller.current = null;
+    };
+  }, [preview]);
+  useEffect(() => {
+    if (preview) controller.current?.showProgress(0.5 - 0.5 * Math.cos(time / 4800 * 2 * Math.PI));
+  }, [preview, time]);
   return (
     <ExpansionFrame
       kind="parallax-scroll"
@@ -5393,8 +5425,10 @@ export function ParallaxScene({ preview = false, time = 0 }: ExpansionProps) {
             <option value="strong">강한 시차</option>
           </DemoSelect>
         </label>
-        <button data-depth-reset>맨 위로</button>
+        <button type="button" data-depth-reset>맨 위로</button>
+        <button type="button" data-depth-next>풍경 이동</button>
       </div>
+      <p className="layout-depth-instruction">풍경 안을 스크롤하거나 ‘풍경 이동’을 눌러 원경과 전경의 움직임을 비교해 보세요.</p>
       <div
         data-depth-viewport
         className="layout-depth-viewport"
@@ -5426,6 +5460,7 @@ export function ParallaxScene({ preview = false, time = 0 }: ExpansionProps) {
           </div>
         </div>
       </div>
+      <p className="layout-depth-legend">원경 ↓ · 전경 ↑</p>
       <p data-layout-status className="layout-status" role="status" />
     </ExpansionFrame>
   );

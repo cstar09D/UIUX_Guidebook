@@ -1,0 +1,26 @@
+[
+  {
+    "id": "alert-dialog",
+    "format": "React",
+    "width": 1024,
+    "result": "PASS"
+  },
+  {
+    "id": "alert-dialog",
+    "format": "React",
+    "width": 360,
+    "result": "PASS"
+  },
+  {
+    "id": "alert-dialog",
+    "format": "HTML",
+    "width": 1024,
+    "result": "PASS"
+  },
+  {
+    "id": "alert-dialog",
+    "format": "HTML",
+    "width": 360,
+    "result": "PASS"
+  }
+]

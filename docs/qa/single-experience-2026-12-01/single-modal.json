@@ -1,0 +1,26 @@
+[
+  {
+    "id": "accordion",
+    "width": 1000,
+    "scale": 1,
+    "frames": 1,
+    "stateChooser": false,
+    "mobileViewport": 360
+  },
+  {
+    "id": "bottom-sheet",
+    "width": 1000,
+    "scale": 1,
+    "frames": 1,
+    "stateChooser": false,
+    "mobileViewport": 360
+  },
+  {
+    "id": "tooltip",
+    "width": 1000,
+    "scale": 1,
+    "frames": 1,
+    "stateChooser": false,
+    "mobileViewport": 360
+  }
+]

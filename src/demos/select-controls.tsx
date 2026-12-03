@@ -43,6 +43,9 @@ export function enhanceDemoSelects(root: ParentNode) {
       });
       const popup = document.createElement("div");
       popup.className = "demo-select-popup";
+      // Keep even the first opening out of the scene's flex/grid layout.
+      // Otherwise showing the list moves the trigger before place() measures it.
+      popup.style.position = "fixed";
       popup.setAttribute("role", "listbox");
       popup.id = `${select.id || "demo-select"}-${index}-${Math.random().toString(36).slice(2, 8)}-options`;
       popup.hidden = true;
@@ -126,6 +129,7 @@ export function enhanceDemoSelects(root: ParentNode) {
           return;
         }
         const width = Math.min(Math.max(box.width, 150), innerWidth - 24);
+        popup.style.width = `${width}px`;
         const below = innerHeight - box.bottom - 12;
         const above = box.top - 12;
         const up = below < Math.min(220, popup.scrollHeight) && above > below;
@@ -256,6 +260,11 @@ export function enhanceDemoSelects(root: ParentNode) {
       if (select.form) on(select.form, "reset", () => queueMicrotask(paint));
       on(document, "demo:select-sync", paint);
       on(window, "resize", place);
+      // Resize events can precede the scene's responsive layout update.
+      const layoutObserver = new ResizeObserver(place);
+      layoutObserver.observe(wrap);
+      layoutObserver.observe(popup.parentElement!);
+      cleanups.push(() => layoutObserver.disconnect());
       const scroll = () => place();
       document.addEventListener("scroll", scroll, true);
       cleanups.push(() => document.removeEventListener("scroll", scroll, true));

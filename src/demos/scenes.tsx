@@ -1,3 +1,9 @@
+import { W8OrbitScene, W8FlipScene, W8BlurFadeScene, W8GooeyScene, W8MeteorsScene, W8BorderBeamScene, W8AnimatedBeamScene } from "./wave8";
+import { W7KineticTypographyScene, W7TextScrambleScene, W7WordRotateScene, W7TextRevealScene, W7ShimmerScene } from "./wave7";
+import { W6FadeScene, W6TypewriterScene, W6CountUpScene, W6LazyLoadingScene, W6SmoothScrollScene } from "./wave6";
+import { W5ErrorPageScene, W5OnboardingScene, W5RichTextEditorScene, W5SocialLoginScene } from "./wave5";
+import { W4ChatWidgetScene, W4TopAppBarScene, W4CountdownScene, W4VideoPlayerScene } from "./wave4";
+import { TestimonialScene, LogoCloudScene, StatsSectionScene } from "./landing";
 import {
   W3DashboardScene,
   W3ChartsScene,
@@ -156,6 +162,35 @@ import {
   RadioScene,
 } from "./essentials";
 export const sceneMap = {
+  "orbiting-elements": W8OrbitScene,
+  "card-flip": W8FlipScene,
+"blur-fade": W8BlurFadeScene,
+"gooey": W8GooeyScene,
+"meteors": W8MeteorsScene,
+"border-beam": W8BorderBeamScene,
+"animated-beam": W8AnimatedBeamScene,
+"kinetic-typography": W7KineticTypographyScene,
+"text-scramble": W7TextScrambleScene,
+"word-rotate": W7WordRotateScene,
+"text-reveal": W7TextRevealScene,
+"shimmer": W7ShimmerScene,
+
+  "fade-transition": W6FadeScene,
+  typewriter: W6TypewriterScene,
+  "count-up": W6CountUpScene,
+  "lazy-loading": W6LazyLoadingScene,
+  "smooth-scroll": W6SmoothScrollScene,
+  "error-page": W5ErrorPageScene,
+  onboarding: W5OnboardingScene,
+  "rich-text-editor": W5RichTextEditorScene,
+  "social-login": W5SocialLoginScene,
+  "chat-widget": W4ChatWidgetScene,
+  "top-app-bar": W4TopAppBarScene,
+  countdown: W4CountdownScene,
+  "video-player": W4VideoPlayerScene,
+  testimonial: TestimonialScene,
+  "logo-cloud": LogoCloudScene,
+  "stats-section": StatsSectionScene,
   "dashboard-layout": W3DashboardScene,
   charts: W3ChartsScene,
   "calendar-view": W3CalendarScene,

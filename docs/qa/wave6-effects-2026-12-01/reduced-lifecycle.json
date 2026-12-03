@@ -1,0 +1,52 @@
+[
+  {
+    "format": "React",
+    "id": "fade-transition",
+    "systemReduced": true
+  },
+  {
+    "format": "React",
+    "id": "typewriter",
+    "systemReduced": true
+  },
+  {
+    "format": "React",
+    "id": "count-up",
+    "systemReduced": true
+  },
+  {
+    "format": "React",
+    "id": "smooth-scroll",
+    "systemReduced": true
+  },
+  {
+    "format": "HTML",
+    "id": "fade-transition",
+    "systemReduced": true
+  },
+  {
+    "format": "HTML",
+    "id": "typewriter",
+    "systemReduced": true
+  },
+  {
+    "format": "HTML",
+    "id": "count-up",
+    "systemReduced": true
+  },
+  {
+    "format": "HTML",
+    "id": "smooth-scroll",
+    "systemReduced": true
+  },
+  {
+    "format": "React",
+    "visibilityPause": true,
+    "offscreenPause": true
+  },
+  {
+    "format": "HTML",
+    "visibilityPause": true,
+    "offscreenPause": true
+  }
+]

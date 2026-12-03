@@ -1,3 +1,9 @@
+import { wave8Guides } from "./wave8-content";
+import { wave7Guides } from "./wave7-content";
+import { wave6Guides } from "./wave6-content";
+import { wave5Guides } from "./wave5-content";
+import { wave4Guides } from "./wave4-content";
+import { landingGuides } from "./landing-content";
 import { wave3Guides } from "./wave3-content";
 import { wave2Guides } from "./wave2-content";
 import { expansionGuides } from "./expansion-content";
@@ -27,6 +33,12 @@ export const practicalGuides: Record<DemoId, Advice> = {
   ...expansionGuides,
   ...wave2Guides,
   ...wave3Guides,
+  ...landingGuides,
+  ...wave4Guides,
+  ...wave5Guides,
+  ...wave6Guides,
+  ...wave7Guides,
+  ...wave8Guides,
   modal: advice(
     [
       [

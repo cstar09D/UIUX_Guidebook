@@ -1,0 +1,150 @@
+{
+  "cases": 24,
+  "results": [
+    {
+      "id": "inline-alert",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "empty-state",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "load-more",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "infinite-scroll",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "sticky-header",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "inline-edit",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "inline-alert",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "empty-state",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "load-more",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "infinite-scroll",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "sticky-header",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "inline-edit",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "inline-alert",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "empty-state",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "load-more",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "infinite-scroll",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "sticky-header",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "inline-edit",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "inline-alert",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "empty-state",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "load-more",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "infinite-scroll",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "sticky-header",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "inline-edit",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

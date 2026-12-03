@@ -1,0 +1,77 @@
+[
+  {
+    "width": 1800,
+    "mobile": false,
+    "left": 232,
+    "right": 792,
+    "top": 23.796875,
+    "bottom": 696.1875,
+    "viewportWidth": 1024,
+    "viewportHeight": 720,
+    "gap": 14,
+    "result": "2026-11-18 10:30 상담 예약이 완료됐어요. (예시)"
+  },
+  {
+    "width": 1800,
+    "mobile": true,
+    "left": 16,
+    "right": 344,
+    "top": 36.1875,
+    "bottom": 723.8125,
+    "viewportWidth": 360,
+    "viewportHeight": 760,
+    "gap": 14,
+    "result": "2026-11-18 10:30 상담 예약이 완료됐어요. (예시)"
+  },
+  {
+    "width": 1000,
+    "mobile": false,
+    "left": 232,
+    "right": 792,
+    "top": 23.796875,
+    "bottom": 696.1875,
+    "viewportWidth": 1024,
+    "viewportHeight": 720,
+    "gap": 14,
+    "result": "2026-11-18 10:30 상담 예약이 완료됐어요. (예시)"
+  },
+  {
+    "width": 1000,
+    "mobile": true,
+    "left": 16,
+    "right": 344,
+    "top": 36.1875,
+    "bottom": 723.8125,
+    "viewportWidth": 360,
+    "viewportHeight": 760,
+    "gap": 14,
+    "result": "2026-11-18 10:30 상담 예약이 완료됐어요. (예시)"
+  },
+  {
+    "width": 1800,
+    "arrow": {
+      "rightInset": 13,
+      "centerError": 0,
+      "height": 36,
+      "wrapperHeight": 36
+    }
+  },
+  {
+    "width": 1000,
+    "arrow": {
+      "rightInset": 13,
+      "centerError": 0,
+      "height": 36,
+      "wrapperHeight": 36
+    }
+  },
+  {
+    "width": 390,
+    "arrow": {
+      "rightInset": 13,
+      "centerError": 0,
+      "height": 36,
+      "wrapperHeight": 36
+    }
+  }
+]

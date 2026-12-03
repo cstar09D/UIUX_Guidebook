@@ -1,0 +1,2026 @@
+[
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 680,
+    "state": "closed",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 680,
+    "state": "open",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 680,
+    "state": "sending",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "새 노트는 어떻게 만드나요?",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "답변을 준비하고 있어요.",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 680,
+    "state": "unread",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 680,
+    "state": "failed",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "새 노트는 어떻게 만드나요?",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "전송하지 못했어요. 같은 메시지에서 다시 전송할 수 있어요.",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 680,
+    "state": "list",
+    "height": 460,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "최근 수정한 노트",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 680,
+    "state": "detail",
+    "height": 460,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "읽기 쉬운 제목과 충분한 여백은 내용을 이해하는 데 도움을 줍니",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "이 예제의 탐색은 현재 화면 안에서만 동작하며 바깥 브라우저의 ",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 680,
+    "state": "overflow",
+    "height": 460,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "읽기 쉬운 제목과 충분한 여백은 내용을 이해하는 데 도움을 줍니",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "이 예제의 탐색은 현재 화면 안에서만 동작하며 바깥 브라우저의 ",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 680,
+    "state": "long-title",
+    "height": 460,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "읽기 쉬운 제목과 충분한 여백은 내용을 이해하는 데 도움을 줍니",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "이 예제의 탐색은 현재 화면 안에서만 동작하며 바깥 브라우저의 ",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 510,
+    "state": "idle",
+    "height": 505.96875,
+    "scroll": 510,
+    "client": 510,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "준비되면 시작하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "탭을 떠나도 시작한 시간은 흐르며, 일시 정지는 남은 시간을 보",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 510,
+    "state": "running",
+    "height": 505.96875,
+    "scroll": 510,
+    "client": 510,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "카운트다운 진행 중",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "탭을 떠나도 시작한 시간은 흐르며, 일시 정지는 남은 시간을 보",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 510,
+    "state": "paused",
+    "height": 505.96875,
+    "scroll": 510,
+    "client": 510,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "일시 정지 · 남은 시간에서 계속할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "탭을 떠나도 시작한 시간은 흐르며, 일시 정지는 남은 시간을 보",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 510,
+    "state": "expired",
+    "height": 505.96875,
+    "scroll": 510,
+    "client": 510,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "10초가 지났어요. 다시 시작할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "탭을 떠나도 시작한 시간은 흐르며, 일시 정지는 남은 시간을 보",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 680,
+    "state": "poster",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "재생 버튼을 눌러 시작하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 680,
+    "state": "playing",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "재생 중 · 진행 막대로 원하는 위치를 탐색할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 680,
+    "state": "paused",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "일시 정지 · 재생 버튼으로 계속할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 680,
+    "state": "ended",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "영상이 끝났어요. 재생 버튼으로 다시 볼 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 680,
+    "state": "media-error",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "다른 형식의 영상이나 연결 상태를 확인한 뒤 다시 시도하세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "영상 파일을 읽을 수 없어요. 다시 불러오기를 눌러 복구하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 336,
+    "state": "closed",
+    "height": 660,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 336,
+    "state": "open",
+    "height": 660,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 336,
+    "state": "sending",
+    "height": 660,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "새 노트는 어떻게 만드나요?",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "답변을 준비하고 있어요.",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 336,
+    "state": "unread",
+    "height": 660,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 336,
+    "state": "failed",
+    "height": 660,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "사용 방법을 읽다가 궁금한 점이 생기면 오른쪽 아래 상담 버튼을",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "새 노트는 어떻게 만드나요?",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "전송하지 못했어요. 같은 메시지에서 다시 전송할 수 있어요.",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 336,
+    "state": "list",
+    "height": 580,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "최근 수정한 노트",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 336,
+    "state": "detail",
+    "height": 580,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "읽기 쉬운 제목과 충분한 여백은 내용을 이해하는 데 도움을 줍니",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "이 예제의 탐색은 현재 화면 안에서만 동작하며 바깥 브라우저의 ",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 336,
+    "state": "overflow",
+    "height": 580,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "읽기 쉬운 제목과 충분한 여백은 내용을 이해하는 데 도움을 줍니",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "이 예제의 탐색은 현재 화면 안에서만 동작하며 바깥 브라우저의 ",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 336,
+    "state": "long-title",
+    "height": 580,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "읽기 쉬운 제목과 충분한 여백은 내용을 이해하는 데 도움을 줍니",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "이 예제의 탐색은 현재 화면 안에서만 동작하며 바깥 브라우저의 ",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 336,
+    "state": "idle",
+    "height": 487.578125,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "준비되면 시작하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "탭을 떠나도 시작한 시간은 흐르며, 일시 정지는 남은 시간을 보",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 336,
+    "state": "running",
+    "height": 487.578125,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "카운트다운 진행 중",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "탭을 떠나도 시작한 시간은 흐르며, 일시 정지는 남은 시간을 보",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 336,
+    "state": "paused",
+    "height": 487.578125,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "일시 정지 · 남은 시간에서 계속할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "탭을 떠나도 시작한 시간은 흐르며, 일시 정지는 남은 시간을 보",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 336,
+    "state": "expired",
+    "height": 487.578125,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "10초가 지났어요. 다시 시작할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "탭을 떠나도 시작한 시간은 흐르며, 일시 정지는 남은 시간을 보",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 336,
+    "state": "poster",
+    "height": 430.4375,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "재생 버튼을 눌러 시작하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 336,
+    "state": "playing",
+    "height": 430.4375,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "재생 중 · 진행 막대로 원하는 위치를 탐색할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 336,
+    "state": "paused",
+    "height": 430.4375,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "일시 정지 · 재생 버튼으로 계속할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 336,
+    "state": "ended",
+    "height": 430.4375,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "영상이 끝났어요. 재생 버튼으로 다시 볼 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 336,
+    "state": "media-error",
+    "height": 430.4375,
+    "scroll": 336,
+    "client": 336,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "다른 형식의 영상이나 연결 상태를 확인한 뒤 다시 시도하세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "영상 파일을 읽을 수 없어요. 다시 불러오기를 눌러 복구하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "자체 제작 무음 영상 · 한국어 설명 자막 제공 · 실제 미디어",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 680,
+    "state": "closed",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 680,
+    "state": "open",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 680,
+    "state": "sending",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "새 노트는 어떻게 만드나요?",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "답변을 준비하고 있어요.",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 680,
+    "state": "unread",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 680,
+    "state": "failed",
+    "height": 540,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "새 노트는 어떻게 만드나요?",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "전송하지 못했어요. 같은 메시지에서 다시 전송할 수 있어요.",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 680,
+    "state": "list",
+    "height": 460,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "최근 수정한 노트",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 680,
+    "state": "detail",
+    "height": 460,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n                읽기 쉬운 제목과 충분한 여백은 ",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "\n                이 예제의 탐색은 현재 화면 안에",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 680,
+    "state": "overflow",
+    "height": 460,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n                읽기 쉬운 제목과 충분한 여백은 ",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "\n                이 예제의 탐색은 현재 화면 안에",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 680,
+    "state": "long-title",
+    "height": 460,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n                읽기 쉬운 제목과 충분한 여백은 ",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "\n                이 예제의 탐색은 현재 화면 안에",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 510,
+    "state": "idle",
+    "height": 505.96875,
+    "scroll": 510,
+    "client": 510,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "준비되면 시작하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            탭을 떠나도 시작한 시간은 흐르며, 일시",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 510,
+    "state": "running",
+    "height": 505.96875,
+    "scroll": 510,
+    "client": 510,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "카운트다운 진행 중",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            탭을 떠나도 시작한 시간은 흐르며, 일시",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 510,
+    "state": "paused",
+    "height": 505.96875,
+    "scroll": 510,
+    "client": 510,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "일시 정지 · 남은 시간에서 계속할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            탭을 떠나도 시작한 시간은 흐르며, 일시",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 510,
+    "state": "expired",
+    "height": 505.96875,
+    "scroll": 510,
+    "client": 510,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "10초가 지났어요. 다시 시작할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            탭을 떠나도 시작한 시간은 흐르며, 일시",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 680,
+    "state": "poster",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "재생 버튼을 눌러 시작하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 680,
+    "state": "playing",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "재생 중 · 진행 막대로 원하는 위치를 탐색할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 680,
+    "state": "paused",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "일시 정지 · 재생 버튼으로 계속할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 680,
+    "state": "ended",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "영상이 끝났어요. 재생 버튼으로 다시 볼 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 680,
+    "state": "media-error",
+    "height": 604.796875,
+    "scroll": 680,
+    "client": 680,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n                다른 형식의 영상이나 연결 상태를",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "영상 파일을 읽을 수 없어요. 다시 불러오기를 눌러 복구하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 328,
+    "state": "closed",
+    "height": 540,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 328,
+    "state": "open",
+    "height": 540,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 328,
+    "state": "sending",
+    "height": 540,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "새 노트는 어떻게 만드나요?",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "답변을 준비하고 있어요.",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 328,
+    "state": "unread",
+    "height": 540,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      }
+    ]
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 328,
+    "state": "failed",
+    "height": 540,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n              사용 방법을 읽다가 궁금한 점이 생기",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "새 노트를 만들고 내용을 정리해요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "공유와 권한을 알아보세요.",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "안녕하세요. 노트 사용 방법을 물어보세요. 실제 전송 없이 이 ",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "새 노트는 어떻게 만드나요?",
+        "font": "12px",
+        "line": "21px"
+      },
+      {
+        "text": "전송하지 못했어요. 같은 메시지에서 다시 전송할 수 있어요.",
+        "font": "10px",
+        "line": "16px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 328,
+    "state": "list",
+    "height": 460,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "최근 수정한 노트",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 328,
+    "state": "detail",
+    "height": 460,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n                읽기 쉬운 제목과 충분한 여백은 ",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "\n                이 예제의 탐색은 현재 화면 안에",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 328,
+    "state": "overflow",
+    "height": 460,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n                읽기 쉬운 제목과 충분한 여백은 ",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "\n                이 예제의 탐색은 현재 화면 안에",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 328,
+    "state": "long-title",
+    "height": 460,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "\n                읽기 쉬운 제목과 충분한 여백은 ",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "\n                이 예제의 탐색은 현재 화면 안에",
+        "font": "14px",
+        "line": "25.2px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 328,
+    "state": "idle",
+    "height": 531.15625,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "준비되면 시작하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            탭을 떠나도 시작한 시간은 흐르며, 일시",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 328,
+    "state": "running",
+    "height": 531.15625,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "카운트다운 진행 중",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            탭을 떠나도 시작한 시간은 흐르며, 일시",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 328,
+    "state": "paused",
+    "height": 531.15625,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "일시 정지 · 남은 시간에서 계속할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            탭을 떠나도 시작한 시간은 흐르며, 일시",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 328,
+    "state": "expired",
+    "height": 531.15625,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "시작하고, 멈췄다가 같은 시간에서 이어가 보세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "10초가 지났어요. 다시 시작할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            탭을 떠나도 시작한 시간은 흐르며, 일시",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 328,
+    "state": "poster",
+    "height": 425.484375,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "재생 버튼을 눌러 시작하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 328,
+    "state": "playing",
+    "height": 425.484375,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "재생 중 · 진행 막대로 원하는 위치를 탐색할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 328,
+    "state": "paused",
+    "height": 425.484375,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "일시 정지 · 재생 버튼으로 계속할 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 328,
+    "state": "ended",
+    "height": 425.484375,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "영상이 끝났어요. 재생 버튼으로 다시 볼 수 있어요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 328,
+    "state": "media-error",
+    "height": 425.484375,
+    "scroll": 328,
+    "client": 328,
+    "outside": [],
+    "styles": [
+      {
+        "text": "직접 만든 6초 영상으로 재생·탐색·자막을 확인하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n                다른 형식의 영상이나 연결 상태를",
+        "font": "12px",
+        "line": "21.6px"
+      },
+      {
+        "text": "영상 파일을 읽을 수 없어요. 다시 불러오기를 눌러 복구하세요.",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "\n            자체 제작 무음 영상 · 한국어 설명 자",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ]
+  }
+]

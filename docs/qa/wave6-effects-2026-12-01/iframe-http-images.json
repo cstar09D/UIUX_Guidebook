@@ -1,0 +1,18 @@
+[
+  {
+    "src": "http://127.0.0.1:3000/demo-assets/basic-effects-0.svg",
+    "width": 480
+  },
+  {
+    "src": "http://127.0.0.1:3000/demo-assets/basic-effects-1.svg",
+    "width": 480
+  },
+  {
+    "src": null,
+    "width": 0
+  },
+  {
+    "src": null,
+    "width": 0
+  }
+]

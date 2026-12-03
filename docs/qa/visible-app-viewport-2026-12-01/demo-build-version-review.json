@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "직접 체험",
+    "source": "http://127.0.0.1:3000/demo-bundle.js?v=f0956fe0d32bde23",
+    "layout": {
+      "width": 964,
+      "scrollWidth": 964,
+      "height": 520,
+      "scrollHeight": 520
+    }
+  },
+  {
+    "mode": "동작 살펴보기",
+    "source": "http://127.0.0.1:3000/demo-bundle.js?v=f0956fe0d32bde23",
+    "layout": {
+      "width": 964,
+      "scrollWidth": 964,
+      "height": 580,
+      "scrollHeight": 580
+    }
+  }
+]

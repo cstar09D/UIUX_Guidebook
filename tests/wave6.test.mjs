@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {buildSync} from 'esbuild';
+import {runInNewContext} from 'node:vm';
+import {wave6Registry,wave6States} from '../src/demos/wave6-registry.mjs';
+const built=buildSync({entryPoints:['src/demos/wave6-runtime.ts'],bundle:true,platform:'node',format:'cjs',write:false});
+const module={exports:{}};runInNewContext(built.outputFiles[0].text,{module,exports:module.exports,Intl});const runtime=module.exports;
+test('한글·결합 문자·가족 이모지를 하나의 글자 묶음으로 다룬다',()=>{assert.deepEqual(Array.from(runtime.w6Graphemes('한👨‍👩‍👧‍👦e\u0301🇰🇷')),['한','👨‍👩‍👧‍👦','e\u0301','🇰🇷']);});
+test('수치는 프레임 수가 아닌 시간으로 계산하고 경계 밖에서도 정확한 목표를 유지한다',()=>{assert.equal(runtime.w6CountAt(-100),0);assert.equal(runtime.w6CountAt(0),0);assert.equal(runtime.w6CountAt(1000),10850);assert.equal(runtime.w6CountAt(2000),12400);assert.equal(runtime.w6CountAt(9000),12400);for(let t=0;t<2000;t+=33)assert.ok(runtime.w6CountAt(t)<=runtime.w6CountAt(t+33));});
+test('이동 곡선과 자체 제작 이미지 자산이 독립 실행에 필요한 경계를 지킨다',()=>{assert.equal(runtime.w6Ease(0),0);assert.equal(runtime.w6Ease(.5),.5);assert.equal(runtime.w6Ease(1),1);const images=new Set();for(let i=0;i<4;i++){const src=runtime.w6Image(i);images.add(src);const svg=decodeURIComponent(src.split(',').slice(1).join(','));assert.match(svg,/<svg[^>]+width="480"[^>]+height="280"/);assert.doesNotMatch(svg,/<script|href=/);}assert.equal(images.size,4);});
+test('기본 효과 5개가 독립 ID·상태·재생 시간 계약을 갖는다',()=>{assert.equal(wave6Registry.length,5);for(const d of wave6Registry){assert.ok(d.duration>=4000);assert.ok(wave6States[d.id].length>=4);}});

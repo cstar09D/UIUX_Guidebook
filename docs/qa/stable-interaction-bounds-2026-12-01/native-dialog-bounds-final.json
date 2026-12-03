@@ -1,0 +1,4827 @@
+{
+  "results": [
+    {
+      "id": "modal",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 220,
+          "y": 0,
+          "width": 584,
+          "height": 572
+        },
+        "card": {
+          "x": 232,
+          "y": 160,
+          "width": 560,
+          "height": 400
+        },
+        "layers": [
+          {
+            "kind": "DIALOG:demo-dialog modal-window",
+            "x": 317,
+            "y": 193,
+            "width": 390,
+            "height": 333.984375,
+            "clipped": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "action": "모달 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 0,
+            "width": 584,
+            "height": 572
+          },
+          "card": {
+            "x": 232,
+            "y": 160,
+            "width": 560,
+            "height": 400
+          },
+          "layers": []
+        },
+        {
+          "action": "작업 공간 설정",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 0,
+            "width": 584,
+            "height": 572
+          },
+          "card": {
+            "x": 232,
+            "y": 160,
+            "width": 560,
+            "height": 400
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:demo-dialog modal-window",
+              "x": 317,
+              "y": 193,
+              "width": 390,
+              "height": 333.984375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 0,
+            "width": 584,
+            "height": 572
+          },
+          "card": {
+            "x": 232,
+            "y": 160,
+            "width": 560,
+            "height": 400
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "modal",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 4,
+          "y": 0,
+          "width": 352,
+          "height": 592
+        },
+        "card": {
+          "x": 16,
+          "y": 180,
+          "width": 328,
+          "height": 400
+        },
+        "layers": [
+          {
+            "kind": "DIALOG:demo-dialog modal-window",
+            "x": 16,
+            "y": 213,
+            "width": 328,
+            "height": 333.984375,
+            "clipped": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "action": "모달 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 0,
+            "width": 352,
+            "height": 592
+          },
+          "card": {
+            "x": 16,
+            "y": 180,
+            "width": 328,
+            "height": 400
+          },
+          "layers": []
+        },
+        {
+          "action": "작업 공간 설정",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 0,
+            "width": 352,
+            "height": 592
+          },
+          "card": {
+            "x": 16,
+            "y": 180,
+            "width": 328,
+            "height": 400
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:demo-dialog modal-window",
+              "x": 16,
+              "y": 213,
+              "width": 328,
+              "height": 333.984375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 0,
+            "width": 352,
+            "height": 592
+          },
+          "card": {
+            "x": 16,
+            "y": 180,
+            "width": 328,
+            "height": 400
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "modal",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 220,
+          "y": 148,
+          "width": 584,
+          "height": 424
+        },
+        "card": {
+          "x": 232,
+          "y": 160,
+          "width": 560,
+          "height": 400
+        },
+        "layers": [
+          {
+            "kind": "DIALOG:demo-dialog modal-window",
+            "x": 317.2666931152344,
+            "y": 193.7754669189453,
+            "width": 389.4665832519531,
+            "height": 333.527587890625,
+            "clipped": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "action": "모달 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 148,
+            "width": 584,
+            "height": 424
+          },
+          "card": {
+            "x": 232,
+            "y": 160,
+            "width": 560,
+            "height": 400
+          },
+          "layers": []
+        },
+        {
+          "action": "작업 공간 설정",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 148,
+            "width": 584,
+            "height": 424
+          },
+          "card": {
+            "x": 232,
+            "y": 160,
+            "width": 560,
+            "height": 400
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:demo-dialog modal-window",
+              "x": 317,
+              "y": 193,
+              "width": 390,
+              "height": 333.984375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 148,
+            "width": 584,
+            "height": 424
+          },
+          "card": {
+            "x": 232,
+            "y": 160,
+            "width": 560,
+            "height": 400
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "modal",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 4,
+          "y": 168,
+          "width": 352,
+          "height": 424
+        },
+        "card": {
+          "x": 16,
+          "y": 180,
+          "width": 328,
+          "height": 400
+        },
+        "layers": [
+          {
+            "kind": "DIALOG:demo-dialog modal-window",
+            "x": 16.224441528320312,
+            "y": 213.77597045898438,
+            "width": 327.5511474609375,
+            "height": 333.5272521972656,
+            "clipped": false
+          }
+        ]
+      },
+      "steps": [
+        {
+          "action": "모달 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 168,
+            "width": 352,
+            "height": 424
+          },
+          "card": {
+            "x": 16,
+            "y": 180,
+            "width": 328,
+            "height": 400
+          },
+          "layers": []
+        },
+        {
+          "action": "작업 공간 설정",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 168,
+            "width": 352,
+            "height": 424
+          },
+          "card": {
+            "x": 16,
+            "y": 180,
+            "width": 328,
+            "height": 400
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:demo-dialog modal-window",
+              "x": 16,
+              "y": 213,
+              "width": 328,
+              "height": 333.984375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 168,
+            "width": 352,
+            "height": 424
+          },
+          "card": {
+            "x": 16,
+            "y": 180,
+            "width": 328,
+            "height": 400
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "bottom-sheet",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 720
+        },
+        "card": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 720
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "노트 메뉴 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 720
+          },
+          "card": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 720
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:demo-dialog demo-sheet",
+              "x": 0,
+              "y": 361.8125,
+              "width": 1024,
+              "height": 358.1875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "바텀시트 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 720
+          },
+          "card": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 720
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "bottom-sheet",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 760
+        },
+        "card": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 760
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "노트 메뉴 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 760
+          },
+          "card": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 760
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:demo-dialog demo-sheet",
+              "x": 0,
+              "y": 403.109375,
+              "width": 360,
+              "height": 356.890625,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "바텀시트 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 760
+          },
+          "card": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 760
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "bottom-sheet",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 720
+        },
+        "card": {
+          "x": 0,
+          "y": 0,
+          "width": 1024,
+          "height": 720
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "노트 메뉴 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 720
+          },
+          "card": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 720
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:demo-dialog demo-sheet",
+              "x": 0,
+              "y": 361.8125,
+              "width": 1024,
+              "height": 358.1875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "바텀시트 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 720
+          },
+          "card": {
+            "x": 0,
+            "y": 0,
+            "width": 1024,
+            "height": 720
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "bottom-sheet",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 760
+        },
+        "card": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 760
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "노트 메뉴 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 760
+          },
+          "card": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 760
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:demo-dialog demo-sheet",
+              "x": 0,
+              "y": 403.109375,
+              "width": 360,
+              "height": 356.890625,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "바텀시트 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 760
+          },
+          "card": {
+            "x": 0,
+            "y": 0,
+            "width": 360,
+            "height": 760
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "floating-action-button",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 285,
+          "y": 162,
+          "width": 454,
+          "height": 396
+        },
+        "card": {
+          "x": 297,
+          "y": 174.734375,
+          "width": 430,
+          "height": 370.53125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "단일 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 162,
+            "width": 454,
+            "height": 396
+          },
+          "card": {
+            "x": 297,
+            "y": 174.734375,
+            "width": 430,
+            "height": 370.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "펼침 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 162,
+            "width": 454,
+            "height": 396
+          },
+          "card": {
+            "x": 297,
+            "y": 174.734375,
+            "width": 430,
+            "height": 370.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "단일 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 162,
+            "width": 454,
+            "height": 396
+          },
+          "card": {
+            "x": 297,
+            "y": 174.734375,
+            "width": 430,
+            "height": 370.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "이번 주 아이디어 삭제",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 143,
+            "width": 454,
+            "height": 434
+          },
+          "card": {
+            "x": 297,
+            "y": 155.734375,
+            "width": 430,
+            "height": 408.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "새 노트 만들기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 143,
+            "width": 454,
+            "height": 434
+          },
+          "card": {
+            "x": 297,
+            "y": 155.734375,
+            "width": 430,
+            "height": 408.53125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog",
+              "x": 332,
+              "y": 243.90625,
+              "width": 360,
+              "height": 232.1875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 143,
+            "width": 454,
+            "height": 434
+          },
+          "card": {
+            "x": 297,
+            "y": 155.734375,
+            "width": 430,
+            "height": 408.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "삭제 되돌리기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 162,
+            "width": 454,
+            "height": 396
+          },
+          "card": {
+            "x": 297,
+            "y": 174.734375,
+            "width": 430,
+            "height": 370.53125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "floating-action-button",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 213,
+          "width": 360,
+          "height": 334
+        },
+        "card": {
+          "x": 18,
+          "y": 225.34375,
+          "width": 324,
+          "height": 309.296875
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "단일 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.34375,
+            "width": 324,
+            "height": 309.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "펼침 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.34375,
+            "width": 324,
+            "height": 309.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "단일 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.34375,
+            "width": 324,
+            "height": 309.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "이번 주 아이디어 삭제",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 185,
+            "width": 360,
+            "height": 390
+          },
+          "card": {
+            "x": 18,
+            "y": 197.34375,
+            "width": 324,
+            "height": 365.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "새 노트 만들기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 185,
+            "width": 360,
+            "height": 390
+          },
+          "card": {
+            "x": 18,
+            "y": 197.34375,
+            "width": 324,
+            "height": 365.296875
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog",
+              "x": 12,
+              "y": 263.90625,
+              "width": 336,
+              "height": 232.1875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 185,
+            "width": 360,
+            "height": 390
+          },
+          "card": {
+            "x": 18,
+            "y": 197.34375,
+            "width": 324,
+            "height": 365.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "삭제 되돌리기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.34375,
+            "width": 324,
+            "height": 309.296875
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "floating-action-button",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 213,
+          "width": 360,
+          "height": 334
+        },
+        "card": {
+          "x": 18,
+          "y": 225.34375,
+          "width": 324,
+          "height": 309.296875
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "단일 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.34375,
+            "width": 324,
+            "height": 309.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "펼침 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.34375,
+            "width": 324,
+            "height": 309.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "단일 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.34375,
+            "width": 324,
+            "height": 309.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "이번 주 아이디어 삭제",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 185,
+            "width": 360,
+            "height": 390
+          },
+          "card": {
+            "x": 18,
+            "y": 197.34375,
+            "width": 324,
+            "height": 365.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "새 노트 만들기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 185,
+            "width": 360,
+            "height": 390
+          },
+          "card": {
+            "x": 18,
+            "y": 197.34375,
+            "width": 324,
+            "height": 365.296875
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog",
+              "x": 12,
+              "y": 263.90625,
+              "width": 336,
+              "height": 232.1875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 185,
+            "width": 360,
+            "height": 390
+          },
+          "card": {
+            "x": 18,
+            "y": 197.34375,
+            "width": 324,
+            "height": 365.296875
+          },
+          "layers": []
+        },
+        {
+          "action": "삭제 되돌리기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.34375,
+            "width": 324,
+            "height": 309.296875
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "floating-action-button",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 285,
+          "y": 162,
+          "width": 454,
+          "height": 396
+        },
+        "card": {
+          "x": 297,
+          "y": 174.734375,
+          "width": 430,
+          "height": 370.53125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "단일 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 162,
+            "width": 454,
+            "height": 396
+          },
+          "card": {
+            "x": 297,
+            "y": 174.734375,
+            "width": 430,
+            "height": 370.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "펼침 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 162,
+            "width": 454,
+            "height": 396
+          },
+          "card": {
+            "x": 297,
+            "y": 174.734375,
+            "width": 430,
+            "height": 370.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "단일 버튼",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 162,
+            "width": 454,
+            "height": 396
+          },
+          "card": {
+            "x": 297,
+            "y": 174.734375,
+            "width": 430,
+            "height": 370.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "이번 주 아이디어 삭제",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 143,
+            "width": 454,
+            "height": 434
+          },
+          "card": {
+            "x": 297,
+            "y": 155.734375,
+            "width": 430,
+            "height": 408.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "새 노트 만들기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 143,
+            "width": 454,
+            "height": 434
+          },
+          "card": {
+            "x": 297,
+            "y": 155.734375,
+            "width": 430,
+            "height": 408.53125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog",
+              "x": 332,
+              "y": 243.90625,
+              "width": 360,
+              "height": 232.1875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 143,
+            "width": 454,
+            "height": 434
+          },
+          "card": {
+            "x": 297,
+            "y": 155.734375,
+            "width": 430,
+            "height": 408.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "삭제 되돌리기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 162,
+            "width": 454,
+            "height": 396
+          },
+          "card": {
+            "x": 297,
+            "y": 174.734375,
+            "width": 430,
+            "height": 370.53125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "date-picker",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 4,
+          "y": 30,
+          "width": 352,
+          "height": 700
+        },
+        "card": {
+          "x": 16,
+          "y": 42.375,
+          "width": 328,
+          "height": 675.234375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "radio",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "radio",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "예약 달력 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 25,
+              "y": 220.203125,
+              "width": 310,
+              "height": 319.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "이전 달",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 25,
+              "y": 220.203125,
+              "width": 310,
+              "height": 319.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "다음 달",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 25,
+              "y": 220.203125,
+              "width": 310,
+              "height": 319.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "2026-11-29 예약 불가",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 25,
+              "y": 197.515625,
+              "width": 310,
+              "height": 364.96875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "2026-11-30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "날짜 적용",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "09:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "09:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "10:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "10:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "date-picker",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 220,
+          "y": 11,
+          "width": 584,
+          "height": 698
+        },
+        "card": {
+          "x": 232,
+          "y": 23.796875,
+          "width": 560,
+          "height": 672.390625
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "radio",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "radio",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "예약 달력 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 357,
+              "y": 198.203125,
+              "width": 310,
+              "height": 323.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "이전 달",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 357,
+              "y": 198.203125,
+              "width": 310,
+              "height": 323.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "다음 달",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 357,
+              "y": 198.203125,
+              "width": 310,
+              "height": 323.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "2026-11-29 예약 불가",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 357,
+              "y": 175.515625,
+              "width": 310,
+              "height": 368.96875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "2026-11-30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "날짜 적용",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "09:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "09:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "10:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "10:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "date-picker",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 220,
+          "y": 11,
+          "width": 584,
+          "height": 698
+        },
+        "card": {
+          "x": 232,
+          "y": 23.796875,
+          "width": 560,
+          "height": 672.390625
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "radio",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "radio",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "예약 달력 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 357,
+              "y": 198.203125,
+              "width": 310,
+              "height": 323.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "이전 달",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 357,
+              "y": 198.203125,
+              "width": 310,
+              "height": 323.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "다음 달",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 357,
+              "y": 198.203125,
+              "width": 310,
+              "height": 323.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "2026-11-29 예약 불가",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 357,
+              "y": 175.515625,
+              "width": 310,
+              "height": 368.96875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "2026-11-30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "날짜 적용",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "09:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "09:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "10:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        },
+        {
+          "action": "10:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 220,
+            "y": 11,
+            "width": 584,
+            "height": 698
+          },
+          "card": {
+            "x": 232,
+            "y": 23.796875,
+            "width": 560,
+            "height": 672.390625
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "date-picker",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 4,
+          "y": 30,
+          "width": 352,
+          "height": 700
+        },
+        "card": {
+          "x": 16,
+          "y": 42.375,
+          "width": 328,
+          "height": 675.234375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "radio",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "radio",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "예약 달력 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 25,
+              "y": 220.203125,
+              "width": 310,
+              "height": 319.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "이전 달",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 25,
+              "y": 220.203125,
+              "width": 310,
+              "height": 319.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "다음 달",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 25,
+              "y": 220.203125,
+              "width": 310,
+              "height": 319.59375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "2026-11-29 예약 불가",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-date-dialog",
+              "x": 25,
+              "y": 197.515625,
+              "width": 310,
+              "height": 364.96875,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "2026-11-30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "날짜 적용",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "09:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "09:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "10:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        },
+        {
+          "action": "10:30",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 4,
+            "y": 30,
+            "width": 352,
+            "height": 700
+          },
+          "card": {
+            "x": 16,
+            "y": 42.375,
+            "width": 328,
+            "height": 675.234375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 0,
+          "y": 0,
+          "width": 739,
+          "height": 720
+        },
+        "card": {
+          "x": 297,
+          "y": 177.328125,
+          "width": 430,
+          "height": 365.34375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "패널 형태",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 739,
+            "height": 720
+          },
+          "card": {
+            "x": 297,
+            "y": 177.328125,
+            "width": 430,
+            "height": 365.34375
+          },
+          "layers": [
+            {
+              "kind": "DIV:demo-select-popup",
+              "x": 384.34375,
+              "y": 290.671875,
+              "width": 150,
+              "height": 154,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "패널 형태",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 739,
+            "height": 720
+          },
+          "card": {
+            "x": 297,
+            "y": 177.328125,
+            "width": 430,
+            "height": 365.34375
+          },
+          "layers": []
+        },
+        {
+          "action": "탐색 메뉴 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 739,
+            "height": 720
+          },
+          "card": {
+            "x": 297,
+            "y": 177.328125,
+            "width": 430,
+            "height": 365.34375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-drawer",
+              "x": 0,
+              "y": 0,
+              "width": 230,
+              "height": 720,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "탐색 메뉴 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 739,
+            "height": 720
+          },
+          "card": {
+            "x": 297,
+            "y": 177.328125,
+            "width": 430,
+            "height": 365.34375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 0,
+          "width": 354,
+          "height": 760
+        },
+        "card": {
+          "x": 18,
+          "y": 188.328125,
+          "width": 324,
+          "height": 383.34375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "패널 형태",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 760
+          },
+          "card": {
+            "x": 18,
+            "y": 188.328125,
+            "width": 324,
+            "height": 383.34375
+          },
+          "layers": [
+            {
+              "kind": "DIV:demo-select-popup",
+              "x": 105.34375,
+              "y": 301.671875,
+              "width": 150,
+              "height": 154,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "패널 형태",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 760
+          },
+          "card": {
+            "x": 18,
+            "y": 188.328125,
+            "width": 324,
+            "height": 383.34375
+          },
+          "layers": []
+        },
+        {
+          "action": "탐색 메뉴 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 760
+          },
+          "card": {
+            "x": 18,
+            "y": 188.328125,
+            "width": 324,
+            "height": 383.34375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-drawer",
+              "x": 0,
+              "y": 0,
+              "width": 230,
+              "height": 760,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "탐색 메뉴 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 760
+          },
+          "card": {
+            "x": 18,
+            "y": 188.328125,
+            "width": 324,
+            "height": 383.34375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 0,
+          "width": 354,
+          "height": 760
+        },
+        "card": {
+          "x": 18,
+          "y": 188.328125,
+          "width": 324,
+          "height": 383.34375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "패널 형태",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 760
+          },
+          "card": {
+            "x": 18,
+            "y": 188.328125,
+            "width": 324,
+            "height": 383.34375
+          },
+          "layers": [
+            {
+              "kind": "DIV:demo-select-popup",
+              "x": 105.34375,
+              "y": 301.671875,
+              "width": 150,
+              "height": 154,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "패널 형태",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 760
+          },
+          "card": {
+            "x": 18,
+            "y": 188.328125,
+            "width": 324,
+            "height": 383.34375
+          },
+          "layers": []
+        },
+        {
+          "action": "탐색 메뉴 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 760
+          },
+          "card": {
+            "x": 18,
+            "y": 188.328125,
+            "width": 324,
+            "height": 383.34375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-drawer",
+              "x": 0,
+              "y": 0,
+              "width": 230,
+              "height": 760,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "탐색 메뉴 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 0,
+            "width": 354,
+            "height": 760
+          },
+          "card": {
+            "x": 18,
+            "y": 188.328125,
+            "width": 324,
+            "height": 383.34375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 0,
+          "y": 0,
+          "width": 739,
+          "height": 720
+        },
+        "card": {
+          "x": 297,
+          "y": 177.328125,
+          "width": 430,
+          "height": 365.34375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "패널 형태",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 739,
+            "height": 720
+          },
+          "card": {
+            "x": 297,
+            "y": 177.328125,
+            "width": 430,
+            "height": 365.34375
+          },
+          "layers": [
+            {
+              "kind": "DIV:demo-select-popup",
+              "x": 384.34375,
+              "y": 290.671875,
+              "width": 150,
+              "height": 154,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "패널 형태",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 739,
+            "height": 720
+          },
+          "card": {
+            "x": 297,
+            "y": 177.328125,
+            "width": 430,
+            "height": 365.34375
+          },
+          "layers": []
+        },
+        {
+          "action": "탐색 메뉴 열기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 739,
+            "height": 720
+          },
+          "card": {
+            "x": 297,
+            "y": 177.328125,
+            "width": 430,
+            "height": 365.34375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog pattern-drawer",
+              "x": 0,
+              "y": 0,
+              "width": 230,
+              "height": 720,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "탐색 메뉴 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 0,
+            "y": 0,
+            "width": 739,
+            "height": 720
+          },
+          "card": {
+            "x": 297,
+            "y": 177.328125,
+            "width": 430,
+            "height": 365.34375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "alert-dialog",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 285,
+          "y": 193,
+          "width": 454,
+          "height": 334
+        },
+        "card": {
+          "x": 297,
+          "y": 205.734375,
+          "width": 430,
+          "height": 308.53125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "checkbox",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 193,
+            "width": 454,
+            "height": 334
+          },
+          "card": {
+            "x": 297,
+            "y": 205.734375,
+            "width": 430,
+            "height": 308.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "checkbox",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 193,
+            "width": 454,
+            "height": 334
+          },
+          "card": {
+            "x": 297,
+            "y": 205.734375,
+            "width": 430,
+            "height": 308.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "문서 삭제 요청",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 193,
+            "width": 454,
+            "height": 334
+          },
+          "card": {
+            "x": 297,
+            "y": 205.734375,
+            "width": 430,
+            "height": 308.53125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog",
+              "x": 332,
+              "y": 250.5,
+              "width": 360,
+              "height": 218.984375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 193,
+            "width": 454,
+            "height": 334
+          },
+          "card": {
+            "x": 297,
+            "y": 205.734375,
+            "width": 430,
+            "height": 308.53125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "alert-dialog",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 213,
+          "width": 360,
+          "height": 334
+        },
+        "card": {
+          "x": 18,
+          "y": 225.734375,
+          "width": 324,
+          "height": 308.53125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "checkbox",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.734375,
+            "width": 324,
+            "height": 308.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "checkbox",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.734375,
+            "width": 324,
+            "height": 308.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "문서 삭제 요청",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.734375,
+            "width": 324,
+            "height": 308.53125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog",
+              "x": 12,
+              "y": 270.5,
+              "width": 336,
+              "height": 218.984375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.734375,
+            "width": 324,
+            "height": 308.53125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "alert-dialog",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 285,
+          "y": 193,
+          "width": 454,
+          "height": 334
+        },
+        "card": {
+          "x": 297,
+          "y": 205.734375,
+          "width": 430,
+          "height": 308.53125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "checkbox",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 193,
+            "width": 454,
+            "height": 334
+          },
+          "card": {
+            "x": 297,
+            "y": 205.734375,
+            "width": 430,
+            "height": 308.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "checkbox",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 193,
+            "width": 454,
+            "height": 334
+          },
+          "card": {
+            "x": 297,
+            "y": 205.734375,
+            "width": 430,
+            "height": 308.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "문서 삭제 요청",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 193,
+            "width": 454,
+            "height": 334
+          },
+          "card": {
+            "x": 297,
+            "y": 205.734375,
+            "width": 430,
+            "height": 308.53125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog",
+              "x": 332,
+              "y": 250.5,
+              "width": 360,
+              "height": 218.984375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 285,
+            "y": 193,
+            "width": 454,
+            "height": 334
+          },
+          "card": {
+            "x": 297,
+            "y": 205.734375,
+            "width": 430,
+            "height": 308.53125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "alert-dialog",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 213,
+          "width": 360,
+          "height": 334
+        },
+        "card": {
+          "x": 18,
+          "y": 225.734375,
+          "width": 324,
+          "height": 308.53125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "checkbox",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.734375,
+            "width": 324,
+            "height": 308.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "checkbox",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.734375,
+            "width": 324,
+            "height": 308.53125
+          },
+          "layers": []
+        },
+        {
+          "action": "문서 삭제 요청",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.734375,
+            "width": 324,
+            "height": 308.53125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:pattern-dialog",
+              "x": 12,
+              "y": 270.5,
+              "width": 336,
+              "height": 218.984375,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "취소",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 213,
+            "width": 360,
+            "height": 334
+          },
+          "card": {
+            "x": 18,
+            "y": 225.734375,
+            "width": 324,
+            "height": 308.53125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "lightbox",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 230,
+          "y": 124,
+          "width": 564,
+          "height": 472
+        },
+        "card": {
+          "x": 252,
+          "y": 194.421875,
+          "width": 520,
+          "height": 331.140625
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "바다와 해안 크게 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 242,
+              "y": 136.125,
+              "width": 540,
+              "height": 447.75,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "확대 사진 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": []
+        },
+        {
+          "action": "산과 호수 크게 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 242,
+              "y": 136.125,
+              "width": 540,
+              "height": 447.75,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "이전 사진",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 242,
+              "y": 136.125,
+              "width": 540,
+              "height": 447.75,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "다음 사진",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 242,
+              "y": 136.125,
+              "width": 540,
+              "height": 447.75,
+              "clipped": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lightbox",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 2,
+          "y": 209,
+          "width": 356,
+          "height": 342
+        },
+        "card": {
+          "x": 14,
+          "y": 251.140625,
+          "width": 332,
+          "height": 257.703125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "바다와 해안 크게 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 15,
+              "y": 221.75,
+              "width": 330,
+              "height": 316.5,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "확대 사진 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": []
+        },
+        {
+          "action": "산과 호수 크게 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 15,
+              "y": 221.75,
+              "width": 330,
+              "height": 316.5,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "이전 사진",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 15,
+              "y": 221.75,
+              "width": 330,
+              "height": 316.5,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "다음 사진",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 15,
+              "y": 221.75,
+              "width": 330,
+              "height": 316.5,
+              "clipped": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lightbox",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 2,
+          "y": 209,
+          "width": 356,
+          "height": 342
+        },
+        "card": {
+          "x": 14,
+          "y": 251.140625,
+          "width": 332,
+          "height": 257.703125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "바다와 해안 크게 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 15,
+              "y": 221.75,
+              "width": 330,
+              "height": 316.5,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "확대 사진 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": []
+        },
+        {
+          "action": "산과 호수 크게 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 15,
+              "y": 221.75,
+              "width": 330,
+              "height": 316.5,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "이전 사진",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 15,
+              "y": 221.75,
+              "width": 330,
+              "height": 316.5,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "다음 사진",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 209,
+            "width": 356,
+            "height": 342
+          },
+          "card": {
+            "x": 14,
+            "y": 251.140625,
+            "width": 332,
+            "height": 257.703125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 15,
+              "y": 221.75,
+              "width": 330,
+              "height": 316.5,
+              "clipped": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lightbox",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 230,
+          "y": 124,
+          "width": 564,
+          "height": 472
+        },
+        "card": {
+          "x": 252,
+          "y": 194.421875,
+          "width": 520,
+          "height": 331.140625
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "바다와 해안 크게 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 242,
+              "y": 136.125,
+              "width": 540,
+              "height": 447.75,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "확대 사진 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": []
+        },
+        {
+          "action": "산과 호수 크게 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 242,
+              "y": 136.125,
+              "width": 540,
+              "height": 447.75,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "이전 사진",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 242,
+              "y": 136.125,
+              "width": 540,
+              "height": 447.75,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "다음 사진",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 230,
+            "y": 124,
+            "width": 564,
+            "height": 472
+          },
+          "card": {
+            "x": 252,
+            "y": 194.421875,
+            "width": 520,
+            "height": 331.140625
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:fx-lightbox",
+              "x": 242,
+              "y": 136.125,
+              "width": 540,
+              "height": 447.75,
+              "clipped": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "command-palette",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 270,
+          "y": 93,
+          "width": 484,
+          "height": 534
+        },
+        "card": {
+          "x": 282,
+          "y": 256,
+          "width": 460,
+          "height": 207.984375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "명령이나 페이지 검색⌘K",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 270,
+            "y": 93,
+            "width": 484,
+            "height": 534
+          },
+          "card": {
+            "x": 282,
+            "y": 256,
+            "width": 460,
+            "height": 207.984375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:expansion-command-dialog",
+              "x": 292,
+              "y": 105.25,
+              "width": 440,
+              "height": 509.484375,
+              "clipped": false
+            },
+            {
+              "kind": "DIV:expansion-command-results",
+              "x": 313,
+              "y": 304.546875,
+              "width": 398,
+              "height": 205,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "명령 팔레트 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 270,
+            "y": 93,
+            "width": 484,
+            "height": 534
+          },
+          "card": {
+            "x": 282,
+            "y": 256,
+            "width": 460,
+            "height": 207.984375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "command-palette",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 117,
+          "width": 360,
+          "height": 526
+        },
+        "card": {
+          "x": 16,
+          "y": 271.5,
+          "width": 328,
+          "height": 216.984375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "명령이나 페이지 검색⌘K",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 117,
+            "width": 360,
+            "height": 526
+          },
+          "card": {
+            "x": 16,
+            "y": 271.5,
+            "width": 328,
+            "height": 216.984375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:expansion-command-dialog",
+              "x": 19,
+              "y": 129.25,
+              "width": 322,
+              "height": 501.484375,
+              "clipped": false
+            },
+            {
+              "kind": "DIV:expansion-command-results",
+              "x": 36,
+              "y": 324.546875,
+              "width": 288,
+              "height": 205,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "명령 팔레트 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 117,
+            "width": 360,
+            "height": 526
+          },
+          "card": {
+            "x": 16,
+            "y": 271.5,
+            "width": 328,
+            "height": 216.984375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "command-palette",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 270,
+          "y": 93,
+          "width": 484,
+          "height": 534
+        },
+        "card": {
+          "x": 282,
+          "y": 256,
+          "width": 460,
+          "height": 207.984375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "명령이나 페이지 검색⌘K",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 270,
+            "y": 93,
+            "width": 484,
+            "height": 534
+          },
+          "card": {
+            "x": 282,
+            "y": 256,
+            "width": 460,
+            "height": 207.984375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:expansion-command-dialog",
+              "x": 292,
+              "y": 105.25,
+              "width": 440,
+              "height": 509.484375,
+              "clipped": false
+            },
+            {
+              "kind": "DIV:expansion-command-results",
+              "x": 313,
+              "y": 304.546875,
+              "width": 398,
+              "height": 205,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "명령 팔레트 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 270,
+            "y": 93,
+            "width": 484,
+            "height": 534
+          },
+          "card": {
+            "x": 282,
+            "y": 256,
+            "width": 460,
+            "height": 207.984375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "command-palette",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 0,
+          "y": 117,
+          "width": 360,
+          "height": 526
+        },
+        "card": {
+          "x": 16,
+          "y": 271.5,
+          "width": 328,
+          "height": 216.984375
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "명령이나 페이지 검색⌘K",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 117,
+            "width": 360,
+            "height": 526
+          },
+          "card": {
+            "x": 16,
+            "y": 271.5,
+            "width": 328,
+            "height": 216.984375
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:expansion-command-dialog",
+              "x": 19,
+              "y": 129.25,
+              "width": 322,
+              "height": 501.484375,
+              "clipped": false
+            },
+            {
+              "kind": "DIV:expansion-command-results",
+              "x": 36,
+              "y": 324.546875,
+              "width": 288,
+              "height": 205,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "명령 팔레트 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 0,
+            "y": 117,
+            "width": 360,
+            "height": 526
+          },
+          "card": {
+            "x": 16,
+            "y": 271.5,
+            "width": 328,
+            "height": 216.984375
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "image-gallery",
+      "format": "React",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 150,
+          "y": 72,
+          "width": 724,
+          "height": 576
+        },
+        "card": {
+          "x": 222,
+          "y": 84.328125,
+          "width": 580,
+          "height": 551.328125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "푸른 산 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "모래 언덕 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "푸른 산 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "초록 숲 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "초록 숲 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "확대 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:w2-gallery-dialog",
+              "x": 162,
+              "y": 110.375,
+              "width": 700,
+              "height": 499.25,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "확대 이미지 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "image-gallery",
+      "format": "React",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 2,
+          "y": 176,
+          "width": 356,
+          "height": 408
+        },
+        "card": {
+          "x": 14,
+          "y": 188.109375,
+          "width": 332,
+          "height": 383.78125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "푸른 산 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "모래 언덕 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "푸른 산 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "초록 숲 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "초록 숲 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "확대 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:w2-gallery-dialog",
+              "x": 19,
+              "y": 248.5,
+              "width": 322,
+              "height": 263,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "확대 이미지 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "image-gallery",
+      "format": "HTML",
+      "width": 1024,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 1024,
+          "x": 150,
+          "y": 72,
+          "width": 724,
+          "height": 576
+        },
+        "card": {
+          "x": 222,
+          "y": 84.328125,
+          "width": 580,
+          "height": 551.328125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "푸른 산 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "모래 언덕 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "푸른 산 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "초록 숲 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "초록 숲 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        },
+        {
+          "action": "확대 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:w2-gallery-dialog",
+              "x": 162,
+              "y": 110.375,
+              "width": 700,
+              "height": 499.25,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "확대 이미지 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 1024,
+            "x": 150,
+            "y": 72,
+            "width": 724,
+            "height": 576
+          },
+          "card": {
+            "x": 222,
+            "y": 84.328125,
+            "width": 580,
+            "height": 551.328125
+          },
+          "layers": []
+        }
+      ]
+    },
+    {
+      "id": "image-gallery",
+      "format": "HTML",
+      "width": 360,
+      "initial": {
+        "fit": {
+          "type": "demo:bounds",
+          "viewport": 360,
+          "x": 2,
+          "y": 176,
+          "width": 356,
+          "height": 408
+        },
+        "card": {
+          "x": 14,
+          "y": 188.109375,
+          "width": 332,
+          "height": 383.78125
+        },
+        "layers": []
+      },
+      "steps": [
+        {
+          "action": "푸른 산 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "모래 언덕 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "푸른 산 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "초록 숲 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "초록 숲 이미지 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        },
+        {
+          "action": "확대 보기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": [
+            {
+              "kind": "DIALOG:w2-gallery-dialog",
+              "x": 19,
+              "y": 248.5,
+              "width": 322,
+              "height": 263,
+              "clipped": false
+            }
+          ]
+        },
+        {
+          "action": "확대 이미지 닫기",
+          "fit": {
+            "type": "demo:bounds",
+            "viewport": 360,
+            "x": 2,
+            "y": 176,
+            "width": 356,
+            "height": 408
+          },
+          "card": {
+            "x": 14,
+            "y": 188.109375,
+            "width": 332,
+            "height": 383.78125
+          },
+          "layers": []
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "widthChanges": [],
+  "clipped": []
+}

@@ -1,0 +1,88 @@
+[
+  {
+    "format": "React",
+    "width": 1024,
+    "initial": [
+      "basic-effects-0.svg",
+      "basic-effects-1.svg"
+    ],
+    "afterScroll": [
+      "basic-effects-0.svg",
+      "basic-effects-1.svg",
+      "basic-effects-2.svg",
+      "basic-effects-3.svg"
+    ]
+  },
+  {
+    "format": "React",
+    "width": 1024,
+    "graphemes": 36,
+    "textHeight": 71.59375,
+    "availableHeight": 160,
+    "inside": true
+  },
+  {
+    "format": "React",
+    "width": 360,
+    "initial": [
+      "basic-effects-0.svg"
+    ],
+    "afterScroll": [
+      "basic-effects-0.svg",
+      "basic-effects-3.svg"
+    ]
+  },
+  {
+    "format": "React",
+    "width": 360,
+    "graphemes": 36,
+    "textHeight": 99.59375,
+    "availableHeight": 160,
+    "inside": true
+  },
+  {
+    "format": "HTML",
+    "width": 1024,
+    "initial": [
+      "basic-effects-0.svg",
+      "basic-effects-1.svg"
+    ],
+    "afterScroll": [
+      "basic-effects-0.svg",
+      "basic-effects-1.svg",
+      "basic-effects-2.svg",
+      "basic-effects-3.svg"
+    ]
+  },
+  {
+    "format": "HTML",
+    "width": 1024,
+    "graphemes": 36,
+    "textHeight": 71.59375,
+    "availableHeight": 160,
+    "inside": true
+  },
+  {
+    "format": "HTML",
+    "width": 360,
+    "initial": [
+      "basic-effects-0.svg"
+    ],
+    "afterScroll": [
+      "basic-effects-0.svg",
+      "basic-effects-3.svg"
+    ]
+  },
+  {
+    "format": "HTML",
+    "width": 360,
+    "graphemes": 36,
+    "textHeight": 99.59375,
+    "availableHeight": 160,
+    "inside": true
+  },
+  {
+    "standaloneHTML": true,
+    "embedded": true
+  }
+]

@@ -1,0 +1,2246 @@
+{
+  "results": [
+    {
+      "id": "checkbox",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 323,
+          "popupX": 323,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 323,
+          "popupX": 323,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 244,
+          "popupX": 244,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 244,
+          "popupX": 244,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "width": 1800,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 463.453125,
+          "popupX": 463.453125,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 463.453125,
+          "popupX": 463.453125,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "checkbox",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 31,
+          "popupX": 31,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 31,
+          "popupX": 31,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 22,
+          "popupX": 22,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 22,
+          "popupX": 22,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "width": 1800,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 186,
+          "popupX": 186,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 186,
+          "popupX": 186,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "checkbox",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 323,
+          "popupX": 323,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 323,
+          "popupX": 323,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 244,
+          "popupX": 244,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 244,
+          "popupX": 244,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "width": 1000,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 463.453125,
+          "popupX": 463.453125,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 463.453125,
+          "popupX": 463.453125,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "checkbox",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 31,
+          "popupX": 31,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 31,
+          "popupX": 31,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 22,
+          "popupX": 22,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 22,
+          "popupX": 22,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "width": 1000,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 186,
+          "popupX": 186,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 186,
+          "popupX": 186,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 384.34375,
+          "popupX": 384.34375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 384.34375,
+          "popupX": 384.34375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 396.453125,
+          "popupX": 396.453125,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 396.453125,
+          "popupX": 396.453125,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 105.34375,
+          "popupX": 105.34375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 105.34375,
+          "popupX": 105.34375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 117.453125,
+          "popupX": 117.453125,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 117.453125,
+          "popupX": 117.453125,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 384.34375,
+          "popupX": 384.34375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 384.34375,
+          "popupX": 384.34375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 396.453125,
+          "popupX": 396.453125,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 396.453125,
+          "popupX": 396.453125,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 105.34375,
+          "popupX": 105.34375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 105.34375,
+          "popupX": 105.34375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 117.453125,
+          "popupX": 117.453125,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 117.453125,
+          "popupX": 117.453125,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "width": 1800,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "width": 1800,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "width": 1800,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "width": 1800,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "width": 1000,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "width": 1000,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "width": 1000,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "width": 1000,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 26,
+          "popupX": 26,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 335.59375,
+          "popupX": 335.59375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 335.59375,
+          "popupX": 335.59375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "chip-tag",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 90.59375,
+          "popupX": 90.59375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 90.59375,
+          "popupX": 90.59375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "chip-tag",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 335.59375,
+          "popupX": 335.59375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 335.59375,
+          "popupX": 335.59375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "chip-tag",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 90.59375,
+          "popupX": 90.59375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 90.59375,
+          "popupX": 90.59375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "chip-tag",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "password-field",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "password-field",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "password-field",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 309,
+          "popupX": 309,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "password-field",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1800,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 516.71875,
+          "popupX": 516.71875,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 516.71875,
+          "popupX": 516.71875,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "notification-center",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 314,
+          "popupX": 314,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 314,
+          "popupX": 314,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1800,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "notification-center",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 52,
+          "popupX": 52,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 52,
+          "popupX": 52,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1000,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 516.71875,
+          "popupX": 516.71875,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 516.71875,
+          "popupX": 516.71875,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "notification-center",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 314,
+          "popupX": 314,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 314,
+          "popupX": 314,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1000,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "notification-center",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 52,
+          "popupX": 52,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 52,
+          "popupX": 52,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "stagger-animation",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-snap",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "stagger-animation",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-snap",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "stagger-animation",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "stagger-animation",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-snap",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 331.859375,
+          "popupX": 331.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "scroll-snap",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 93.859375,
+          "popupX": 93.859375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "parallax-scroll",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 342.234375,
+          "popupX": 342.234375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 342.234375,
+          "popupX": 342.234375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "parallax-scroll",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 104.234375,
+          "popupX": 104.234375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 104.234375,
+          "popupX": 104.234375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1800,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 269,
+          "popupX": 269,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 269,
+          "popupX": 269,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1800,
+      "mobile": false,
+      "index": 2,
+      "cycles": [
+        {
+          "triggerX": 269,
+          "popupX": 269,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 269,
+          "popupX": 269,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1800,
+      "mobile": false,
+      "index": 3,
+      "cycles": [
+        {
+          "triggerX": 448.65625,
+          "popupX": 448.65625,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 448.65625,
+          "popupX": 448.65625,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 34,
+          "popupX": 34,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 34,
+          "popupX": 34,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1800,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "parallax-scroll",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 342.234375,
+          "popupX": 342.234375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 342.234375,
+          "popupX": 342.234375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1800,
+      "mobile": true,
+      "index": 2,
+      "cycles": [
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "parallax-scroll",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 104.234375,
+          "popupX": 104.234375,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 104.234375,
+          "popupX": 104.234375,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1000,
+      "mobile": false,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 269,
+          "popupX": 269,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 269,
+          "popupX": 269,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1000,
+      "mobile": false,
+      "index": 2,
+      "cycles": [
+        {
+          "triggerX": 269,
+          "popupX": 269,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 269,
+          "popupX": 269,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "dashboard-layout",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 339,
+          "popupX": 339,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 339,
+          "popupX": 339,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1000,
+      "mobile": false,
+      "index": 3,
+      "cycles": [
+        {
+          "triggerX": 448.65625,
+          "popupX": 448.65625,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 448.65625,
+          "popupX": 448.65625,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "dashboard-layout",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 34,
+          "popupX": 34,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 34,
+          "popupX": 34,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1000,
+      "mobile": true,
+      "index": 1,
+      "cycles": [
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "width": 1000,
+      "mobile": true,
+      "index": 2,
+      "cycles": [
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "dashboard-layout",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 339,
+          "popupX": 339,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 339,
+          "popupX": 339,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 237,
+          "popupX": 237,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 237,
+          "popupX": 237,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "dashboard-layout",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 256,
+          "popupX": 256,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 256,
+          "popupX": 256,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 237,
+          "popupX": 237,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 237,
+          "popupX": 237,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 37,
+          "popupX": 37,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 256,
+          "popupX": 256,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 256,
+          "popupX": 256,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "width": 1800,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 480.421875,
+          "popupX": 480.421875,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 480.421875,
+          "popupX": 480.421875,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 56,
+          "popupX": 56,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "width": 1800,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 148.421875,
+          "popupX": 148.421875,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 148.421875,
+          "popupX": 148.421875,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "width": 1000,
+      "mobile": false,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 480.421875,
+          "popupX": 480.421875,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 480.421875,
+          "popupX": 480.421875,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "width": 1000,
+      "mobile": true,
+      "index": 0,
+      "cycles": [
+        {
+          "triggerX": 148.421875,
+          "popupX": 148.421875,
+          "error": 0,
+          "visible": true
+        },
+        {
+          "triggerX": 148.421875,
+          "popupX": 148.421875,
+          "error": 0,
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "bad": []
+}

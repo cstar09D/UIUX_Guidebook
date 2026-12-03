@@ -7,14 +7,15 @@
 .term-modal .experience-panel .demo-viewport-stage.experience-stage,
 .studio-simulation-preview .demo-viewport-stage.experience-stage{display:block;flex:none;height:auto;min-height:0;padding:10px;overflow:hidden}
 .demo-viewport-fit{width:100%;min-width:0}
-.demo-viewport-size{overflow:hidden;position:relative;margin:0 auto;flex:none;max-width:none}
+/* Cropping must not scroll when a control inside the iframe receives focus. */
+.demo-viewport-size{overflow:clip;position:relative;margin:0 auto;flex:none;max-width:none}
 .demo-viewport-canvas.stage-inner,
 .term-modal .experience-panel .demo-viewport-canvas.stage-inner,
 .studio-simulation-preview .demo-viewport-canvas.stage-inner,
-.experience-stage.mobile-width .demo-viewport-canvas.stage-inner{position:absolute;top:0;left:0;min-width:0;max-width:none;display:block;flex:none;transform-origin:top left;transition:none;overflow:hidden;border:0;border-radius:5px}
+.experience-stage.mobile-width .demo-viewport-canvas.stage-inner{position:absolute;top:0;left:0;min-width:0;max-width:none;display:block;flex:none;transform-origin:top left;transition:none;overflow:hidden;border:0;border-radius:5px;background:transparent;box-shadow:none}
 .demo-viewport-canvas.stage-inner>iframe,
 .term-modal .experience-panel .demo-viewport-canvas.stage-inner>iframe,
-.studio-simulation-preview .demo-viewport-canvas.stage-inner>iframe{display:block;width:100%;height:100%;min-height:0;flex:none;border:0;background:#fbfcfe}
+.studio-simulation-preview .demo-viewport-canvas.stage-inner>iframe{display:block;width:100%;height:100%;min-height:0;flex:none;border:0;background:transparent}
 .demo-viewport-canvas .html-simulation-live,.demo-viewport-canvas .html-simulation-live>iframe{height:100%;min-height:0}
 .observation-custom-frame,.observation-custom-frame .html-simulation-preview{width:100%;height:100%}
 .observation-custom-frame .html-simulation-preview>iframe{width:100%;height:100%;transform:none}
@@ -45,11 +46,10 @@
  .term-modal .experience-panel{display:flex;flex-direction:column;overflow:hidden}
  .term-modal .experience-panel>.experience-heading,.term-modal .experience-panel>.demo-toolbar{flex:0 0 auto}
  .term-modal .experience-panel>.simulation-experience{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
- .term-modal .experience-panel .simulation-state-controls,.term-modal .experience-panel .experience-caption,.term-modal .experience-panel .observation-caption{flex:0 0 auto}
+ .term-modal .experience-panel .experience-caption,.term-modal .experience-panel .observation-caption{flex:0 0 auto}
  .term-modal .experience-panel .simulation-viewport-slot{display:flex;flex-direction:column;flex:1 1 auto;min-height:0}
  .term-modal .experience-panel .demo-viewport-stage.experience-stage{display:flex;flex:1 1 auto;min-height:0;height:auto}
  .term-modal .experience-panel .demo-viewport-fit{height:100%;display:flex;align-items:center;justify-content:center}
- .term-modal .experience-panel .simulation-live-guide{flex:0 1 auto;min-height:0;overflow:auto}
 }
 
 .device-viewport-label{margin-left:auto;color:#7d8da8;font-size:12px;white-space:nowrap}
@@ -76,19 +76,12 @@
 .term-modal .experience-controls .experience-heading,.term-modal .experience-controls .demo-toolbar{display:flex;align-items:center;gap:8px;margin:0;padding:0;border:0;background:transparent;min-height:36px;border-radius:0;flex:none}
 .term-modal .experience-controls .mode-tabs button,.term-modal .experience-controls .device-switch button{min-height:34px;padding:7px 10px;font-size:12px}
 .experience-controls .prototype-badge,.experience-controls .device-viewport-label{display:none}
-.experience-state-host:empty{display:none}
-.experience-state-host{min-width:0;flex:0 1 auto;margin-left:auto}
-.term-modal .experience-state-host .simulation-state-controls{display:flex;align-items:center;gap:8px;margin:0;padding:0;border:0;background:transparent;border-radius:0}
-.term-modal .experience-state-host .simulation-state-controls>span{font-size:11px;white-space:nowrap;margin:0}
-.term-modal .experience-state-host .demo-select-host{min-width:0;width:200px;max-width:100%}
-.term-modal .experience-state-host .demo-select{min-height:34px;padding-top:7px;padding-bottom:7px;font-size:12px;min-width:0;width:100%}
 .term-modal .experience-caption{padding:9px 12px;font-size:11px}
 /* Live PC examples keep their native vertical scale; scroll the stage, not resize controls after each result. */
-.term-modal .simulation-viewport-slot .demo-viewport-stage[data-device=desktop]{height:clamp(360px,58vh,620px);overflow:auto;overscroll-behavior:contain}
+.term-modal .simulation-viewport-slot .demo-viewport-stage[data-device=desktop]{display:block;height:clamp(360px,58vh,620px);overflow:auto;overscroll-behavior:contain}
 .term-modal .simulation-viewport-slot .demo-viewport-stage[data-device=desktop] .demo-viewport-fit{display:block;height:auto;min-height:100%}
 @media(min-width:1600px){
  .term-modal .experience-controls{flex:0 0 auto}
- .term-modal .experience-controls .experience-state-host{margin-left:0}
  .term-modal .simulation-viewport-slot .demo-viewport-stage[data-device=desktop]{height:0;flex:1 1 auto}
 }
 @media(max-width:1599px){.term-modal .reference-tabs{display:none}}
@@ -98,6 +91,34 @@
  .detail-section-nav{padding:0 12px;gap:14px}
  .term-modal .experience-panel{padding:12px}
  .experience-controls{gap:8px}
- .experience-state-host{flex-basis:100%;margin-left:0}
- .term-modal .experience-state-host .demo-select-host{width:240px}
+}
+/* Compact detail controls share a 36px outer alignment box. */
+.term-modal .experience-controls .mode-tabs{height:36px;padding:3px;box-sizing:border-box}
+.term-modal .experience-controls .mode-tabs button{height:30px;min-height:30px;padding:5px 10px}
+.term-modal .experience-controls .device-switch{height:36px;padding:0;align-items:center}
+.term-modal .experience-controls .device-switch button{height:36px;min-height:36px}
+.term-modal .experience-controls .demo-toolbar>.icon-button{height:36px;min-height:36px;width:36px;padding:8px}
+
+/* Stacked desktop details stay compact without shrinking the live PC example. */
+@media (min-width:761px) and (max-width:1599px){
+ .term-modal{max-width:1000px}
+ .term-modal .demo-viewport-stage[data-device=desktop][data-sizing=native] .demo-viewport-fit{min-width:var(--demo-native-width)}
+}
+/* Edge-attached demos use the visible stage as their viewport, never an offscreen canvas. */
+.demo-viewport-stage[data-viewport-attached=true]{height:clamp(360px,58vh,620px);overflow:clip}
+.term-modal .simulation-viewport-slot .demo-viewport-stage[data-viewport-attached=true]{display:block;overflow:clip}
+.term-modal .simulation-viewport-slot .demo-viewport-stage[data-viewport-attached=true] .demo-viewport-fit{display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;height:100%;width:100%}
+@media(min-width:1600px){.term-modal .experience-panel .demo-viewport-stage[data-viewport-attached=true]{height:0;flex:1 1 auto;min-height:0}}
+
+/* Leave room beside the simulator to scroll the stacked detail body. */
+@media (min-width:761px) and (max-width:1599px) {
+  .term-modal .experience-panel {
+    padding-inline: clamp(36px, 5vw, 64px);
+  }
+}
+
+@media (min-width:1600px) {
+  .term-modal .experience-panel {
+    padding-inline: 28px;
+  }
 }

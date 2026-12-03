@@ -1,0 +1,119 @@
+[
+  {
+    "width": 1000,
+    "name": "Search Field",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 3,
+    "samples": 123
+  },
+  {
+    "width": 1600,
+    "name": "Search Field",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 3,
+    "samples": 123
+  },
+  {
+    "width": 390,
+    "name": "Search Field",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 3,
+    "samples": 123
+  },
+  {
+    "width": 1600,
+    "name": "Date Picker",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 3,
+    "samples": 122
+  },
+  {
+    "width": 1000,
+    "name": "Date Picker",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 3,
+    "samples": 122
+  },
+  {
+    "width": 390,
+    "name": "Date Picker",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 3,
+    "samples": 122
+  },
+  {
+    "width": 1600,
+    "name": "Bottom Sheet",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 18,
+    "samples": 122
+  },
+  {
+    "width": 1000,
+    "name": "Bottom Sheet",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 20,
+    "samples": 123
+  },
+  {
+    "width": 390,
+    "name": "Bottom Sheet",
+    "coverage": {
+      "total": 148,
+      "excluded": 148
+    },
+    "scrollRange": 0,
+    "documentHeightRange": 0,
+    "cardTopRange": 0,
+    "animationFrames": 19,
+    "samples": 123
+  }
+]

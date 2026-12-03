@@ -1,0 +1,34 @@
+{
+  "applied": false,
+  "digest": "8abb960761a2e391094a43f74464ed5df7b62da99e971fae59b58232e5519fc4",
+  "candidates": [
+    {
+      "id": "chat-widget",
+      "demoId": "chat-widget",
+      "english": "Chat Widget",
+      "revision": 1
+    },
+    {
+      "id": "top-app-bar",
+      "demoId": "top-app-bar",
+      "english": "Top App Bar",
+      "revision": 1
+    },
+    {
+      "id": "countdown",
+      "demoId": "countdown",
+      "english": "Countdown Timer",
+      "revision": 1
+    },
+    {
+      "id": "video-player",
+      "demoId": "video-player",
+      "english": "Video Player",
+      "revision": 1
+    }
+  ],
+  "skipped": [],
+  "publicBefore": 137,
+  "publicAfter": 137,
+  "checkpoint": null
+}

@@ -1,0 +1,19 @@
+{
+  "applied": true,
+  "added": [
+    "blur-fade",
+    "gooey",
+    "meteors",
+    "border-beam",
+    "animated-beam"
+  ],
+  "skipped": [],
+  "categoriesAdded": [],
+  "checkpoint": {
+    "id": "catalog-1796137592771-9f0aa6a9-ac09-4d64-b083-52c19133bf91",
+    "createdAt": "2026-12-01T15:06:32.771Z",
+    "reason": "catalog"
+  },
+  "publicCount": 137,
+  "totalCount": 163
+}

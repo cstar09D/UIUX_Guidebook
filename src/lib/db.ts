@@ -1,3 +1,9 @@
+import { wave8Seeds } from "./wave8-content";
+import { wave7Seeds } from "./wave7-content";
+import { wave6Seeds } from "./wave6-content";
+import { wave5Seeds } from "./wave5-content";
+import { wave4Seeds } from "./wave4-content";
+import { landingSeeds } from "./landing-content";
 import {
   referenceGuideIds,
   mergeReferenceGuide,
@@ -1405,6 +1411,14 @@ export async function publishWaveThreeDrafts(
 ) {
   return publishReviewedDrafts(wave3Seeds, options);
 }
+export async function publishLandingDrafts(
+  options: { apply?: boolean; reviewedDigest?: string } = {},
+) {
+  return publishReviewedDrafts(landingSeeds, options);
+}
+export async function publishWaveFourDrafts(options: { apply?: boolean; reviewedDigest?: string } = {}) {
+  return publishReviewedDrafts(wave4Seeds, options);
+}
 async function publishReviewedDrafts(
   releaseSeeds: Term[],
   options: { apply?: boolean; reviewedDigest?: string },
@@ -1500,6 +1514,12 @@ export async function addWaveTwoDrafts(apply = false) {
 }
 export async function addWaveThreeDrafts(apply = false) {
   return addRegisteredDrafts(wave3Seeds, apply);
+}
+export async function addLandingDrafts(apply = false) {
+  return addRegisteredDrafts(landingSeeds, apply);
+}
+export async function addWaveFourDrafts(apply = false) {
+  return addRegisteredDrafts(wave4Seeds, apply);
 }
 async function addRegisteredDrafts(releaseSeeds: Term[], apply: boolean) {
   return transaction(async () => {
@@ -1628,4 +1648,20 @@ export async function refreshReferenceGuides(
     }
     return { ...result, applied: true };
   });
+}
+
+export async function addWaveFiveDrafts(apply = false) { return addRegisteredDrafts(wave5Seeds, apply); }
+export async function publishWaveFiveDrafts(options: { apply?: boolean; reviewedDigest?: string } = {}) { return publishReviewedDrafts(wave5Seeds, options); }
+
+export async function addWaveSixDrafts(apply = false) { return addRegisteredDrafts(wave6Seeds, apply); }
+export async function publishWaveSixDrafts(options: { apply?: boolean; reviewedDigest?: string } = {}) { return publishReviewedDrafts(wave6Seeds, options); }
+
+export async function addWaveSevenDrafts(apply = false) { return addRegisteredDrafts(wave7Seeds, apply); }
+export async function publishWaveSevenDrafts(options: { apply?: boolean; reviewedDigest?: string } = {}) { return publishReviewedDrafts(wave7Seeds, options); }
+
+export async function addWaveEightDrafts(apply = false) { return addRegisteredDrafts(wave8Seeds.filter(({ id }) => id !== "orbiting-elements" && id !== "card-flip"), apply); }
+export async function publishWaveEightDrafts(options: { apply?: boolean; reviewedDigest?: string } = {}) { return publishReviewedDrafts(wave8Seeds.filter(({ id }) => id !== "orbiting-elements" && id !== "card-flip"), options); }
+
+export async function addInteractionDrafts(apply = false) {
+  return addRegisteredDrafts(wave8Seeds.filter(({ id }) => id === "orbiting-elements" || id === "card-flip"), apply);
 }

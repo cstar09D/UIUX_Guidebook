@@ -1,0 +1,18 @@
+{
+  "applied": true,
+  "added": [
+    "chat-widget",
+    "top-app-bar",
+    "countdown",
+    "video-player"
+  ],
+  "skipped": [],
+  "categoriesAdded": [],
+  "checkpoint": {
+    "id": "catalog-1796008703628-2fb7186c-4ac1-4d5f-b889-60fc8f907636",
+    "createdAt": "2026-11-30T03:18:23.628Z",
+    "reason": "catalog"
+  },
+  "publicCount": 137,
+  "totalCount": 144
+}

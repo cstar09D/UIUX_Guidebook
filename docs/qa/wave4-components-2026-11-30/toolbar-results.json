@@ -1,0 +1,277 @@
+[
+  {
+    "id": "chat-widget",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "top-app-bar",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "countdown",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "video-player",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "charts",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "notification-center",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "consent-banner",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "modal",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "bottom-sheet",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "search-field",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  },
+  {
+    "id": "skeleton",
+    "metrics": [
+      {
+        "selector": ".mode-tabs",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".device-switch",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-select-trigger",
+        "height": 36,
+        "top": 188.25
+      },
+      {
+        "selector": ".demo-toolbar>.icon-button",
+        "height": 36,
+        "top": 188.25
+      }
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "testimonial",
+    "width": 236.69998168945312,
+    "height": 120.13348388671875,
+    "rootWidth": 265,
+    "rootHeight": 165.625,
+    "styled": "rgb(255, 255, 255)",
+    "inside": true
+  },
+  {
+    "id": "logo-cloud",
+    "width": 236.699951171875,
+    "height": 90.07342529296875,
+    "rootWidth": 265,
+    "rootHeight": 165.625,
+    "styled": "rgb(255, 255, 255)",
+    "inside": true
+  },
+  {
+    "id": "stats-section",
+    "width": 236.699951171875,
+    "height": 113.398193359375,
+    "rootWidth": 265,
+    "rootHeight": 165.625,
+    "styled": "rgb(255, 255, 255)",
+    "inside": true
+  },
+  {
+    "id": "modal",
+    "context": "ordinary catalogue",
+    "changedFrames": 3
+  }
+]

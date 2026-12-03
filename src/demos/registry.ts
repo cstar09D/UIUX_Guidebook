@@ -1,3 +1,9 @@
+import { wave8Registry } from "./wave8-registry.mjs";
+import { wave7Registry } from "./wave7-registry.mjs";
+import { wave6Registry } from "./wave6-registry.mjs";
+import { wave5Registry } from "./wave5-registry.mjs";
+import { wave4Registry } from "./wave4-registry.mjs";
+import { landingRegistry } from "./landing-registry.mjs";
 import { wave3Registry } from "./wave3-registry.mjs";
 import { wave2Registry } from "./wave2-registry.mjs";
 import { expansionRegistry } from "./expansion-registry.mjs";
@@ -871,5 +877,11 @@ export const simulationRegistry = [
   ...expansionRegistry,
   ...wave2Registry,
   ...wave3Registry,
+  ...landingRegistry,
+  ...wave4Registry,
+  ...wave5Registry,
+  ...wave6Registry,
+  ...wave7Registry,
+  ...wave8Registry,
 ] as const;
 export type SimulationId = (typeof simulationRegistry)[number]["id"];

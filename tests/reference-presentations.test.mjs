@@ -50,8 +50,11 @@ const ids = [
   "feature-section",
   "cta-section",
   "footer",
+  "testimonial",
+  "logo-cloud",
+  "stats-section",
 ];
-test("레이아웃 예시 5개는 가상 입력·클릭·완료 동작 없이 같은 구조를 보여준다", async () => {
+test("레이아웃 예시 8개는 가상 입력·클릭·완료 동작 없이 같은 구조를 보여준다", async () => {
   const scenes = await bundled("src/demos/scenes.tsx", "scenes");
   const sources = JSON.parse(
     readFileSync("src/generated/sources.json", "utf8"),

@@ -1,0 +1,3369 @@
+{
+  "checkedDate": "2026-11-29",
+  "referenceUrl": "https://ui-terms-cheatsheet.pages.dev/",
+  "referenceCount": 277,
+  "referenceNamesAdded": [],
+  "referenceNamesRemoved": [],
+  "registered": 137,
+  "public": 137,
+  "drafts": 0,
+  "plannedIndependentUiTotal": 173,
+  "newUiRegistered": 60,
+  "newUiMissing": 36,
+  "deferredLearning": 83,
+  "held": 2,
+  "coverageCaution": "Registered counterpart IDs alone do not prove that every reference variant has been implemented. I/E coverage was not semantically re-audited in this inventory pass.",
+  "comparison": [
+    {
+      "name": "Hero Section",
+      "category": "레이아웃",
+      "sourceId": "hero",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#hero",
+      "decision": "N",
+      "targetIds": [
+        "hero-section"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Responsive Layout",
+      "category": "레이아웃",
+      "sourceId": "responsive",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#responsive",
+      "decision": "I",
+      "targetIds": [
+        "responsive-layout"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Card Layout",
+      "category": "레이아웃",
+      "sourceId": "card",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#card",
+      "decision": "E",
+      "targetIds": [
+        "responsive-layout",
+        "card"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Bento Grid",
+      "category": "레이아웃",
+      "sourceId": "bento",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#bento",
+      "decision": "N",
+      "targetIds": [
+        "bento-grid"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Sidebar Layout",
+      "category": "레이아웃",
+      "sourceId": "sidebar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sidebar",
+      "decision": "E",
+      "targetIds": [
+        "navigation-drawer",
+        "responsive-layout"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Sticky Header",
+      "category": "레이아웃",
+      "sourceId": "sticky",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sticky",
+      "decision": "I",
+      "targetIds": [
+        "sticky-header"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Split Layout",
+      "category": "레이아웃",
+      "sourceId": "split",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#split",
+      "decision": "N",
+      "targetIds": [
+        "split-view"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Navbar / GNB",
+      "category": "레이아웃",
+      "sourceId": "navbar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#navbar",
+      "decision": "N",
+      "targetIds": [
+        "navigation-bar"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Footer",
+      "category": "레이아웃",
+      "sourceId": "footer",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#footer",
+      "decision": "N",
+      "targetIds": [
+        "footer"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Masonry Layout",
+      "category": "레이아웃",
+      "sourceId": "masonry",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#masonry",
+      "decision": "I",
+      "targetIds": [
+        "masonry"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Grid System (12-column)",
+      "category": "레이아웃",
+      "sourceId": "grid12",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#grid12",
+      "decision": "L",
+      "targetIds": [
+        "grid-system"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Container / Max-width",
+      "category": "레이아웃",
+      "sourceId": "container",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#container",
+      "decision": "L",
+      "targetIds": [
+        "container-width"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Above the Fold",
+      "category": "레이아웃",
+      "sourceId": "fold",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fold",
+      "decision": "L",
+      "targetIds": [
+        "above-the-fold"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Dashboard Layout",
+      "category": "레이아웃",
+      "sourceId": "dashboard",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dashboard",
+      "decision": "N",
+      "targetIds": [
+        "dashboard-layout"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "List-Detail Layout",
+      "category": "레이아웃",
+      "sourceId": "listdetail",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#listdetail",
+      "decision": "N",
+      "targetIds": [
+        "list-detail"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Mega Menu",
+      "category": "레이아웃",
+      "sourceId": "megamenu",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#megamenu",
+      "decision": "N",
+      "targetIds": [
+        "mega-menu"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Table of Contents",
+      "category": "레이아웃",
+      "sourceId": "toc",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#toc",
+      "decision": "N",
+      "targetIds": [
+        "table-of-contents"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "F / Z Pattern",
+      "category": "레이아웃",
+      "sourceId": "fzpattern",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fzpattern",
+      "decision": "L",
+      "targetIds": [
+        "reading-patterns"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Zigzag Layout",
+      "category": "레이아웃",
+      "sourceId": "zigzag",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#zigzag",
+      "decision": "L",
+      "targetIds": [
+        "zigzag-layout"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Sticky Sidebar",
+      "category": "레이아웃",
+      "sourceId": "stickysidebar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#stickysidebar",
+      "decision": "N",
+      "targetIds": [
+        "sticky-sidebar"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Centered Layout",
+      "category": "레이아웃",
+      "sourceId": "centered",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#centered",
+      "decision": "E",
+      "targetIds": [
+        "responsive-layout"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Full-screen Section",
+      "category": "레이아웃",
+      "sourceId": "fullscreen",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fullscreen",
+      "decision": "E",
+      "targetIds": [
+        "responsive-layout"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Horizontal Scroll",
+      "category": "레이아웃",
+      "sourceId": "hscroll",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#hscroll",
+      "decision": "N",
+      "targetIds": [
+        "horizontal-scroll"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Collapsible Sidebar",
+      "category": "레이아웃",
+      "sourceId": "minisidebar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#minisidebar",
+      "decision": "E",
+      "targetIds": [
+        "navigation-drawer"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Feature Section",
+      "category": "랜딩 섹션",
+      "sourceId": "feature",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#feature",
+      "decision": "N",
+      "targetIds": [
+        "feature-section"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Pricing Table",
+      "category": "랜딩 섹션",
+      "sourceId": "pricing",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#pricing",
+      "decision": "N",
+      "targetIds": [
+        "pricing-table"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Pricing Toggle",
+      "category": "랜딩 섹션",
+      "sourceId": "pricetoggle",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#pricetoggle",
+      "decision": "E",
+      "targetIds": [
+        "segmented-control"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Testimonial",
+      "category": "랜딩 섹션",
+      "sourceId": "testimonial",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#testimonial",
+      "decision": "N",
+      "targetIds": [
+        "testimonial"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "FAQ Section",
+      "category": "랜딩 섹션",
+      "sourceId": "faq",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#faq",
+      "decision": "E",
+      "targetIds": [
+        "accordion"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Logo Cloud",
+      "category": "랜딩 섹션",
+      "sourceId": "logocloud",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#logocloud",
+      "decision": "N",
+      "targetIds": [
+        "logo-cloud"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Stats Section",
+      "category": "랜딩 섹션",
+      "sourceId": "stats",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#stats",
+      "decision": "N",
+      "targetIds": [
+        "stats-section"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "CTA Section",
+      "category": "랜딩 섹션",
+      "sourceId": "ctasection",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#ctasection",
+      "decision": "N",
+      "targetIds": [
+        "cta-section"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Comparison Table",
+      "category": "랜딩 섹션",
+      "sourceId": "comparison",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#comparison",
+      "decision": "E",
+      "targetIds": [
+        "data-table"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "How It Works",
+      "category": "랜딩 섹션",
+      "sourceId": "howitworks",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#howitworks",
+      "decision": "E",
+      "targetIds": [
+        "stepper"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Newsletter / Waitlist Form",
+      "category": "랜딩 섹션",
+      "sourceId": "newsletter",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#newsletter",
+      "decision": "N",
+      "targetIds": [
+        "newsletter-form"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Contact Section",
+      "category": "랜딩 섹션",
+      "sourceId": "contact",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#contact",
+      "decision": "N",
+      "targetIds": [
+        "contact-form"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Trust Badges",
+      "category": "랜딩 섹션",
+      "sourceId": "trustbadge",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#trustbadge",
+      "decision": "L",
+      "targetIds": [
+        "trust-signals"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "App Store Badges",
+      "category": "랜딩 섹션",
+      "sourceId": "appbadge",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#appbadge",
+      "decision": "H",
+      "targetIds": [
+        "app-store-badges"
+      ],
+      "currentStatus": "deferred editorial decision",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Tabs",
+      "category": "컴포넌트",
+      "sourceId": "tabs",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#tabs",
+      "decision": "I",
+      "targetIds": [
+        "tabs"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Accordion",
+      "category": "컴포넌트",
+      "sourceId": "accordion",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#accordion",
+      "decision": "I",
+      "targetIds": [
+        "accordion"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Modal / Dialog",
+      "category": "컴포넌트",
+      "sourceId": "modal",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#modal",
+      "decision": "I",
+      "targetIds": [
+        "modal"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Drawer",
+      "category": "컴포넌트",
+      "sourceId": "drawer",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#drawer",
+      "decision": "E",
+      "targetIds": [
+        "navigation-drawer"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Dropdown",
+      "category": "컴포넌트",
+      "sourceId": "dropdown",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dropdown",
+      "decision": "E",
+      "targetIds": [
+        "select",
+        "menu-button",
+        "combobox"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Tooltip",
+      "category": "컴포넌트",
+      "sourceId": "tooltip",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#tooltip",
+      "decision": "I",
+      "targetIds": [
+        "tooltip"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Toast / Snackbar",
+      "category": "컴포넌트",
+      "sourceId": "toast",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#toast",
+      "decision": "I",
+      "targetIds": [
+        "toast",
+        "snackbar"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Carousel",
+      "category": "컴포넌트",
+      "sourceId": "carousel",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#carousel",
+      "decision": "I",
+      "targetIds": [
+        "carousel"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Skeleton Loading",
+      "category": "컴포넌트",
+      "sourceId": "skeleton",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#skeleton",
+      "decision": "I",
+      "targetIds": [
+        "skeleton"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Popover",
+      "category": "컴포넌트",
+      "sourceId": "popover",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#popover",
+      "decision": "I",
+      "targetIds": [
+        "popover"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Bottom Sheet",
+      "category": "컴포넌트",
+      "sourceId": "bottomsheet",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#bottomsheet",
+      "decision": "I",
+      "targetIds": [
+        "bottom-sheet"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Hamburger Menu",
+      "category": "컴포넌트",
+      "sourceId": "hamburger",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#hamburger",
+      "decision": "E",
+      "targetIds": [
+        "navigation-drawer",
+        "menu-button"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Breadcrumb",
+      "category": "컴포넌트",
+      "sourceId": "breadcrumb",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#breadcrumb",
+      "decision": "I",
+      "targetIds": [
+        "breadcrumb"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Pagination",
+      "category": "컴포넌트",
+      "sourceId": "pagination",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#pagination",
+      "decision": "I",
+      "targetIds": [
+        "pagination"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Badge",
+      "category": "컴포넌트",
+      "sourceId": "badge",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#badge",
+      "decision": "N",
+      "targetIds": [
+        "badge"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Chip / Tag",
+      "category": "컴포넌트",
+      "sourceId": "chip",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#chip",
+      "decision": "N",
+      "targetIds": [
+        "chip-tag"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Avatar",
+      "category": "컴포넌트",
+      "sourceId": "avatar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#avatar",
+      "decision": "N",
+      "targetIds": [
+        "avatar"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Toggle Switch",
+      "category": "컴포넌트",
+      "sourceId": "toggle",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#toggle",
+      "decision": "I",
+      "targetIds": [
+        "switch"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Stepper",
+      "category": "컴포넌트",
+      "sourceId": "stepper",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#stepper",
+      "decision": "I",
+      "targetIds": [
+        "stepper"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Progress Bar",
+      "category": "컴포넌트",
+      "sourceId": "progress",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#progress",
+      "decision": "I",
+      "targetIds": [
+        "progress-bar"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Spinner / Loader",
+      "category": "컴포넌트",
+      "sourceId": "spinner",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#spinner",
+      "decision": "I",
+      "targetIds": [
+        "loading-spinner"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Command Palette",
+      "category": "컴포넌트",
+      "sourceId": "command",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#command",
+      "decision": "N",
+      "targetIds": [
+        "command-palette"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Segmented Control",
+      "category": "컴포넌트",
+      "sourceId": "segmented",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#segmented",
+      "decision": "I",
+      "targetIds": [
+        "segmented-control"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Data Table",
+      "category": "컴포넌트",
+      "sourceId": "datatable",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#datatable",
+      "decision": "E",
+      "targetIds": [
+        "data-table",
+        "sorting"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Floating Action Button",
+      "category": "컴포넌트",
+      "sourceId": "fab",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fab",
+      "decision": "I",
+      "targetIds": [
+        "floating-action-button"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Empty State",
+      "category": "컴포넌트",
+      "sourceId": "empty",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#empty",
+      "decision": "I",
+      "targetIds": [
+        "empty-state"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Alert / Banner",
+      "category": "컴포넌트",
+      "sourceId": "banner",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#banner",
+      "decision": "E",
+      "targetIds": [
+        "inline-alert"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Bottom Navigation",
+      "category": "컴포넌트",
+      "sourceId": "bottomnav",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#bottomnav",
+      "decision": "I",
+      "targetIds": [
+        "bottom-navigation"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Kebab / Meatball Menu",
+      "category": "컴포넌트",
+      "sourceId": "kebab",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#kebab",
+      "decision": "E",
+      "targetIds": [
+        "menu-button",
+        "icon-button"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Context Menu",
+      "category": "컴포넌트",
+      "sourceId": "contextmenu",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#contextmenu",
+      "decision": "N",
+      "targetIds": [
+        "context-menu"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Split Button",
+      "category": "컴포넌트",
+      "sourceId": "splitbutton",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#splitbutton",
+      "decision": "N",
+      "targetIds": [
+        "split-button"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Lightbox",
+      "category": "컴포넌트",
+      "sourceId": "lightbox",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#lightbox",
+      "decision": "I",
+      "targetIds": [
+        "lightbox"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Timeline",
+      "category": "컴포넌트",
+      "sourceId": "timeline",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#timeline",
+      "decision": "N",
+      "targetIds": [
+        "timeline"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Kanban Board",
+      "category": "컴포넌트",
+      "sourceId": "kanban",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#kanban",
+      "decision": "N",
+      "targetIds": [
+        "kanban-board"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Tree View",
+      "category": "컴포넌트",
+      "sourceId": "treeview",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#treeview",
+      "decision": "I",
+      "targetIds": [
+        "tree-view"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Stat / KPI Card",
+      "category": "컴포넌트",
+      "sourceId": "statcard",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#statcard",
+      "decision": "E",
+      "targetIds": [
+        "card",
+        "progress-bar"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Coachmark / Product Tour",
+      "category": "컴포넌트",
+      "sourceId": "coachmark",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#coachmark",
+      "decision": "N",
+      "targetIds": [
+        "product-tour"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Cookie Consent Bar",
+      "category": "컴포넌트",
+      "sourceId": "cookie",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#cookie",
+      "decision": "N",
+      "targetIds": [
+        "consent-banner"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Back to Top Button",
+      "category": "컴포넌트",
+      "sourceId": "backtotop",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#backtotop",
+      "decision": "N",
+      "targetIds": [
+        "back-to-top"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Code Block + Copy Button",
+      "category": "컴포넌트",
+      "sourceId": "codeblock",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#codeblock",
+      "decision": "N",
+      "targetIds": [
+        "code-block"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Chat Bubble",
+      "category": "컴포넌트",
+      "sourceId": "chatbubble",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#chatbubble",
+      "decision": "N",
+      "targetIds": [
+        "chat-thread"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Info Button / Toggletip",
+      "category": "컴포넌트",
+      "sourceId": "infobutton",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#infobutton",
+      "decision": "E",
+      "targetIds": [
+        "popover",
+        "tooltip"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Callout / Info Box",
+      "category": "컴포넌트",
+      "sourceId": "callout",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#callout",
+      "decision": "E",
+      "targetIds": [
+        "inline-alert"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Confirm Dialog",
+      "category": "컴포넌트",
+      "sourceId": "confirm",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#confirm",
+      "decision": "I",
+      "targetIds": [
+        "alert-dialog"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Action Sheet",
+      "category": "컴포넌트",
+      "sourceId": "actionsheet",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#actionsheet",
+      "decision": "E",
+      "targetIds": [
+        "bottom-sheet",
+        "menu-button"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Share Sheet",
+      "category": "컴포넌트",
+      "sourceId": "sharesheet",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sharesheet",
+      "decision": "E",
+      "targetIds": [
+        "icon-button",
+        "bottom-sheet"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Notification Center",
+      "category": "컴포넌트",
+      "sourceId": "notifcenter",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#notifcenter",
+      "decision": "N",
+      "targetIds": [
+        "notification-center"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Profile Menu",
+      "category": "컴포넌트",
+      "sourceId": "profilemenu",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#profilemenu",
+      "decision": "E",
+      "targetIds": [
+        "menu-button"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Hover Card",
+      "category": "컴포넌트",
+      "sourceId": "hovercard",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#hovercard",
+      "decision": "N",
+      "targetIds": [
+        "hover-card"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Promo Popup",
+      "category": "컴포넌트",
+      "sourceId": "promopopup",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#promopopup",
+      "decision": "E",
+      "targetIds": [
+        "modal"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Chat Widget",
+      "category": "컴포넌트",
+      "sourceId": "chatwidget",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#chatwidget",
+      "decision": "N",
+      "targetIds": [
+        "chat-widget"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Sticky Bottom Bar",
+      "category": "컴포넌트",
+      "sourceId": "stickybar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#stickybar",
+      "decision": "N",
+      "targetIds": [
+        "sticky-bottom-bar"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Top App Bar",
+      "category": "컴포넌트",
+      "sourceId": "appbar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#appbar",
+      "decision": "N",
+      "targetIds": [
+        "top-app-bar"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Divider",
+      "category": "컴포넌트",
+      "sourceId": "divider",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#divider",
+      "decision": "L",
+      "targetIds": [
+        "divider"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Status Indicator",
+      "category": "컴포넌트",
+      "sourceId": "statusdot",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#statusdot",
+      "decision": "N",
+      "targetIds": [
+        "status-indicator"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Countdown Timer",
+      "category": "컴포넌트",
+      "sourceId": "countdown",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#countdown",
+      "decision": "N",
+      "targetIds": [
+        "countdown"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Chart (Bar / Line / Donut)",
+      "category": "컴포넌트",
+      "sourceId": "chart",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#chart",
+      "decision": "N",
+      "targetIds": [
+        "charts"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Progress Ring",
+      "category": "컴포넌트",
+      "sourceId": "progressring",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#progressring",
+      "decision": "E",
+      "targetIds": [
+        "progress-bar"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Video Player",
+      "category": "컴포넌트",
+      "sourceId": "videoplayer",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#videoplayer",
+      "decision": "N",
+      "targetIds": [
+        "video-player"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Product Card",
+      "category": "컴포넌트",
+      "sourceId": "productcard",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#productcard",
+      "decision": "E",
+      "targetIds": [
+        "card",
+        "toggle-button"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Image Gallery",
+      "category": "컴포넌트",
+      "sourceId": "imggallery",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#imggallery",
+      "decision": "N",
+      "targetIds": [
+        "image-gallery"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Comment Thread",
+      "category": "컴포넌트",
+      "sourceId": "comment",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#comment",
+      "decision": "N",
+      "targetIds": [
+        "comment-thread"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Filter & Sort",
+      "category": "컴포넌트",
+      "sourceId": "filterbar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#filterbar",
+      "decision": "E",
+      "targetIds": [
+        "filtering",
+        "sorting"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Calendar View",
+      "category": "컴포넌트",
+      "sourceId": "calendarview",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#calendarview",
+      "decision": "N",
+      "targetIds": [
+        "calendar-view"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Show More / Read More",
+      "category": "컴포넌트",
+      "sourceId": "readmore",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#readmore",
+      "decision": "E",
+      "targetIds": [
+        "disclosure",
+        "load-more"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Icon Button",
+      "category": "컴포넌트",
+      "sourceId": "iconbutton",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#iconbutton",
+      "decision": "I",
+      "targetIds": [
+        "icon-button"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "404 / Error Page",
+      "category": "컴포넌트",
+      "sourceId": "errorpage",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#errorpage",
+      "decision": "N",
+      "targetIds": [
+        "error-page"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Onboarding Screens",
+      "category": "컴포넌트",
+      "sourceId": "onboarding",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#onboarding",
+      "decision": "N",
+      "targetIds": [
+        "onboarding"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Before / After Slider",
+      "category": "컴포넌트",
+      "sourceId": "beforeafter",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#beforeafter",
+      "decision": "I",
+      "targetIds": [
+        "before-after-slider"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Input / Text Field",
+      "category": "입력·폼",
+      "sourceId": "textfield",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#textfield",
+      "decision": "I",
+      "targetIds": [
+        "text-field"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Floating Label",
+      "category": "입력·폼",
+      "sourceId": "floating",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#floating",
+      "decision": "E",
+      "targetIds": [
+        "text-field"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Checkbox",
+      "category": "입력·폼",
+      "sourceId": "checkbox",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#checkbox",
+      "decision": "I",
+      "targetIds": [
+        "checkbox"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Radio Button",
+      "category": "입력·폼",
+      "sourceId": "radio",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#radio",
+      "decision": "I",
+      "targetIds": [
+        "radio-group"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Autocomplete / Combobox",
+      "category": "입력·폼",
+      "sourceId": "combobox",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#combobox",
+      "decision": "I",
+      "targetIds": [
+        "combobox"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Range Slider",
+      "category": "입력·폼",
+      "sourceId": "slider",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#slider",
+      "decision": "I",
+      "targetIds": [
+        "slider"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Search Bar",
+      "category": "입력·폼",
+      "sourceId": "search",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#search",
+      "decision": "I",
+      "targetIds": [
+        "search-field"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Validation / Error State",
+      "category": "입력·폼",
+      "sourceId": "validation",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#validation",
+      "decision": "E",
+      "targetIds": [
+        "text-field",
+        "textarea"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Disabled State",
+      "category": "입력·폼",
+      "sourceId": "disabled",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#disabled",
+      "decision": "E",
+      "targetIds": [
+        "button",
+        "text-field"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Focus State / Focus Ring",
+      "category": "입력·폼",
+      "sourceId": "focus",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#focus",
+      "decision": "E",
+      "targetIds": [
+        "button",
+        "text-field"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Date Picker",
+      "category": "입력·폼",
+      "sourceId": "datepicker",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#datepicker",
+      "decision": "I",
+      "targetIds": [
+        "date-picker"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "File Upload / Dropzone",
+      "category": "입력·폼",
+      "sourceId": "dropzone",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dropzone",
+      "decision": "I",
+      "targetIds": [
+        "file-upload"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Select",
+      "category": "입력·폼",
+      "sourceId": "select",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#select",
+      "decision": "I",
+      "targetIds": [
+        "select"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Textarea",
+      "category": "입력·폼",
+      "sourceId": "textarea",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#textarea",
+      "decision": "I",
+      "targetIds": [
+        "textarea"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Password Field",
+      "category": "입력·폼",
+      "sourceId": "password",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#password",
+      "decision": "N",
+      "targetIds": [
+        "password-field"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "OTP / PIN Input",
+      "category": "입력·폼",
+      "sourceId": "otp",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#otp",
+      "decision": "N",
+      "targetIds": [
+        "otp-input"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Tag Input / Multi-select",
+      "category": "입력·폼",
+      "sourceId": "taginput",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#taginput",
+      "decision": "N",
+      "targetIds": [
+        "multi-select"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Number Stepper",
+      "category": "입력·폼",
+      "sourceId": "numberstepper",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#numberstepper",
+      "decision": "N",
+      "targetIds": [
+        "number-stepper"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Date Range Picker",
+      "category": "입력·폼",
+      "sourceId": "daterange",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#daterange",
+      "decision": "I",
+      "targetIds": [
+        "date-range-picker"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Time Picker",
+      "category": "입력·폼",
+      "sourceId": "timepicker",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#timepicker",
+      "decision": "N",
+      "targetIds": [
+        "time-picker"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Input Mask",
+      "category": "입력·폼",
+      "sourceId": "inputmask",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#inputmask",
+      "decision": "N",
+      "targetIds": [
+        "input-mask"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Character Counter",
+      "category": "입력·폼",
+      "sourceId": "charcount",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#charcount",
+      "decision": "I",
+      "targetIds": [
+        "text-field",
+        "textarea"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Helper Text",
+      "category": "입력·폼",
+      "sourceId": "helpertext",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#helpertext",
+      "decision": "E",
+      "targetIds": [
+        "text-field",
+        "textarea"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Required Indicator",
+      "category": "입력·폼",
+      "sourceId": "required",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#required",
+      "decision": "E",
+      "targetIds": [
+        "text-field",
+        "radio-group"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Rich Text Editor",
+      "category": "입력·폼",
+      "sourceId": "richtext",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#richtext",
+      "decision": "N",
+      "targetIds": [
+        "rich-text-editor"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Social Login Button",
+      "category": "입력·폼",
+      "sourceId": "sociallogin",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sociallogin",
+      "decision": "N",
+      "targetIds": [
+        "social-login"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Rating",
+      "category": "입력·폼",
+      "sourceId": "rating",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#rating",
+      "decision": "N",
+      "targetIds": [
+        "rating"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Agree to All",
+      "category": "입력·폼",
+      "sourceId": "agreeall",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#agreeall",
+      "decision": "E",
+      "targetIds": [
+        "checkbox"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Color Picker",
+      "category": "입력·폼",
+      "sourceId": "colorpicker",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#colorpicker",
+      "decision": "N",
+      "targetIds": [
+        "color-picker"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Image Upload Preview",
+      "category": "입력·폼",
+      "sourceId": "imgupload",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#imgupload",
+      "decision": "E",
+      "targetIds": [
+        "file-upload"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Autosave Indicator",
+      "category": "입력·폼",
+      "sourceId": "autosave",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#autosave",
+      "decision": "N",
+      "targetIds": [
+        "autosave"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Inline Edit",
+      "category": "입력·폼",
+      "sourceId": "inlineedit",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#inlineedit",
+      "decision": "N",
+      "targetIds": [
+        "inline-edit"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Address Search",
+      "category": "입력·폼",
+      "sourceId": "address",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#address",
+      "decision": "N",
+      "targetIds": [
+        "address-search"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Login / Sign-up Form",
+      "category": "입력·폼",
+      "sourceId": "authform",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#authform",
+      "decision": "N",
+      "targetIds": [
+        "auth-form"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Hover Effect",
+      "category": "효과",
+      "sourceId": "hover",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#hover",
+      "decision": "E",
+      "targetIds": [
+        "button",
+        "card",
+        "hover-reveal"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Scroll Reveal",
+      "category": "효과",
+      "sourceId": "reveal",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#reveal",
+      "decision": "N",
+      "targetIds": [
+        "scroll-reveal"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Stagger Animation",
+      "category": "효과",
+      "sourceId": "stagger",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#stagger",
+      "decision": "N",
+      "targetIds": [
+        "stagger-animation"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Smooth Transition",
+      "category": "효과",
+      "sourceId": "smooth",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#smooth",
+      "decision": "E",
+      "targetIds": [
+        "easing"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Glassmorphism",
+      "category": "효과",
+      "sourceId": "glass",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#glass",
+      "decision": "L",
+      "targetIds": [
+        "glassmorphism"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Parallax Scrolling",
+      "category": "효과",
+      "sourceId": "parallax",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#parallax",
+      "decision": "N",
+      "targetIds": [
+        "parallax-scroll"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Scroll Snap",
+      "category": "효과",
+      "sourceId": "snap",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#snap",
+      "decision": "N",
+      "targetIds": [
+        "scroll-snap"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Micro-interaction",
+      "category": "효과",
+      "sourceId": "micro",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#micro",
+      "decision": "L",
+      "targetIds": [
+        "micro-interaction"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Fade In / Out",
+      "category": "효과",
+      "sourceId": "fade",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fade",
+      "decision": "N",
+      "targetIds": [
+        "fade-transition"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Ripple Effect",
+      "category": "효과",
+      "sourceId": "ripple",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#ripple",
+      "decision": "I",
+      "targetIds": [
+        "ripple"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Marquee / Logo Slider",
+      "category": "효과",
+      "sourceId": "marquee",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#marquee",
+      "decision": "N",
+      "targetIds": [
+        "marquee"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Typewriter Effect",
+      "category": "효과",
+      "sourceId": "typewriter",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#typewriter",
+      "decision": "N",
+      "targetIds": [
+        "typewriter"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Count-up / Number Ticker",
+      "category": "효과",
+      "sourceId": "countup",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#countup",
+      "decision": "N",
+      "targetIds": [
+        "count-up"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Infinite Scroll",
+      "category": "효과",
+      "sourceId": "infinite",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#infinite",
+      "decision": "N",
+      "targetIds": [
+        "infinite-scroll"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Easing",
+      "category": "효과",
+      "sourceId": "easing",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#easing",
+      "decision": "I",
+      "targetIds": [
+        "easing"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Animated Gradient",
+      "category": "효과",
+      "sourceId": "gradanim",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#gradanim",
+      "decision": "E",
+      "targetIds": [
+        "mesh-gradient",
+        "aurora"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Spotlight / Cursor Glow",
+      "category": "효과",
+      "sourceId": "spotlight",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#spotlight",
+      "decision": "I",
+      "targetIds": [
+        "spotlight"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Drag & Drop Reorder",
+      "category": "효과",
+      "sourceId": "dragdrop",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dragdrop",
+      "decision": "I",
+      "targetIds": [
+        "drag-and-drop"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Swipe Action",
+      "category": "효과",
+      "sourceId": "swipe",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#swipe",
+      "decision": "N",
+      "targetIds": [
+        "swipe-actions"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Pull to Refresh",
+      "category": "효과",
+      "sourceId": "pullrefresh",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#pullrefresh",
+      "decision": "N",
+      "targetIds": [
+        "pull-to-refresh"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Shake Animation",
+      "category": "효과",
+      "sourceId": "shake",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#shake",
+      "decision": "E",
+      "targetIds": [
+        "text-field"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Lazy Loading",
+      "category": "효과",
+      "sourceId": "lazyload",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#lazyload",
+      "decision": "N",
+      "targetIds": [
+        "lazy-loading"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Optimistic UI",
+      "category": "효과",
+      "sourceId": "optimistic",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#optimistic",
+      "decision": "N",
+      "targetIds": [
+        "optimistic-ui"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Hide-on-Scroll Header",
+      "category": "효과",
+      "sourceId": "hideonscroll",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#hideonscroll",
+      "decision": "E",
+      "targetIds": [
+        "sticky-header"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Image Zoom",
+      "category": "효과",
+      "sourceId": "imagezoom",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#imagezoom",
+      "decision": "E",
+      "targetIds": [
+        "image-magnifier",
+        "lightbox",
+        "hover-reveal"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Smooth Scroll",
+      "category": "효과",
+      "sourceId": "smoothscroll",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#smoothscroll",
+      "decision": "N",
+      "targetIds": [
+        "smooth-scroll"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Ping / Pulse Dot",
+      "category": "효과",
+      "sourceId": "ping",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#ping",
+      "decision": "E",
+      "targetIds": [
+        "status-indicator"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Neumorphism",
+      "category": "스타일",
+      "sourceId": "neumorphism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#neumorphism",
+      "decision": "L",
+      "targetIds": [
+        "neumorphism"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Claymorphism",
+      "category": "스타일",
+      "sourceId": "claymorphism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#claymorphism",
+      "decision": "L",
+      "targetIds": [
+        "claymorphism"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Flat Design",
+      "category": "스타일",
+      "sourceId": "flat",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#flat",
+      "decision": "L",
+      "targetIds": [
+        "flat-design"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Minimalism",
+      "category": "스타일",
+      "sourceId": "minimal",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#minimal",
+      "decision": "L",
+      "targetIds": [
+        "minimalism"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Neo-brutalism",
+      "category": "스타일",
+      "sourceId": "brutalism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#brutalism",
+      "decision": "L",
+      "targetIds": [
+        "neo-brutalism"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Gradient",
+      "category": "스타일",
+      "sourceId": "gradient",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#gradient",
+      "decision": "L",
+      "targetIds": [
+        "gradient"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Mesh / Aurora Gradient",
+      "category": "스타일",
+      "sourceId": "aurora",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#aurora",
+      "decision": "I",
+      "targetIds": [
+        "mesh-gradient",
+        "aurora"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Dark Mode",
+      "category": "스타일",
+      "sourceId": "darkmode",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#darkmode",
+      "decision": "L",
+      "targetIds": [
+        "dark-mode"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Glow / Neon",
+      "category": "스타일",
+      "sourceId": "neon",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#neon",
+      "decision": "L",
+      "targetIds": [
+        "glow-neon"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Drop Shadow / Elevation",
+      "category": "스타일",
+      "sourceId": "shadow",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#shadow",
+      "decision": "L",
+      "targetIds": [
+        "elevation"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Border Radius",
+      "category": "스타일",
+      "sourceId": "radius",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#radius",
+      "decision": "L",
+      "targetIds": [
+        "border-radius"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Button Variants",
+      "category": "스타일",
+      "sourceId": "buttons",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#buttons",
+      "decision": "E",
+      "targetIds": [
+        "button"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Color Palette",
+      "category": "스타일",
+      "sourceId": "palette",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#palette",
+      "decision": "L",
+      "targetIds": [
+        "color-palette"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Liquid Glass",
+      "category": "스타일",
+      "sourceId": "liquidglass",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#liquidglass",
+      "decision": "L",
+      "targetIds": [
+        "liquid-glass"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Grain / Noise Texture",
+      "category": "스타일",
+      "sourceId": "grain",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#grain",
+      "decision": "I",
+      "targetIds": [
+        "grain"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Y2K / Chrome",
+      "category": "스타일",
+      "sourceId": "y2k",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#y2k",
+      "decision": "L",
+      "targetIds": [
+        "y2k-chrome"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Frutiger Aero",
+      "category": "스타일",
+      "sourceId": "aero",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#aero",
+      "decision": "L",
+      "targetIds": [
+        "frutiger-aero"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Synthwave / Retro Grid",
+      "category": "스타일",
+      "sourceId": "synthwave",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#synthwave",
+      "decision": "L",
+      "targetIds": [
+        "synthwave"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Cyberpunk",
+      "category": "스타일",
+      "sourceId": "cyberpunk",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#cyberpunk",
+      "decision": "L",
+      "targetIds": [
+        "cyberpunk"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Holographic / Iridescent",
+      "category": "스타일",
+      "sourceId": "holo",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#holo",
+      "decision": "L",
+      "targetIds": [
+        "iridescence"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Duotone",
+      "category": "스타일",
+      "sourceId": "duotone",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#duotone",
+      "decision": "L",
+      "targetIds": [
+        "duotone"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Halftone / Risograph",
+      "category": "스타일",
+      "sourceId": "halftone",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#halftone",
+      "decision": "E",
+      "targetIds": [
+        "halftone"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Pixel Art / 8-bit",
+      "category": "스타일",
+      "sourceId": "pixel",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#pixel",
+      "decision": "L",
+      "targetIds": [
+        "pixel-art"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Dithering",
+      "category": "스타일",
+      "sourceId": "dither",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dither",
+      "decision": "L",
+      "targetIds": [
+        "dithering"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "ASCII / Terminal",
+      "category": "스타일",
+      "sourceId": "ascii",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#ascii",
+      "decision": "L",
+      "targetIds": [
+        "terminal-style"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Bauhaus / Geometric",
+      "category": "스타일",
+      "sourceId": "bauhaus",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#bauhaus",
+      "decision": "L",
+      "targetIds": [
+        "bauhaus"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Swiss Style",
+      "category": "스타일",
+      "sourceId": "swiss",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#swiss",
+      "decision": "L",
+      "targetIds": [
+        "swiss-style"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Memphis Design",
+      "category": "스타일",
+      "sourceId": "memphis",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#memphis",
+      "decision": "L",
+      "targetIds": [
+        "memphis"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Hand-drawn / Doodle",
+      "category": "스타일",
+      "sourceId": "handdrawn",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#handdrawn",
+      "decision": "L",
+      "targetIds": [
+        "hand-drawn"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Torn Paper / Collage",
+      "category": "스타일",
+      "sourceId": "collage",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#collage",
+      "decision": "L",
+      "targetIds": [
+        "collage"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Isometric",
+      "category": "스타일",
+      "sourceId": "isometric",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#isometric",
+      "decision": "L",
+      "targetIds": [
+        "isometric"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Skeuomorphism",
+      "category": "스타일",
+      "sourceId": "skeuo",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#skeuo",
+      "decision": "L",
+      "targetIds": [
+        "skeuomorphism"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Editorial / Magazine",
+      "category": "스타일",
+      "sourceId": "editorial",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#editorial",
+      "decision": "L",
+      "targetIds": [
+        "editorial"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Oversized Typography",
+      "category": "스타일",
+      "sourceId": "bigtype",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#bigtype",
+      "decision": "L",
+      "targetIds": [
+        "oversized-type"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Inflated / Puffy 3D",
+      "category": "스타일",
+      "sourceId": "inflated",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#inflated",
+      "decision": "L",
+      "targetIds": [
+        "puffy-3d"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Wireframe / Blueprint",
+      "category": "스타일",
+      "sourceId": "blueprint",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#blueprint",
+      "decision": "L",
+      "targetIds": [
+        "blueprint"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Dot / Grid Pattern",
+      "category": "스타일",
+      "sourceId": "pattern",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#pattern",
+      "decision": "I",
+      "targetIds": [
+        "dot-grid"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Progressive Blur",
+      "category": "스타일",
+      "sourceId": "progblur",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#progblur",
+      "decision": "L",
+      "targetIds": [
+        "progressive-blur"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Light Rays / God Rays",
+      "category": "스타일",
+      "sourceId": "lightrays",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#lightrays",
+      "decision": "E",
+      "targetIds": [
+        "beams"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Sticker Style",
+      "category": "스타일",
+      "sourceId": "sticker",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sticker",
+      "decision": "L",
+      "targetIds": [
+        "sticker-style"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Material Design",
+      "category": "스타일",
+      "sourceId": "material",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#material",
+      "decision": "L",
+      "targetIds": [
+        "material-design"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "iOS Style",
+      "category": "스타일",
+      "sourceId": "cupertino",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#cupertino",
+      "decision": "L",
+      "targetIds": [
+        "ios-guidelines"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Icon Style",
+      "category": "스타일",
+      "sourceId": "iconstyle",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#iconstyle",
+      "decision": "L",
+      "targetIds": [
+        "icon-style"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Toss-like Clean UI",
+      "category": "스타일",
+      "sourceId": "tossstyle",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#tossstyle",
+      "decision": "H",
+      "targetIds": [
+        "clean-financial-ui"
+      ],
+      "currentStatus": "deferred editorial decision",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Section Divider (Wave / Slant)",
+      "category": "스타일",
+      "sourceId": "sectiondivider",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sectiondivider",
+      "decision": "L",
+      "targetIds": [
+        "section-divider"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Text Highlight",
+      "category": "스타일",
+      "sourceId": "texthighlight",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#texthighlight",
+      "decision": "L",
+      "targetIds": [
+        "text-highlight"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Card Style",
+      "category": "스타일",
+      "sourceId": "cardstyle",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#cardstyle",
+      "decision": "E",
+      "targetIds": [
+        "card"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Kinetic Typography",
+      "category": "모션",
+      "sourceId": "kinetic",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#kinetic",
+      "decision": "N",
+      "targetIds": [
+        "kinetic-typography"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Text Scramble / Decode",
+      "category": "모션",
+      "sourceId": "scramble",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#scramble",
+      "decision": "N",
+      "targetIds": [
+        "text-scramble"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Word Rotate",
+      "category": "모션",
+      "sourceId": "wordrotate",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#wordrotate",
+      "decision": "N",
+      "targetIds": [
+        "word-rotate"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Text Reveal / Mask Reveal",
+      "category": "모션",
+      "sourceId": "textreveal",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#textreveal",
+      "decision": "N",
+      "targetIds": [
+        "text-reveal"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Shiny Text / Shimmer",
+      "category": "모션",
+      "sourceId": "shinytext",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#shinytext",
+      "decision": "N",
+      "targetIds": [
+        "shimmer"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Blur Fade / Blur-in",
+      "category": "모션",
+      "sourceId": "blurfade",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#blurfade",
+      "decision": "N",
+      "targetIds": [
+        "blur-fade"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Shape Morphing / Blob",
+      "category": "모션",
+      "sourceId": "morph",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#morph",
+      "decision": "I",
+      "targetIds": [
+        "blob"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Gooey / Metaball",
+      "category": "모션",
+      "sourceId": "gooey",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#gooey",
+      "decision": "N",
+      "targetIds": [
+        "gooey"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Particles / Confetti",
+      "category": "모션",
+      "sourceId": "confetti",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#confetti",
+      "decision": "E",
+      "targetIds": [
+        "particles"
+      ],
+      "currentStatus": "existing extension target; coverage requires separate verification",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Meteors / Shooting Stars",
+      "category": "모션",
+      "sourceId": "meteors",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#meteors",
+      "decision": "N",
+      "targetIds": [
+        "meteors"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Border Beam",
+      "category": "모션",
+      "sourceId": "borderbeam",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#borderbeam",
+      "decision": "N",
+      "targetIds": [
+        "border-beam"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Animated Beam",
+      "category": "모션",
+      "sourceId": "beam",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#beam",
+      "decision": "N",
+      "targetIds": [
+        "animated-beam"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Orbiting Circles",
+      "category": "모션",
+      "sourceId": "orbit",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#orbit",
+      "decision": "N",
+      "targetIds": [
+        "orbiting-elements"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "3D Tilt Card",
+      "category": "모션",
+      "sourceId": "tilt",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#tilt",
+      "decision": "I",
+      "targetIds": [
+        "tilt-card"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Card Flip",
+      "category": "모션",
+      "sourceId": "flip",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#flip",
+      "decision": "N",
+      "targetIds": [
+        "card-flip"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Magnetic Button",
+      "category": "모션",
+      "sourceId": "magnetic",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#magnetic",
+      "decision": "I",
+      "targetIds": [
+        "magnetic-button"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Glitch Effect",
+      "category": "모션",
+      "sourceId": "glitch",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#glitch",
+      "decision": "N",
+      "targetIds": [
+        "glitch"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Dispersion / Pixel Dissolve",
+      "category": "모션",
+      "sourceId": "dispersion",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dispersion",
+      "decision": "N",
+      "targetIds": [
+        "pixel-dissolve"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Scroll Progress",
+      "category": "모션",
+      "sourceId": "scrollprogress",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#scrollprogress",
+      "decision": "N",
+      "targetIds": [
+        "scroll-progress"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Scrollytelling / Sticky Scroll",
+      "category": "모션",
+      "sourceId": "scrollytelling",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#scrollytelling",
+      "decision": "N",
+      "targetIds": [
+        "scrollytelling"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Dock Magnification",
+      "category": "모션",
+      "sourceId": "dock",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dock",
+      "decision": "N",
+      "targetIds": [
+        "dock-magnification"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Line Drawing (SVG Path)",
+      "category": "모션",
+      "sourceId": "linedraw",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#linedraw",
+      "decision": "N",
+      "targetIds": [
+        "svg-line-drawing"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Ken Burns Effect",
+      "category": "모션",
+      "sourceId": "kenburns",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#kenburns",
+      "decision": "I",
+      "targetIds": [
+        "ken-burns"
+      ],
+      "currentStatus": "existing counterpart; full semantic scope not re-audited",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Squash & Stretch",
+      "category": "모션",
+      "sourceId": "squash",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#squash",
+      "decision": "N",
+      "targetIds": [
+        "squash-stretch"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Page / View Transition",
+      "category": "모션",
+      "sourceId": "viewtransition",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#viewtransition",
+      "decision": "N",
+      "targetIds": [
+        "view-transition"
+      ],
+      "currentStatus": "registered/published",
+      "targetIdsRegistered": true
+    },
+    {
+      "name": "Liquid Fill / Wave",
+      "category": "모션",
+      "sourceId": "liquidfill",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#liquidfill",
+      "decision": "N",
+      "targetIds": [
+        "liquid-fill"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Lottie Animation",
+      "category": "모션",
+      "sourceId": "lottie",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#lottie",
+      "decision": "N",
+      "targetIds": [
+        "lottie-animation"
+      ],
+      "currentStatus": "not implemented",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Padding / Margin / Gap",
+      "category": "디자인 기본",
+      "sourceId": "spacing",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#spacing",
+      "decision": "L",
+      "targetIds": [
+        "spacing"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Whitespace",
+      "category": "디자인 기본",
+      "sourceId": "whitespace",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#whitespace",
+      "decision": "L",
+      "targetIds": [
+        "whitespace"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Typography",
+      "category": "디자인 기본",
+      "sourceId": "typography",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#typography",
+      "decision": "L",
+      "targetIds": [
+        "typography"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Line Height / Letter Spacing",
+      "category": "디자인 기본",
+      "sourceId": "lineheight",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#lineheight",
+      "decision": "L",
+      "targetIds": [
+        "type-spacing"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Visual Hierarchy",
+      "category": "디자인 기본",
+      "sourceId": "hierarchy",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#hierarchy",
+      "decision": "L",
+      "targetIds": [
+        "visual-hierarchy"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Contrast",
+      "category": "디자인 기본",
+      "sourceId": "contrast",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#contrast",
+      "decision": "L",
+      "targetIds": [
+        "contrast"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Alignment",
+      "category": "디자인 기본",
+      "sourceId": "alignment",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#alignment",
+      "decision": "L",
+      "targetIds": [
+        "alignment"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "CTA (Call to Action)",
+      "category": "디자인 기본",
+      "sourceId": "cta",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#cta",
+      "decision": "L",
+      "targetIds": [
+        "call-to-action"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Viewport (vh / vw)",
+      "category": "디자인 기본",
+      "sourceId": "viewport",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#viewport",
+      "decision": "L",
+      "targetIds": [
+        "viewport-units"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Breakpoint",
+      "category": "디자인 기본",
+      "sourceId": "breakpoint",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#breakpoint",
+      "decision": "L",
+      "targetIds": [
+        "breakpoints"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Flexbox / CSS Grid",
+      "category": "디자인 기본",
+      "sourceId": "flexgrid",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#flexgrid",
+      "decision": "L",
+      "targetIds": [
+        "flex-grid"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Z-index / Layer",
+      "category": "디자인 기본",
+      "sourceId": "zindex",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#zindex",
+      "decision": "L",
+      "targetIds": [
+        "stacking"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Aspect Ratio",
+      "category": "디자인 기본",
+      "sourceId": "ratio",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#ratio",
+      "decision": "L",
+      "targetIds": [
+        "aspect-ratio"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Favicon",
+      "category": "디자인 기본",
+      "sourceId": "favicon",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#favicon",
+      "decision": "L",
+      "targetIds": [
+        "favicon"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "OG Image (Open Graph)",
+      "category": "디자인 기본",
+      "sourceId": "og",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#og",
+      "decision": "L",
+      "targetIds": [
+        "open-graph"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Design System / Tokens",
+      "category": "디자인 기본",
+      "sourceId": "designsystem",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#designsystem",
+      "decision": "L",
+      "targetIds": [
+        "design-tokens"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Spacing Scale (8pt Grid)",
+      "category": "디자인 기본",
+      "sourceId": "spacingscale",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#spacingscale",
+      "decision": "L",
+      "targetIds": [
+        "spacing-scale"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "UI States",
+      "category": "디자인 기본",
+      "sourceId": "uistates",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#uistates",
+      "decision": "L",
+      "targetIds": [
+        "ui-states"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Truncate / Line Clamp",
+      "category": "디자인 기본",
+      "sourceId": "truncate",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#truncate",
+      "decision": "L",
+      "targetIds": [
+        "text-truncation"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Touch Target Size",
+      "category": "디자인 기본",
+      "sourceId": "touchtarget",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#touchtarget",
+      "decision": "L",
+      "targetIds": [
+        "target-size"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Safe Area",
+      "category": "디자인 기본",
+      "sourceId": "safearea",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#safearea",
+      "decision": "L",
+      "targetIds": [
+        "safe-area"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Accessibility (a11y)",
+      "category": "디자인 기본",
+      "sourceId": "a11y",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#a11y",
+      "decision": "L",
+      "targetIds": [
+        "accessibility"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Wireframe → Mockup → Prototype",
+      "category": "디자인 기본",
+      "sourceId": "wireframe",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#wireframe",
+      "decision": "L",
+      "targetIds": [
+        "design-deliverables"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Microcopy",
+      "category": "디자인 기본",
+      "sourceId": "microcopy",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#microcopy",
+      "decision": "L",
+      "targetIds": [
+        "microcopy"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Overlay / Backdrop",
+      "category": "디자인 기본",
+      "sourceId": "overlay",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#overlay",
+      "decision": "L",
+      "targetIds": [
+        "overlay-backdrop"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Position (fixed / sticky / absolute)",
+      "category": "디자인 기본",
+      "sourceId": "position",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#position",
+      "decision": "L",
+      "targetIds": [
+        "positioning"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Overflow",
+      "category": "디자인 기본",
+      "sourceId": "overflow",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#overflow",
+      "decision": "L",
+      "targetIds": [
+        "overflow"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Units (px / rem / % / vh)",
+      "category": "디자인 기본",
+      "sourceId": "units",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#units",
+      "decision": "L",
+      "targetIds": [
+        "css-units"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Semantic Colors",
+      "category": "디자인 기본",
+      "sourceId": "semantic",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#semantic",
+      "decision": "L",
+      "targetIds": [
+        "semantic-colors"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Font Weight",
+      "category": "디자인 기본",
+      "sourceId": "fontweight",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fontweight",
+      "decision": "L",
+      "targetIds": [
+        "font-weight"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Size Variants (sm / md / lg)",
+      "category": "디자인 기본",
+      "sourceId": "sizes",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sizes",
+      "decision": "L",
+      "targetIds": [
+        "size-variants"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Mobile First",
+      "category": "디자인 기본",
+      "sourceId": "mobilefirst",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#mobilefirst",
+      "decision": "L",
+      "targetIds": [
+        "mobile-first"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Color Code (HEX / RGB)",
+      "category": "디자인 기본",
+      "sourceId": "colorcode",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#colorcode",
+      "decision": "L",
+      "targetIds": [
+        "color-formats"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Layout Shift",
+      "category": "디자인 기본",
+      "sourceId": "layoutshift",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#layoutshift",
+      "decision": "L",
+      "targetIds": [
+        "layout-shift"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    },
+    {
+      "name": "Word Break (keep-all)",
+      "category": "디자인 기본",
+      "sourceId": "wordbreak",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#wordbreak",
+      "decision": "L",
+      "targetIds": [
+        "word-break"
+      ],
+      "currentStatus": "deferred learning content",
+      "targetIdsRegistered": false
+    }
+  ]
+}

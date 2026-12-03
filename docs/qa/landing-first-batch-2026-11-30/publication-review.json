@@ -1,0 +1,28 @@
+{
+  "applied": false,
+  "digest": "c94dca28a9afbd5a4f0038da6bf0a3b3fb2234666419c6c47c47337e4a89093d",
+  "candidates": [
+    {
+      "id": "testimonial",
+      "demoId": "testimonial",
+      "english": "Testimonial",
+      "revision": 1
+    },
+    {
+      "id": "logo-cloud",
+      "demoId": "logo-cloud",
+      "english": "Logo Cloud",
+      "revision": 1
+    },
+    {
+      "id": "stats-section",
+      "demoId": "stats-section",
+      "english": "Stats Section",
+      "revision": 1
+    }
+  ],
+  "skipped": [],
+  "publicBefore": 137,
+  "publicAfter": 137,
+  "checkpoint": null
+}

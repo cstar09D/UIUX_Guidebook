@@ -1,0 +1,74 @@
+[
+  {
+    "width": 1800,
+    "mobile": false,
+    "name": "달력 탐색",
+    "selected": "2026-11-19"
+  },
+  {
+    "width": 1800,
+    "mobile": false,
+    "name": "예약 불가",
+    "selected": "2026-11-27"
+  },
+  {
+    "width": 1800,
+    "mobile": false,
+    "name": "날짜 적용",
+    "selected": "2026-11-19"
+  },
+  {
+    "width": 1800,
+    "mobile": true,
+    "name": "달력 탐색",
+    "selected": "2026-11-19"
+  },
+  {
+    "width": 1800,
+    "mobile": true,
+    "name": "예약 불가",
+    "selected": "2026-11-27"
+  },
+  {
+    "width": 1800,
+    "mobile": true,
+    "name": "날짜 적용",
+    "selected": "2026-11-19"
+  },
+  {
+    "width": 1000,
+    "mobile": false,
+    "name": "달력 탐색",
+    "selected": "2026-11-19"
+  },
+  {
+    "width": 1000,
+    "mobile": false,
+    "name": "예약 불가",
+    "selected": "2026-11-27"
+  },
+  {
+    "width": 1000,
+    "mobile": false,
+    "name": "날짜 적용",
+    "selected": "2026-11-19"
+  },
+  {
+    "width": 1000,
+    "mobile": true,
+    "name": "달력 탐색",
+    "selected": "2026-11-19"
+  },
+  {
+    "width": 1000,
+    "mobile": true,
+    "name": "예약 불가",
+    "selected": "2026-11-27"
+  },
+  {
+    "width": 1000,
+    "mobile": true,
+    "name": "날짜 적용",
+    "selected": "2026-11-19"
+  }
+]

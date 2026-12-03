@@ -1,0 +1,392 @@
+[
+  {
+    "id": "typewriter",
+    "samples": [
+      {
+        "value": "작",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "작은 아이",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "작은 아이디어를 ",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "작은 아이디어를 기록하세요",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "작은 아이디어를 기록하세요.",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "작은 아이디어를 기록하세요.",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "작은 아이디어를 기록하세요.",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "작은 아이디어를",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "작",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      }
+    ],
+    "resumed": [
+      "작은 아이",
+      "작은 아이디어를 ",
+      "작은 아이디어를 기록하세",
+      "작은 아이디어를 기록하세요.",
+      "작은 아이디어를 기록하세요.",
+      "작은 아이디어를 기록하세요.",
+      "작은 아이디어를 기",
+      "작은 "
+    ]
+  },
+  {
+    "id": "fade-transition",
+    "samples": [
+      {
+        "value": "1",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "1",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "0",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "0",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "1",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "1",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "1",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "0.222578",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "0",
+        "centerX": 0.0085601806640625,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      }
+    ],
+    "resumed": [
+      "0.979814",
+      "1",
+      "1",
+      "0.964762",
+      "0",
+      "0",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "id": "count-up",
+    "samples": [
+      {
+        "value": "12,400",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "12,400",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "12,400",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "12,400",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "1,187",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "9,487",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "12,185",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "12,400",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "12,400",
+        "centerX": 0.008544921875,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      }
+    ],
+    "resumed": [
+      "12,400",
+      "12,400",
+      "2,571",
+      "10,138",
+      "12,273",
+      "12,400",
+      "12,400",
+      "12,400"
+    ]
+  },
+  {
+    "id": "lazy-loading",
+    "samples": [
+      {
+        "value": "274:loaded,loaded,loaded,loaded",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "274:loaded,loaded,loaded,loaded",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "274:loaded,loaded,loaded,loaded",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "274:loaded,loaded,loaded,loaded",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "274:loaded,loaded,loaded,loaded",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "0:loaded,loaded,before-entry,before-entry",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "0:loaded,loaded,before-entry,before-entry",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "0:loaded,loaded,before-entry,before-entry",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      },
+      {
+        "value": "0:loaded,loaded,before-entry,before-entry",
+        "centerX": 0.00048828125,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 18779
+      }
+    ],
+    "resumed": [
+      "165:loaded,loaded,loaded,loaded",
+      "274:loaded,loaded,loaded,loaded",
+      "274:loaded,loaded,loaded,loaded",
+      "274:loaded,loaded,loaded,loaded",
+      "274:loaded,loaded,loaded,loaded",
+      "274:loaded,loaded,loaded,loaded",
+      "274:loaded,loaded,loaded,loaded",
+      "0:loading,loading,before-entry,before-entry"
+    ]
+  },
+  {
+    "id": "smooth-scroll",
+    "samples": [
+      {
+        "value": 38,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      },
+      {
+        "value": 506,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      },
+      {
+        "value": 506,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      },
+      {
+        "value": 506,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      },
+      {
+        "value": 291,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      },
+      {
+        "value": 260,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      },
+      {
+        "value": 260,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      },
+      {
+        "value": 254,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      },
+      {
+        "value": 0,
+        "centerX": 0.00048065185546875,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 18867
+      }
+    ],
+    "resumed": [
+      0,
+      0,
+      3,
+      506,
+      506,
+      506,
+      335,
+      260
+    ]
+  }
+]

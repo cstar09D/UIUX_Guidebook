@@ -1,0 +1,102 @@
+{
+  "publicCount": 137,
+  "total": 153,
+  "results": [
+    {
+      "id": "fade-transition",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 480
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 480
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 480
+      }
+    },
+    {
+      "id": "typewriter",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 560
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 560
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 560
+      }
+    },
+    {
+      "id": "count-up",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 480
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 480
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 480
+      }
+    },
+    {
+      "id": "lazy-loading",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 540
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 560
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 560
+      }
+    },
+    {
+      "id": "smooth-scroll",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 540
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 560
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 560
+      }
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,95 @@
+{
+  "results": [
+    {
+      "width": 1024,
+      "device": "PC",
+      "mode": "live",
+      "state": "menu",
+      "left": 0,
+      "right": 1024,
+      "bottom": 720,
+      "height": 720,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    {
+      "width": 1024,
+      "device": "PC",
+      "mode": "live",
+      "state": "share",
+      "left": 0,
+      "right": 1024,
+      "bottom": 720,
+      "height": 720,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    {
+      "width": 1024,
+      "device": "PC",
+      "mode": "live",
+      "state": "rename",
+      "left": 0,
+      "right": 1024,
+      "bottom": 720,
+      "height": 720,
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    {
+      "width": 1024,
+      "device": "PC",
+      "mode": "observation",
+      "left": 0,
+      "right": 1024,
+      "bottom": 720.0955810546875,
+      "height": 720
+    },
+    {
+      "width": 360,
+      "device": "모바일",
+      "mode": "live",
+      "state": "menu",
+      "left": 0,
+      "right": 360,
+      "bottom": 760,
+      "height": 760,
+      "scrollWidth": 360,
+      "clientWidth": 360
+    },
+    {
+      "width": 360,
+      "device": "모바일",
+      "mode": "live",
+      "state": "share",
+      "left": 0,
+      "right": 360,
+      "bottom": 760,
+      "height": 760,
+      "scrollWidth": 360,
+      "clientWidth": 360
+    },
+    {
+      "width": 360,
+      "device": "모바일",
+      "mode": "live",
+      "state": "rename",
+      "left": 0,
+      "right": 360,
+      "bottom": 760,
+      "height": 760,
+      "scrollWidth": 360,
+      "clientWidth": 360
+    },
+    {
+      "width": 360,
+      "device": "모바일",
+      "mode": "observation",
+      "left": 0,
+      "right": 360,
+      "bottom": 760.00048828125,
+      "height": 760
+    }
+  ],
+  "errors": []
+}

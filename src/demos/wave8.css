@@ -1,0 +1,454 @@
+/* A single fixed composition is shared by the catalog, observation and live UI. */
+.w8-scene {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 18px 0;
+  background: transparent;
+}
+.w8-shell {
+  width: 600px;
+  max-width: calc(100% - 32px);
+  height: 580px;
+  padding: 24px;
+  border: 1px solid #dbe5f4;
+  border-radius: 18px;
+  background: #fff;
+  color: #2d4260;
+  font:
+    14px/1.65 Arial,
+    "Apple SD Gothic Neo",
+    "Malgun Gothic",
+    sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+}
+.w8-shell * {
+  box-sizing: border-box;
+}
+.w8-shell h2 {
+  font-size: 23px;
+  line-height: 1.4;
+  margin: 0;
+  letter-spacing: -0.03em;
+  color: #263a56;
+}
+.w8-shell h3 {
+  font-size: 21px;
+  line-height: 1.45;
+  margin: 0;
+  color: #263a56;
+  letter-spacing: -0.025em;
+}
+.w8-shell p {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+  color: #7086a6;
+  overflow-wrap: anywhere;
+}
+.w8-eyebrow {
+  font-size: 10px;
+  line-height: 1.3;
+  letter-spacing: 0.12em;
+  color: #7690b6;
+  font-weight: 700;
+}
+.w8-help {
+  min-height: 45px;
+}
+.w8-stage {
+  height: 240px;
+  flex: none;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: #f5f8ff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.w8-controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  min-height: 40px;
+}
+.w8-shell button,
+.w8-shell a {
+  font: inherit;
+  font-size: 13px;
+  line-height: 20px;
+  min-height: 40px;
+  padding: 9px 12px;
+  background: #fff;
+  border: 1px solid #cfdcf1;
+  border-radius: 8px;
+  color: #3f618e;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.w8-shell button.w8-primary {
+  background: #2865ed;
+  border-color: #2865ed;
+  color: white;
+}
+.w8-shell button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.w8-shell :focus-visible {
+  outline: 3px solid #3478ed;
+  outline-offset: 3px;
+}
+.w8-shell p.w8-status {
+  height: 42px;
+  flex: none;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: auto;
+}
+.w8-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  min-height: 26px;
+  color: #637fa4;
+  white-space: nowrap;
+}
+.w8-option input {
+  margin: 0;
+  accent-color: #2865ed;
+}
+.w8-option input[type="range"] {
+  width: 92px;
+  min-width: 0;
+  height: 26px;
+}
+.w8-story {
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid #dae4f6;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.w8-story img {
+  display: block;
+  width: 100%;
+  height: 115px;
+  object-fit: cover;
+}
+.w8-story > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 18px;
+}
+.w8-story h3 {
+  font-size: 19px;
+}
+.w8-goo-stage {
+  padding: 0;
+  background: #eef3ff;
+}
+.w8-goo-stage svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.w8-night {
+  background: #101b38
+    radial-gradient(circle at 20% 22%, #7694ce 1px, transparent 2px);
+  background-size: 47px 61px;
+  color: white;
+}
+.w8-meteor-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.w8-meteor-layer i {
+  position: absolute;
+  display: block;
+  width: 75px;
+  height: 2px;
+  background: linear-gradient(90deg, white, transparent);
+  transform: rotate(-45deg);
+  transform-origin: left center;
+  opacity: 0;
+}
+.w8-meteor-layer i:before {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: white;
+  top: -1px;
+  left: 0;
+}
+.w8-night-content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  padding: 8px 16px;
+}
+.w8-night-content h3 {
+  font-size: 28px;
+  color: #fff;
+  line-height: 1.4;
+}
+.w8-night-content .w8-eyebrow {
+  color: #b6c8ef;
+}
+.w8-night-content a {
+  color: #142646;
+  background: #edf4ff;
+  border-color: #edf4ff;
+}
+.w8-shell .w8-link-note {
+  display: none;
+}
+.w8-shell .w8-link-note:target {
+  display: block;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.w8-night-content p.w8-link-note {
+  color: #c4d3f0;
+}
+.w8-border-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  height: 214px;
+  border-radius: 18px;
+  padding: 24px;
+  background: #fff;
+}
+.w8-border-card > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.w8-border-card > a {
+  align-self: flex-start;
+}
+.w8-badge {
+  font-size: 11px;
+  color: #486dd4;
+  line-height: 1.5;
+}
+.w8-network {
+  justify-content: space-between;
+  padding: 34px 20px;
+  gap: 18px;
+}
+.w8-network > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.w8-node {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  width: 120px;
+  height: 130px;
+  flex: none;
+  background: #fff;
+  border: 1px solid #cfdbef;
+  border-radius: 14px;
+}
+.w8-node > span {
+  color: #7591bc;
+  font-size: 12px;
+}
+.w8-node strong {
+  font-size: 18px;
+  line-height: 1.4;
+}
+.w8-node small {
+  font-size: 11px;
+  line-height: 1.4;
+  color: #7186a5;
+}
+.w8-node[data-active="true"] {
+  border-color: #718ff1;
+  box-shadow: 0 0 0 2px #e7edff;
+}
+.w8-direction {
+  position: absolute;
+  right: -26px;
+  top: calc(50% - 12px);
+  font-size: 18px;
+  line-height: 24px;
+  color: #5d7fb2;
+}
+.w8-scene.is-preview {
+  width: 320px;
+  height: 200px;
+  min-height: 200px;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+}
+.w8-scene.is-preview > .w8-shell {
+  position: absolute;
+  left: var(--w8-x, 16px);
+  top: var(--w8-y, 10px);
+  width: 600px;
+  max-width: none;
+  transform-origin: top left;
+  transform: scale(var(--w8-fit, 0.28));
+}
+@media (max-width: 520px) {
+  .w8-shell {
+    padding: 18px;
+    gap: 10px;
+    height: 640px;
+  }
+  .w8-shell h2 {
+    font-size: 20px;
+  }
+  .w8-help {
+    min-height: 55px;
+  }
+  .w8-stage {
+    height: 260px;
+    padding: 12px;
+  }
+  .w8-shell h3 {
+    font-size: 18px;
+  }
+  .w8-controls {
+    gap: 8px;
+  }
+  .w8-shell button {
+    padding: 9px 10px;
+  }
+  .w8-shell p.w8-status {
+    height: 40px;
+  }
+  .w8-story > div {
+    padding: 12px;
+  }
+  .w8-network {
+    flex-direction: column;
+    padding: 14px 24px;
+    gap: 18px;
+  }
+  .w8-node {
+    width: 172px;
+    height: 64px;
+    display: grid;
+    grid-template-columns: 28px 1fr;
+    gap: 2px 10px;
+    padding: 10px 16px;
+    align-content: center;
+    text-align: left;
+  }
+  .w8-node > span {
+    grid-row: span 2;
+  }
+  .w8-node strong {
+    font-size: 15px;
+    line-height: 1.3;
+  }
+  .w8-direction {
+    right: calc(50% - 12px);
+    top: auto;
+    bottom: -23px;
+    transform: rotate(90deg);
+  }
+  .w8-night-content {
+    padding: 6px;
+  }
+  .w8-night-content h3 {
+    font-size: 25px;
+  }
+  .w8-border-card {
+    padding: 20px;
+    height: 236px;
+    gap: 12px;
+  }
+  .w8-goo-stage {
+    padding: 0;
+  }
+}
+
+.w8-orbit {
+  position: relative;
+  width: 200px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+}
+.w8-orbit-track {
+  position: absolute;
+  inset: 7%;
+  border: 1px dashed #91a9d6;
+  border-radius: 50%;
+}
+.w8-orbit-track + .w8-orbit-track { inset: 26%; }
+.w8-orbit strong, .w8-orbit span {
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border: 1px solid #b8c9ea;
+  border-radius: 10px;
+  color: #254b89;
+}
+.w8-orbit strong { padding: 4px 5px; font-size: 11px; }
+.w8-orbit span {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  transform: translate(-50%, -50%);
+}
+.w8-flip-stage { perspective: 900px; overflow: visible; }
+.w8-flip-card {
+  position: relative;
+  width: min(100%, 320px);
+  height: 172px;
+  transform-style: preserve-3d;
+}
+.w8-flip-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid #b8c9ea;
+  backface-visibility: hidden;
+}
+.w8-flip-back { transform: rotateY(180deg); background: #e5edff; }

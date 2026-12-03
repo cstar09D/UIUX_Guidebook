@@ -1,0 +1,379 @@
+[
+  {
+    "id": "bottom-sheet",
+    "time": 0,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 14,
+      "y": 139.171875,
+      "w": 69.71875,
+      "h": 22.59375
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 218.3249969482422,
+      "w": 320,
+      "h": 183.25001525878906
+    }
+  },
+  {
+    "id": "bottom-sheet",
+    "time": 500,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 14,
+      "y": 139.171875,
+      "w": 69.71875,
+      "h": 22.59375
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 218.3249969482422,
+      "w": 320,
+      "h": 183.25001525878906
+    }
+  },
+  {
+    "id": "bottom-sheet",
+    "time": 1100,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 14,
+      "y": 139.171875,
+      "w": 69.71875,
+      "h": 22.59375
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 16.75,
+      "w": 320,
+      "h": 183.25
+    }
+  },
+  {
+    "id": "bottom-sheet",
+    "time": 1900,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 14,
+      "y": 139.171875,
+      "w": 69.71875,
+      "h": 22.59375
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 16.75,
+      "w": 320,
+      "h": 183.25
+    }
+  },
+  {
+    "id": "bottom-sheet",
+    "time": 2600,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 14,
+      "y": 139.171875,
+      "w": 69.71875,
+      "h": 22.59375
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 218.17355346679688,
+      "w": 320,
+      "h": 183.25
+    }
+  },
+  {
+    "id": "bottom-sheet",
+    "time": 3500,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 14,
+      "y": 139.171875,
+      "w": 69.71875,
+      "h": 22.59375
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 218.3249969482422,
+      "w": 320,
+      "h": 183.25001525878906
+    }
+  },
+  {
+    "id": "navigation-drawer",
+    "time": 0,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 12,
+      "y": 45.59375,
+      "w": 296,
+      "h": 142.40625
+    },
+    "inside": true,
+    "layer": null
+  },
+  {
+    "id": "navigation-drawer",
+    "time": 500,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 12,
+      "y": 45.59375,
+      "w": 296,
+      "h": 142.40625
+    },
+    "inside": true,
+    "layer": null
+  },
+  {
+    "id": "navigation-drawer",
+    "time": 1100,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 12,
+      "y": 45.59375,
+      "w": 296,
+      "h": 142.40625
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 200
+    }
+  },
+  {
+    "id": "navigation-drawer",
+    "time": 1900,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 12,
+      "y": 45.59375,
+      "w": 296,
+      "h": 142.40625
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 200
+    }
+  },
+  {
+    "id": "navigation-drawer",
+    "time": 2600,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 12,
+      "y": 45.59375,
+      "w": 296,
+      "h": 142.40625
+    },
+    "inside": true,
+    "layer": {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 200
+    }
+  },
+  {
+    "id": "navigation-drawer",
+    "time": 3500,
+    "root": {
+      "w": 320,
+      "h": 200
+    },
+    "target": {
+      "x": 12,
+      "y": 45.59375,
+      "w": 296,
+      "h": 142.40625
+    },
+    "inside": true,
+    "layer": null
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "React",
+    "width": 1024,
+    "before": {
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 760
+    },
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "width": 230,
+      "height": 760
+    },
+    "after": {
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 760
+    },
+    "effective": "pattern-drawer-layout mode-sidebar"
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "React",
+    "width": 1024,
+    "sheet": {
+      "x": 0,
+      "y": 401.8125,
+      "width": 1024,
+      "height": 358.1875
+    }
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "React",
+    "width": 360,
+    "before": {
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 760
+    },
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "width": 230,
+      "height": 760
+    },
+    "after": {
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 760
+    },
+    "effective": "pattern-drawer-layout mode-modal"
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "React",
+    "width": 360,
+    "sheet": {
+      "x": 0,
+      "y": 403.109375,
+      "width": 360,
+      "height": 356.890625
+    }
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "HTML",
+    "width": 1024,
+    "before": {
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 760
+    },
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "width": 230,
+      "height": 760
+    },
+    "after": {
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 760
+    },
+    "effective": "pattern-drawer-layout mode-sidebar"
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "HTML",
+    "width": 1024,
+    "sheet": {
+      "x": 0,
+      "y": 401.8125,
+      "width": 1024,
+      "height": 358.1875
+    }
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "HTML",
+    "width": 360,
+    "before": {
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 760
+    },
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "width": 230,
+      "height": 760
+    },
+    "after": {
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 760
+    },
+    "effective": "pattern-drawer-layout mode-modal"
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "HTML",
+    "width": 360,
+    "sheet": {
+      "x": 0,
+      "y": 403.109375,
+      "width": 360,
+      "height": 356.890625
+    }
+  }
+]

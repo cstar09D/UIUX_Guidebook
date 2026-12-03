@@ -1,0 +1,34 @@
+{
+  "applied": false,
+  "digest": "f19d036e029c3d9023bf8cb14e250340e5c2967bb1491974fe9764fff0f12c65",
+  "candidates": [
+    {
+      "id": "error-page",
+      "demoId": "error-page",
+      "english": "404 / Error Page",
+      "revision": 1
+    },
+    {
+      "id": "onboarding",
+      "demoId": "onboarding",
+      "english": "Onboarding Screens",
+      "revision": 1
+    },
+    {
+      "id": "rich-text-editor",
+      "demoId": "rich-text-editor",
+      "english": "Rich Text Editor",
+      "revision": 1
+    },
+    {
+      "id": "social-login",
+      "demoId": "social-login",
+      "english": "Social Login Button",
+      "revision": 1
+    }
+  ],
+  "skipped": [],
+  "publicBefore": 137,
+  "publicAfter": 137,
+  "checkpoint": null
+}

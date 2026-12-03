@@ -72,7 +72,7 @@ export const foundationMarkup = {
             `<button type="button" data-tone="${key}" aria-pressed="${key === "info"}">${name}</button>`,
         )
         .join("") +
-      '</div><section id="inline-message" class="foundation-inline-alert tone-info" role="status" aria-busy="false"><span id="inline-icon" class="foundation-alert-icon" aria-hidden="true">i</span><div><strong id="inline-title">공동 편집 안내</strong><p id="inline-body">변경 내용은 팀원과 함께 확인할 수 있어요.</p><button id="inline-retry" type="button" hidden>다시 시도</button></div></section><label class="foundation-option"><input id="inline-failure" type="checkbox">재시도도 실패</label><p class="foundation-description">관련 작업 가까이에 남아 있는 메시지예요.</p>',
+      '</div><section id="inline-message" class="foundation-inline-alert tone-info" role="status" aria-busy="false"><span id="inline-icon" class="foundation-alert-icon" aria-hidden="true">i</span><div><strong id="inline-title">공동 편집 안내</strong><p id="inline-body">변경 내용은 팀원과 함께 확인할 수 있어요.</p><button id="inline-retry" type="button" hidden>다시 시도</button></div></section><label class="foundation-option" hidden><input id="inline-failure" type="checkbox">재시도도 실패</label><p class="foundation-description">관련 작업 가까이에 남아 있는 메시지예요.</p>',
   ),
 };
 const shareMarkup =
@@ -585,6 +585,8 @@ function setupInlineAlert() {
     body.textContent = message[1];
     icon.textContent = message[2];
     retry.hidden = tone !== "error";
+    failure.closest("label").hidden = tone !== "error";
+    if (tone !== "error") failure.checked = false;
     buttons.forEach((button) =>
       button.setAttribute("aria-pressed", String(button.dataset.tone === tone)),
     );

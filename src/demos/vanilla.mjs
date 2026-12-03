@@ -1,3 +1,9 @@
+import { wave8Markup, wave8Script } from "./wave8-vanilla.mjs";
+import { wave7Markup, wave7Script } from "./wave7-vanilla.mjs";
+import { wave6Markup, wave6Script } from "./wave6-vanilla.mjs";
+import { wave5Markup, wave5Script } from "./wave5-vanilla.mjs";
+import { wave4Markup, wave4Script } from "./wave4-vanilla.mjs";
+import { landingMarkup, landingScript } from "./landing-vanilla.mjs";
 import { wave3Markup, wave3Script } from "./wave3-vanilla.mjs";
 import { wave2Markup, wave2Script } from "./wave2-vanilla.mjs";
 import { readFileSync } from "node:fs";
@@ -57,11 +63,7 @@ export const markup = {
     ) +
     '<dialog class="demo-dialog modal-window" id="dialog" aria-labelledby="title"><button class="demo-close" data-close aria-label="모달 닫기"><svg class="demo-close-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button><span class="demo-symbol">✦</span><h2 id="title">작업 공간 설정</h2><p>함께 일하는 공간에 이름을 지어주세요.</p><label class="demo-label">공간 이름<input id="name" value="나의 작업 공간" data-hard-limit="30"></label><div class="demo-actions"><button data-close>취소</button><button id="save" class="demo-primary">변경 저장</button></div></dialog>',
   "bottom-sheet":
-    base(
-      "sheet",
-      "이번 주 디자인 노트",
-      '<p>노트를 어떻게 관리할까요?</p><button class="demo-primary" id="open">노트 메뉴 열기</button><p id="saved" role="status" class="demo-help">닫기 버튼 또는 핸들을 아래로 끌어보세요.</p>',
-    ) +
+    '<div class="scene scene-sheet"><div class="mock-app"><div class="mock-top"><span class="mock-brand"></span><span class="mock-dot"></span><span class="mock-dot"></span></div><div class="mock-lines"><i></i><i></i><i></i></div><div class="mock-card"><span class="mock-card-icon">▤</span><strong>이번 주 디자인 노트</strong><span id="sheet-location">방금 수정했어요</span><button class="mock-action" id="open">노트 메뉴 열기</button><button type="button" id="sheet-restore" hidden>보관 취소</button><span id="saved" role="status">노트 메뉴에서 작업을 선택하세요.</span></div></div>' +
     '<dialog class="demo-dialog demo-sheet" id="dialog" aria-labelledby="title"><div class="sheet-drag-area" id="handle"><i class="sheet-handle"></i></div><button class="demo-close" data-close aria-label="바텀시트 닫기"><svg class="demo-close-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18"/></svg></button><h2 id="title">노트 관리</h2><p>원하는 작업을 선택하세요.</p>' +
     ["공유하기", "이름 바꾸기", "보관하기"]
       .map(
@@ -70,7 +72,7 @@ export const markup = {
       )
       .join("") +
     shareSheetMarkup +
-    "</dialog>",
+    '<form id="sheet-rename" hidden><label class="demo-label">노트 이름<input id="sheet-name" value="이번 주 디자인 노트" maxlength="30" required data-hard-limit="30"></label><div class="demo-actions"><button type="button" id="sheet-rename-cancel">취소</button><button type="submit" class="demo-primary">이름 저장</button></div></form></dialog></div>',
   accordion:
     '<div class="scene scene-accordion"><div class="faq-wrap"><span class="demo-eyebrow">FREQUENT QUESTIONS</span><h2>자주 묻는 질문</h2><label class="demo-check"><input type="checkbox" id="multiple">여러 항목 동시에 열기</label><div class="faq-items">' +
     [
@@ -115,6 +117,9 @@ export const markup = {
 for (const id of ["modal", "bottom-sheet"])
   markup[id] =
     markup[id].replace("</div></div><dialog", "</div><dialog") + "</div>";
+markup["bottom-sheet"] = markup["bottom-sheet"]
+  .replace('<div class="mock-card">', '<header class="sheet-app-header"><strong>노트워크</strong><span>디자인 팀 작업 공간</span></header><aside class="sheet-app-sidebar"><strong>내 작업 공간</strong><p>모든 노트</p><small>팀과 아이디어를 정리해요</small></aside><main class="sheet-app-main"><h2>최근 수정한 노트</h2><div class="mock-card">')
+  .replace('</span></div><dialog', '</span></div><div class="sheet-app-related"><article><strong>아이디어 모음</strong><span>팀 공유 · 메모 8개</span></article><article><strong>회의 기록</strong><span>지난주 수정 · 메모 3개</span></article></div></main><dialog');
 markup.modal = markup.modal.replace(
   /<div class="demo-center">[\s\S]*?<\/div>/,
   '<div class="mock-app"><div class="mock-top"><span class="mock-brand"></span><span class="mock-dot"></span><span class="mock-dot"></span></div><div class="mock-lines"><i></i><i></i><i></i></div><strong class="modal-background-name">나의 작업 공간</strong><button class="mock-action modal-launch" id="open">작업 공간 설정</button><p id="saved" class="modal-background-status" role="status">작업 공간 설정에서 이름을 변경할 수 있어요.</p></div>',
@@ -174,7 +179,35 @@ function setupDialog(kind) {
     };
   else {
     const share = dialog.querySelector("#sheet-share"),
-      title = dialog.querySelector("h2");
+      rename = dialog.querySelector("#sheet-rename"),
+      nameInput = dialog.querySelector("#sheet-name"),
+      title = dialog.querySelector("h2"),
+      pageTitle = document.querySelector(".mock-card strong"),
+      restore = document.querySelector("#sheet-restore");
+    let noteName = "이번 주 디자인 노트";
+    const showRename = (value) => {
+      rename.hidden = !value;
+      share.hidden = true;
+      dialog.querySelectorAll("[data-choice]").forEach(x => x.hidden = value);
+      title.textContent = value ? "노트 이름 바꾸기" : "노트 관리";
+      if(value) { nameInput.value = noteName; nameInput.focus(); }
+    };
+    rename.onsubmit = (event) => {
+      event.preventDefault();
+      const value = nameInput.value.trim();
+      if(!value) { nameInput.focus(); return; }
+      noteName = value;
+      pageTitle.textContent = value;
+      document.querySelector("#saved").textContent = `노트 이름을 ‘${value}’로 변경했어요.`;
+      close();
+    };
+    dialog.querySelector("#sheet-rename-cancel").onclick = () => { showRename(false); dialog.querySelector("[data-choice]").focus(); };
+    restore.onclick = () => {
+      restore.hidden = true;
+      document.querySelector("#sheet-location").textContent = "최근 노트";
+      document.querySelector("#saved").textContent = "노트를 보관함에서 복원했어요.";
+    };
+    dialog.addEventListener("close", () => { rename.hidden = true; });
     const showShare = (value) => {
       share.hidden = !value;
       dialog
@@ -214,8 +247,10 @@ function setupDialog(kind) {
             share.querySelector("[data-share-service]").focus();
             return;
           }
-          document.querySelector("#saved").textContent =
-            b.dataset.choice + " 선택 완료";
+          if(b.dataset.choice === "이름 바꾸기") { showRename(true); return; }
+          document.querySelector("#sheet-location").textContent = "보관함에 있는 노트";
+          restore.hidden = false;
+          document.querySelector("#saved").textContent = "노트를 보관함으로 옮겼어요.";
           close();
         }),
     );
@@ -521,6 +556,12 @@ Object.assign(
   expansionMarkup,
   wave2Markup,
   wave3Markup,
+  landingMarkup,
+  wave4Markup,
+  wave5Markup,
+  wave6Markup,
+  wave7Markup,
+  wave8Markup,
   foundationMarkup,
   patternMarkup,
   advancedMarkup,
@@ -533,6 +574,12 @@ Object.assign(
   expansionScript,
   wave2Script,
   wave3Script,
+  landingScript,
+  wave4Script,
+  wave5Script,
+  wave6Script,
+  wave7Script,
+  wave8Script,
   foundationScript,
   patternScript,
   advancedScript,
@@ -562,5 +609,5 @@ for (const id of Object.keys(script)) {
       `(()=>{${selectEnhancer};${script[id]};enhanceDemoSelects(document.body);})();`;
 }
 export function vanillaDocument(id, css, reduced = false) {
-  return `<!doctype html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UI Notes 실행 예제</title><style>body{margin:0}button,input,select{font-family:inherit}[hidden]{display:none!important}${css}</style></head><body>${markup[id]}<script>window.__DEMO__={...window.__DEMO__,reduced:${reduced}};if(window.__DEMO__.reduced)document.querySelector('.scene').classList.add('is-reduced');${script[id]}<\/script></body></html>`;
+  return `<!doctype html>\n<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>UI Notes 실행 예제</title><style>body{margin:0;background:transparent}button,input,select{font-family:inherit}[hidden]{display:none!important}${css}</style></head><body>${markup[id]}<script>window.__DEMO__={...window.__DEMO__,reduced:${reduced}};if(window.__DEMO__.reduced)document.querySelector('.scene').classList.add('is-reduced');${script[id]}<\/script></body></html>`;
 }

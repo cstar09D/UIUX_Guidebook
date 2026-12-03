@@ -4,144 +4,106 @@ import { buildSync } from "esbuild";
 import { createRequire } from "node:module";
 import { runInNewContext } from "node:vm";
 const require = createRequire(import.meta.url);
-test("체험 상태 피드백은 다시 명령하지 않고 사용자 선택·새 프레임 복원만 전달한다", () => {
-  const React = require("react");
-  const sent = [];
-  const listeners = new Map();
-  const frameWindow = { postMessage: (data) => sent.push(data) };
-  const refs = [
-    { current: { contentWindow: frameWindow } },
-    { current: null },
-    { current: false },
-  ];
-  const state = [null, "test-nonce"];
-  const effectRecords = [];
-  let stateIndex = 0,
-    refIndex = 0,
-    effectIndex = 0,
-    pending = [];
+const output = buildSync({
+  stdin: {contents: `import Experience from './src/components/SimulationExperience';import styles from './src/generated/styles.json';export default Experience;export function setBuildVersion(value){styles.revision=value;}`,resolveDir:process.cwd()},
+  bundle: true,
+  platform: "node",
+  format: "cjs",
+  packages: "external",
+  write: false,
+}).outputFiles[0].text;
+function fixture() {
+  const React = require("react"),
+    sent = [],
+    listeners = new Map(),
+    frameWindow = { postMessage: (data) => sent.push(data) };
+  let memo;
   const hooks = {
     ...React,
-    useState() {
-      const index = stateIndex++;
-      return [
-        state[index],
-        (value) => {
-          if (index === 0) state[index] = value;
-        },
-      ];
+    useState: () => ["test-nonce", () => {}],
+    useRef: () => ({ current: { contentWindow: frameWindow } }),
+    useEffect: (fn) => {
+      fn();
     },
-    useRef() {
-      return refs[refIndex++];
-    },
-    useId() {
-      return "test-panel";
-    },
-    useMemo(fn) {
-      return fn();
-    },
-    useEffect(fn, deps = []) {
-      const i = effectIndex++;
-      const old = effectRecords[i];
-      if (!old || deps.some((v, j) => v !== old.deps[j]))
-        pending.push(() => {
-          old?.cleanup?.();
-          effectRecords[i] = { deps, cleanup: fn() };
-        });
-    },
+    useMemo: (fn,deps) => { if(!memo||deps.some((v,i)=>v!==memo.deps[i]))memo={deps:[...deps],value:fn()};return memo.value; },
   };
-  const output = buildSync({
-    entryPoints: ["src/components/SimulationExperience.tsx"],
-    bundle: true,
-    platform: "node",
-    format: "cjs",
-    packages: "external",
-    write: false,
-  }).outputFiles[0].text;
   const module = { exports: {} };
+  const document = {
+    hidden: false,
+    addEventListener: (k, fn) => listeners.set(k, fn),
+    removeEventListener: (k) => listeners.delete(k),
+  };
   runInNewContext(output, {
     module,
     exports: module.exports,
     require: (name) => (name === "react" ? hooks : require(name)),
     crypto: { randomUUID: () => "test-nonce" },
-    window: {
-      location: { origin: "http://localhost" },
-      addEventListener: (name, fn) => listeners.set(name, fn),
-      removeEventListener: (name) => listeners.delete(name),
-    },
-    document: {
-      hidden: false,
-      addEventListener() {},
-      removeEventListener() {},
-    },
+    window: { location: { origin: "http://localhost" } },
+    document,
   });
-  const element = module.exports.default({
-    id: "badge",
-    examples: [
-      { id: "overflow", label: "99개 초과" },
-      { id: "zero", label: "없음" },
-    ],
-    format: "react",
-    mobile: false,
-    reset: 0,
-  });
-  function render() {
-    stateIndex = 0;
-    refIndex = 0;
-    effectIndex = 0;
-    pending = [];
-    const tree = element.type(element.props);
-    pending.forEach((fn) => fn());
-    return tree;
-  }
-  function find(node, predicate) {
-    if (!node || typeof node !== "object") return null;
-    if (predicate(node)) return node;
-    for (const child of React.Children.toArray(node.props?.children)) {
-      const found = find(child, predicate);
-      if (found) return found;
+  return {
+    Experience: module.exports.default,
+    setBuildVersion: module.exports.setBuildVersion,
+    React,
+    sent,
+    listeners,
+    document,
+  };
+}
+function find(node, predicate, React) {
+  if (!node || typeof node !== "object") return [];
+  return [
+    ...(predicate(node) ? [node] : []),
+    ...React.Children.toArray(node.props?.children).flatMap((child) =>
+      find(child, predicate, React),
+    ),
+  ];
+}
+test("직접 체험은 두 코드 형식 모두 한 iframe을 유지하고 설명 화면으로 바뀌지 않는다", () => {
+  const { Experience, React } = fixture();
+  for (const format of ["react", "html"])
+    for (const id of ["bottom-sheet", "accordion", "badge", "date-picker"]) {
+      const element = Experience({ id, format, mobile: false });
+      const tree = element.type(element.props);
+      const frames = find(tree, (n) => n.type === "iframe", React);
+      assert.equal(frames.length, 1);
+      assert.ok(!frames[0].props.hidden);
+      assert.equal(frames[0].props.sandbox, "allow-scripts allow-forms");
+      assert.match(frames[0].props.srcDoc, /test-nonce/);
+      assert.equal(
+        find(
+          tree,
+          (n) =>
+            n.props?.className === "simulation-state-panel" ||
+            n.props?.["aria-label"] === "시뮬레이션 상태",
+          React,
+        ).length,
+        0,
+      );
     }
-    return null;
-  }
-  const tree = render();
-  const receive = () => listeners.get("message");
-  receive()({
-    source: frameWindow,
-    data: { nonce: "test-nonce", id: "badge", type: "demo:ready" },
-  });
-  receive()({
-    source: frameWindow,
-    data: {
-      nonce: "test-nonce",
-      id: "badge",
-      type: "demo:state",
-      state: "zero",
-    },
-  });
-  render();
-  assert.equal(state[0], "zero");
-  assert.equal(sent.filter((data) => data.command === "scenario").length, 0);
-  const selector = find(
-    tree,
-    (node) => node.props?.["aria-label"] === "시뮬레이션 상태",
-  );
-  selector.props.onChange({ target: { value: "overflow" } });
-  render();
+});
+test("문서 숨김은 실제 체험의 pause에만 전달하고 상태 프리셋을 다시 보내지 않는다", () => {
+  const f = fixture();
+  const element = f.Experience({ id: "badge" });
+  element.type(element.props);
+  f.document.hidden = true;
+  f.listeners.get("visibilitychange")();
+  f.document.hidden = false;
+  f.listeners.get("visibilitychange")();
   assert.deepEqual(
-    sent
-      .filter((data) => data.command === "scenario")
-      .map((data) => data.value),
-    ["overflow"],
+    f.sent.map((x) => ({ command: x.command, value: x.value })),
+    [
+      { command: "pause", value: false },
+      { command: "pause", value: true },
+      { command: "pause", value: false },
+    ],
   );
-  receive()({
-    source: frameWindow,
-    data: {
-      nonce: "test-nonce",
-      id: "badge",
-      type: "demo:state",
-      state: "overflow",
-    },
-  });
-  render();
-  assert.equal(sent.filter((data) => data.command === "scenario").length, 1);
+});
+
+test('an already open experience replaces stale srcDoc when the demo build changes', () => {
+ const f=fixture(),element=f.Experience({id:'bottom-sheet'});
+ const first=find(element.type(element.props),n=>n.type==='iframe',f.React)[0].props.srcDoc;
+ f.setBuildVersion('next-demo-build');
+ const next=find(element.type(element.props),n=>n.type==='iframe',f.React)[0].props.srcDoc;
+ assert.notEqual(next,first);assert.match(next,/demo-bundle\.js\?v=next-demo-build/);
 });

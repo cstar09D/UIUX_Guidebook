@@ -1122,7 +1122,10 @@ export function InlineAlertScene({ preview = false, time = 1700 }: SceneProps) {
               type="button"
               aria-pressed={tone === key}
               disabled={pending}
-              onClick={() => setTone(key)}
+              onClick={() => {
+                setTone(key);
+                if (key !== "error") setFail(false);
+              }}
             >
               {label}
             </button>
@@ -1158,7 +1161,7 @@ export function InlineAlertScene({ preview = false, time = 1700 }: SceneProps) {
           )}
         </div>
       </section>
-      {!preview && (
+      {!preview && shown === "error" && (
         <label className="foundation-option">
           <input
             type="checkbox"

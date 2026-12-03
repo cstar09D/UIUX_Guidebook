@@ -1,0 +1,392 @@
+[
+  {
+    "id": "kinetic-typography",
+    "samples": [
+      {
+        "value": "작게transform: translateY(26.692px) rotate(-5.7197deg) scale(0.885606); opacity: 0.0467161;|시작하고transform: translateY(28px) rotate(4deg) scale(0.88); opacity: 0;|크게transform: translateY(28px) rotate(-4deg) scale(0.88); opacity: 0;|연결하세요transform: translateY(28px) rotate(6deg) scale(0.88); opacity: 0;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "작게transform: translateY(3.5px) rotate(-0.75deg) scale(0.985); opacity: 0.875;|시작하고transform: translateY(14px) rotate(2deg) scale(0.94); opacity: 0.5;|크게transform: translateY(24.5px) rotate(-3.5deg) scale(0.895); opacity: 0.125;|연결하세요transform: translateY(28px) rotate(6deg) scale(0.88); opacity: 0;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: translateY(1.55711px) rotate(-0.222444deg) scale(0.993327); opacity: 0.944389;|연결하세요transform: translateY(9.72611px) rotate(2.08417deg) scale(0.958317); opacity: 0.652639;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      }
+    ],
+    "resumed": [
+      "작게transform: translateY(8.4824px) rotate(-1.81766deg) scale(0.963647); opacity: 0.697057;|시작하고transform: translateY(20.7098px) rotate(2.95855deg) scale(0.911244); opacity: 0.260363;|크게transform: translateY(27.3124px) rotate(-3.90178deg) scale(0.882947); opacity: 0.0245562;|연결하세요transform: translateY(28px) rotate(6deg) scale(0.88); opacity: 0;",
+      "작게transform: none; opacity: 1;|시작하고transform: translateY(0.175261px) rotate(0.0250373deg) scale(0.999249); opacity: 0.993741;|크게transform: translateY(5.24167px) rotate(-0.748811deg) scale(0.977536); opacity: 0.812797;|연결하세요transform: translateY(16.9576px) rotate(3.63376deg) scale(0.927325); opacity: 0.394373;",
+      "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+      "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+      "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+      "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+      "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;",
+      "작게transform: none; opacity: 1;|시작하고transform: none; opacity: 1;|크게transform: none; opacity: 1;|연결하세요transform: none; opacity: 1;"
+    ]
+  },
+  {
+    "id": "text-scramble",
+    "samples": [
+      {
+        "value": "D5$Z$3 5VVZDVnull",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "DESIGN EJAQUGnull",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "DESIGN SYST&9null",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "DESIGN SYSTEMnull",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "DESIGN SYSTEMnull",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "DESIGN SYSTEMnull",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "DESIGN SYSTEMnull",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "D5$Z$3 5VVZDVnull",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "DESIGN EJAQUGnull",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      }
+    ],
+    "resumed": [
+      "DESIGN SYSTE1null",
+      "DESIGN SYSTEMnull",
+      "DESIGN SYSTEMnull",
+      "DESIGN SYSTEMnull",
+      "DESIGN SYSTEMnull",
+      "DE9X5& 337MMDnull",
+      "DESIGN UA6YQLnull",
+      "DESIGN SYSTE1null"
+    ]
+  },
+  {
+    "id": "word-rotate",
+    "samples": [
+      {
+        "value": "기록transform: translateY(0%); visibility: visible;|정리transform: translateY(100%); visibility: visible;|공유transform: translateY(100%); visibility: hidden;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "기록transform: translateY(0%); visibility: visible;|정리transform: translateY(100%); visibility: visible;|공유transform: translateY(100%); visibility: hidden;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "기록transform: translateY(100%); visibility: hidden;|정리transform: translateY(0%); visibility: visible;|공유transform: translateY(100%); visibility: visible;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "기록transform: translateY(100%); visibility: hidden;|정리transform: translateY(0%); visibility: visible;|공유transform: translateY(100%); visibility: visible;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "기록transform: translateY(100%); visibility: hidden;|정리transform: translateY(0%); visibility: visible;|공유transform: translateY(100%); visibility: visible;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "기록transform: translateY(100%); visibility: visible;|정리transform: translateY(100%); visibility: hidden;|공유transform: translateY(0%); visibility: visible;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "기록transform: translateY(100%); visibility: visible;|정리transform: translateY(100%); visibility: hidden;|공유transform: translateY(0%); visibility: visible;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "기록transform: translateY(100%); visibility: visible;|정리transform: translateY(100%); visibility: hidden;|공유transform: translateY(0%); visibility: visible;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      },
+      {
+        "value": "기록transform: translateY(0%); visibility: visible;|정리transform: translateY(100%); visibility: visible;|공유transform: translateY(100%); visibility: hidden;",
+        "centerX": 0,
+        "centerY": 0.0000152587890625,
+        "inside": true,
+        "pageY": 19285
+      }
+    ],
+    "resumed": [
+      "기록transform: translateY(0%); visibility: visible;|정리transform: translateY(100%); visibility: visible;|공유transform: translateY(100%); visibility: hidden;",
+      "기록transform: translateY(-64.8752%); visibility: visible;|정리transform: translateY(35.1248%); visibility: visible;|공유transform: translateY(100%); visibility: hidden;",
+      "기록transform: translateY(100%); visibility: hidden;|정리transform: translateY(0%); visibility: visible;|공유transform: translateY(100%); visibility: visible;",
+      "기록transform: translateY(100%); visibility: hidden;|정리transform: translateY(0%); visibility: visible;|공유transform: translateY(100%); visibility: visible;",
+      "기록transform: translateY(100%); visibility: hidden;|정리transform: translateY(-96.7449%); visibility: visible;|공유transform: translateY(3.25508%); visibility: visible;",
+      "기록transform: translateY(100%); visibility: visible;|정리transform: translateY(100%); visibility: hidden;|공유transform: translateY(0%); visibility: visible;",
+      "기록transform: translateY(100%); visibility: visible;|정리transform: translateY(100%); visibility: hidden;|공유transform: translateY(0%); visibility: visible;",
+      "기록transform: translateY(0%); visibility: visible;|정리transform: translateY(100%); visibility: visible;|공유transform: translateY(100%); visibility: hidden;"
+    ]
+  },
+  {
+    "id": "text-reveal",
+    "samples": [
+      {
+        "value": "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 발견을 모아transform: translateY(27.9439%);|새로운 연결을transform: translateY(74.0627%);|만드세요.transform: translateY(74.0627%);",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+        "centerX": 0.0000152587890625,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      }
+    ],
+    "resumed": [
+      "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+      "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+      "작은 발견을 모아transform: translateY(11.6067%);|새로운 연결을transform: translateY(46.1722%);|만드세요.transform: translateY(46.1722%);",
+      "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+      "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+      "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+      "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;",
+      "작은 발견을 모아transform: none;|새로운 연결을transform: none;|만드세요.transform: none;"
+    ]
+  },
+  {
+    "id": "shimmer",
+    "samples": [
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 0; background-position: 200% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 0; background-position: 200% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 1; background-position: 133.593% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 1; background-position: -156.138% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 0; background-position: -200% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 0; background-position: -200% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 0; background-position: -200% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 0; background-position: -200% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      },
+      {
+        "value": "작은 아이디어,더 나은 내일opacity: 0; background-position: 200% 50%;",
+        "centerX": 0,
+        "centerY": 0,
+        "inside": true,
+        "pageY": 19372
+      }
+    ],
+    "resumed": [
+      "작은 아이디어,더 나은 내일opacity: 1; background-position: 99.3927% 50%;",
+      "작은 아이디어,더 나은 내일opacity: 1; background-position: -174.451% 50%;",
+      "작은 아이디어,더 나은 내일opacity: 0; background-position: -200% 50%;",
+      "작은 아이디어,더 나은 내일opacity: 0; background-position: -200% 50%;",
+      "작은 아이디어,더 나은 내일opacity: 0; background-position: -200% 50%;",
+      "작은 아이디어,더 나은 내일opacity: 0; background-position: 200% 50%;",
+      "작은 아이디어,더 나은 내일opacity: 0; background-position: 200% 50%;",
+      "작은 아이디어,더 나은 내일opacity: 1; background-position: 117.486% 50%;"
+    ]
+  }
+]

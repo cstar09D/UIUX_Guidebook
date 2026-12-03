@@ -255,7 +255,11 @@ export function SheetScene({
   const [open, setOpen] = useState(false),
     [sharing, setSharing] = useState(false),
     [copyFailure, setCopyFailure] = useState(false),
-    [copyError, setCopyError] = useState("");
+    [copyError, setCopyError] = useState(""),
+    [renaming, setRenaming] = useState(false),
+    [noteName, setNoteName] = useState("이번 주 디자인 노트"),
+    [draftName, setDraftName] = useState("이번 주 디자인 노트"),
+    [archived, setArchived] = useState(false);
   const [choice, setChoice] = useState("선택하지 않음");
   const [offset, setOffset] = useState(0);
   const drag = useRef<number | null>(null);
@@ -277,11 +281,51 @@ export function SheetScene({
       className={`scene scene-sheet ${preview ? "is-preview" : ""} ${reduced ? "is-reduced" : ""}`}
     >
       <MockApp>
-        <div className="mock-card">
-          <span className="mock-card-icon">▤</span>
-          <strong>이번 주 디자인 노트</strong>
-          <span>방금 수정했어요</span>
-        </div>
+        <header className="sheet-app-header">
+          <strong>노트워크</strong>
+          <span>디자인 팀 작업 공간</span>
+        </header>
+        <aside className="sheet-app-sidebar">
+          <strong>내 작업 공간</strong>
+          <p>모든 노트</p>
+          <small>팀과 아이디어를 정리해요</small>
+        </aside>
+        <main className="sheet-app-main">
+          <h2>최근 수정한 노트</h2>
+          <div className="mock-card">
+            <span className="mock-card-icon">▤</span>
+            <strong>{noteName}</strong>
+            <span>{archived ? "보관함에 있는 노트" : "방금 수정했어요"}</span>
+            <button className="mock-action" onClick={() => setOpen(true)}>
+              노트 메뉴 열기
+            </button>
+            {archived && (
+              <button
+                onClick={() => {
+                  setArchived(false);
+                  setChoice("노트를 보관함에서 복원했어요.");
+                }}
+              >
+                보관 취소
+              </button>
+            )}
+            <span role={preview ? undefined : "status"}>
+              {choice === "선택하지 않음"
+                ? "노트 메뉴에서 작업을 선택하세요."
+                : choice}
+            </span>
+          </div>
+          <div className="sheet-app-related">
+            <article>
+              <strong>아이디어 모음</strong>
+              <span>팀 공유 · 메모 8개</span>
+            </article>
+            <article>
+              <strong>회의 기록</strong>
+              <span>지난주 수정 · 메모 3개</span>
+            </article>
+          </div>
+        </main>
       </MockApp>
       {preview ? (
         <>
@@ -292,7 +336,10 @@ export function SheetScene({
           >
             <i className="sheet-handle" />
             <strong>노트 관리</strong>
-            {options.map(([title], i) => (
+            <p className="sheet-preview-description">
+              원하는 작업을 선택하세요.
+            </p>
+            {options.map(([title, sub], i) => (
               <div
                 className={`mini-sheet-row ${time > 1900 && i === 0 ? "selected" : ""}`}
                 key={title}
@@ -300,7 +347,10 @@ export function SheetScene({
                 <span className="sheet-row-icon">
                   <SheetActionIcon index={i} />
                 </span>
-                {title}
+                <span className="sheet-option-copy">
+                  <strong>{title}</strong>
+                  <small>{sub}</small>
+                </span>
                 <span className="option-chevron" aria-hidden="true">
                   <svg
                     className="demo-chevron"
@@ -322,19 +372,6 @@ export function SheetScene({
         </>
       ) : (
         <>
-          <div className="demo-center">
-            <span className="demo-eyebrow">MY NOTES</span>
-            <h2>이번 주 디자인 노트</h2>
-            <p>노트를 어떻게 관리할까요?</p>
-            <button className="demo-primary" onClick={() => setOpen(true)}>
-              노트 메뉴 열기
-            </button>
-            <span className="demo-help" role="status">
-              {choice === "선택하지 않음"
-                ? "패널을 아래로 끌거나 닫기 버튼을 눌러보세요."
-                : choice}
-            </span>
-          </div>
           <dialog
             ref={ref}
             className="demo-dialog demo-sheet"
@@ -346,6 +383,7 @@ export function SheetScene({
             onClose={() => {
               setOpen(false);
               setSharing(false);
+              setRenaming(false);
               setCopyError("");
               setOffset(0);
             }}
@@ -396,9 +434,16 @@ export function SheetScene({
                 <path d="m6 6 12 12M18 6 6 18" />
               </svg>
             </button>
-            <h2 id="sheet-title">{sharing ? "공유하기" : "노트 관리"}</h2>
+            <h2 id="sheet-title">
+              {sharing
+                ? "공유하기"
+                : renaming
+                  ? "노트 이름 바꾸기"
+                  : "노트 관리"}
+            </h2>
             <p>원하는 작업을 선택하세요.</p>
             {!sharing &&
+              !renaming &&
               options.map(([title, sub], i) => (
                 <button
                   className="sheet-option"
@@ -409,7 +454,18 @@ export function SheetScene({
                       setCopyError("");
                       return;
                     }
-                    setChoice(`${title} 선택 완료`);
+                    if (title === "이름 바꾸기") {
+                      setDraftName(noteName);
+                      setRenaming(true);
+                      requestAnimationFrame(() =>
+                        ref.current
+                          ?.querySelector<HTMLInputElement>("[data-sheet-name]")
+                          ?.focus(),
+                      );
+                      return;
+                    }
+                    setArchived(true);
+                    setChoice("노트를 보관함으로 옮겼어요.");
                     close();
                   }}
                 >
@@ -437,6 +493,49 @@ export function SheetScene({
                   </span>
                 </button>
               ))}
+            {renaming && (
+              <form
+                onSubmit={(event) => {
+                  event.preventDefault();
+                  const value = draftName.trim();
+                  if (!value) return;
+                  setNoteName(value);
+                  setChoice(`노트 이름을 ‘${value}’로 변경했어요.`);
+                  close();
+                }}
+              >
+                <label className="demo-label">
+                  노트 이름
+                  <input
+                    data-sheet-name
+                    value={draftName}
+                    maxLength={30}
+                    required
+                    onChange={(event) =>
+                      setDraftName(limitText(event.target.value, 30))
+                    }
+                  />
+                </label>
+                <div className="demo-actions">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setRenaming(false);
+                      requestAnimationFrame(() =>
+                        ref.current
+                          ?.querySelector<HTMLButtonElement>(".sheet-option")
+                          ?.focus(),
+                      );
+                    }}
+                  >
+                    취소
+                  </button>
+                  <button type="submit" className="demo-primary">
+                    이름 저장
+                  </button>
+                </div>
+              </form>
+            )}
             {sharing && (
               <section className="sheet-share-content">
                 <p>서비스를 선택하세요. 외부 게시·전송은 하지 않습니다.</p>

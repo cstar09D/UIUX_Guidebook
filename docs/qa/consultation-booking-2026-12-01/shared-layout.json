@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bottom-sheet",
+    "topInset": 11,
+    "bottomInset": 30.171875,
+    "height": 580.078125,
+    "stageHeight": 621.25
+  },
+  {
+    "id": "search-field",
+    "topInset": 11,
+    "bottomInset": 240.25,
+    "height": 370,
+    "stageHeight": 621.25
+  },
+  {
+    "id": "filtering",
+    "topInset": 11,
+    "bottomInset": 140.25,
+    "height": 470,
+    "stageHeight": 621.25
+  }
+]

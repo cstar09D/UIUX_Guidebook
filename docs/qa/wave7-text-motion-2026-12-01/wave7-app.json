@@ -1,0 +1,102 @@
+{
+  "publicCount": 137,
+  "total": 158,
+  "results": [
+    {
+      "id": "kinetic-typography",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 560
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      }
+    },
+    {
+      "id": "text-scramble",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 560
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      }
+    },
+    {
+      "id": "word-rotate",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 560
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      }
+    },
+    {
+      "id": "text-reveal",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 560
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      }
+    },
+    {
+      "id": "shimmer",
+      "pc": {
+        "viewport": 1024,
+        "width": 560,
+        "height": 560
+      },
+      "scale": 1,
+      "mobile": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328,
+        "height": 580
+      }
+    }
+  ],
+  "errors": []
+}

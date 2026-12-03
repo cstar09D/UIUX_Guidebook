@@ -1,0 +1,15 @@
+{
+  "applied": false,
+  "added": [],
+  "skipped": [
+    "blur-fade",
+    "gooey",
+    "meteors",
+    "border-beam",
+    "animated-beam"
+  ],
+  "categoriesAdded": [],
+  "checkpoint": null,
+  "publicCount": 137,
+  "totalCount": 163
+}

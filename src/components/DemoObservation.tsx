@@ -1,4 +1,5 @@
 "use client";
+import { isAppViewportDemo } from "@/demos/presentation.mjs";
 import { useEffect, useMemo, useState } from "react";
 import type { DemoId } from "@/lib/catalog";
 import { guides } from "@/lib/catalog";
@@ -22,12 +23,16 @@ export default function DemoObservation({
     () =>
       !nonce
         ? ""
-        : `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;background:#f6f8fc}[hidden]{display:none!important}${styles.css}.observed-frame{height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}.observed-frame>.scene{width:320px;height:200px;min-height:200px;flex:none;transform:none;transform-origin:center}.observed-frame>.scene.scene-modal{width:100%;height:100vh;min-height:100vh}.observed-frame .scene-modal .mock-app{max-width:calc(100% - 32px);transform:translate(-50%,-50%)!important}.observed-frame .scene-modal .modal-preview-window{transform:translate(-50%,-50%)!important}</style></head><body><div id="root"></div><script>window.__DEMO__=${JSON.stringify({ id, reduced: false, nonce, observe: true, duration: guides[id].duration })};</script><script src="${typeof window !== "undefined" ? window.location.origin : ""}/demo-bundle.js"></script>${demoFrameFitScript}</body></html>`,
-    [nonce, id],
+        : `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;background:transparent}[hidden]{display:none!important}${styles.css}.observed-frame{height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}.observed-frame>.scene{width:320px;height:200px;min-height:200px;flex:none;transform:none;transform-origin:center}.observed-frame>.scene.w8-scene,.observed-frame>.scene.w7-scene,.observed-frame>.scene.w6-scene,.observed-frame>.scene.w5-scene,.observed-frame>.scene.w4-scene{width:100%;height:100vh;min-height:100vh}.observed-frame .w8-shell,.observed-frame .w7-shell,.observed-frame .w6-shell,.observed-frame .w5-shell,.observed-frame .w4-shell{position:relative!important;left:auto!important;top:auto!important;max-width:calc(100% - 24px)!important;transform:none!important}.observed-frame>.scene.scene-sheet,.observed-frame>.scene.scene-modal{width:100%;height:100vh;min-height:100vh}.observed-frame .w8-shell,.observed-frame .w7-shell,.observed-frame .w6-shell,.observed-frame .w5-shell{max-width:calc(100% - 32px)!important}.observed-frame .scene-modal .mock-app{max-width:calc(100% - 32px);transform:translate(-50%,-50%)!important}.observed-frame .scene-modal .modal-preview-window{transform:translate(-50%,-50%)!important}</style></head><body><div id="root"></div><script>window.__DEMO__=${JSON.stringify({ id, reduced: false, nonce, observe: true, duration: guides[id].duration })};</script><script src="${typeof window !== "undefined" ? window.location.origin : ""}/demo-bundle.js?v=${styles.revision}"></script>${demoFrameFitScript}</body></html>`,
+    [nonce, id, styles.revision, guides[id].duration],
   );
   return (
     <>
-      <DemoViewport mobile={mobile} fitHeight>
+      <DemoViewport
+        mobile={mobile}
+        fitHeight
+        viewportAttached={isAppViewportDemo(id)}
+      >
         {simulation ? (
           <div className="observation-custom-frame">
             <HtmlSimulationFrame simulation={simulation} preview />

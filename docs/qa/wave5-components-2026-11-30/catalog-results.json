@@ -1,0 +1,278 @@
+[
+  {
+    "id": "error-page",
+    "samples": [
+      {
+        "value": "403:true",
+        "width": 182.15187072753906,
+        "height": 144.6500244140625,
+        "centerX": 0.01093292236328125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "404:true",
+        "width": 182.15187072753906,
+        "height": 144.6500244140625,
+        "centerX": 0.01093292236328125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "404:true",
+        "width": 182.15187072753906,
+        "height": 144.6500244140625,
+        "centerX": 0.01093292236328125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "404:true",
+        "width": 182.15187072753906,
+        "height": 144.6500244140625,
+        "centerX": 0.01093292236328125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "403:true",
+        "width": 182.15187072753906,
+        "height": 144.6500244140625,
+        "centerX": 0.01093292236328125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "403:true",
+        "width": 182.15187072753906,
+        "height": 144.6500244140625,
+        "centerX": 0.01093292236328125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "403:true",
+        "width": 182.15187072753906,
+        "height": 144.6500244140625,
+        "centerX": 0.01093292236328125,
+        "centerY": 0,
+        "inside": true
+      }
+    ],
+    "resumed": [
+      "500:true",
+      "500:true",
+      "500:true",
+      "500:false",
+      "500:false",
+      "500:false"
+    ]
+  },
+  {
+    "id": "onboarding",
+    "samples": [
+      {
+        "value": "아이디어를 한곳에 모으세요",
+        "width": 196.7239990234375,
+        "height": 144.6500244140625,
+        "centerX": 0.00616455078125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "아이디어를 한곳에 모으세요",
+        "width": 196.7239990234375,
+        "height": 144.6500244140625,
+        "centerX": 0.00616455078125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "아이디어를 한곳에 모으세요",
+        "width": 196.7239990234375,
+        "height": 144.6500244140625,
+        "centerX": 0.00616455078125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "아이디어를 한곳에 모으세요",
+        "width": 196.7239990234375,
+        "height": 144.6500244140625,
+        "centerX": 0.00616455078125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "팀과 같은 기록을 보세요",
+        "width": 196.7239990234375,
+        "height": 144.6500244140625,
+        "centerX": 0.00616455078125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "팀과 같은 기록을 보세요",
+        "width": 196.7239990234375,
+        "height": 144.6500244140625,
+        "centerX": 0.00616455078125,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "팀과 같은 기록을 보세요",
+        "width": 196.7239990234375,
+        "height": 144.6500244140625,
+        "centerX": 0.00616455078125,
+        "centerY": 0,
+        "inside": true
+      }
+    ],
+    "resumed": [
+      "다음 행동을 함께 정하세요",
+      "다음 행동을 함께 정하세요",
+      "다음 행동을 함께 정하세요",
+      "시작할 준비가 됐어요",
+      "시작할 준비가 됐어요",
+      "시작할 준비가 됐어요"
+    ]
+  },
+  {
+    "id": "rich-text-editor",
+    "samples": [
+      {
+        "value": "<p data-rte-block=\"0\">다음 출시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+        "width": 169.5897216796875,
+        "height": 144.595458984375,
+        "centerX": 0.01239013671875,
+        "centerY": 0.02728271484375,
+        "inside": true
+      },
+      {
+        "value": "<p data-rte-block=\"0\">다음 출시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+        "width": 169.5897216796875,
+        "height": 144.595458984375,
+        "centerX": 0.01239013671875,
+        "centerY": 0.02728271484375,
+        "inside": true
+      },
+      {
+        "value": "<p data-rte-block=\"0\">다음 출시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+        "width": 169.5897216796875,
+        "height": 144.595458984375,
+        "centerX": 0.01239013671875,
+        "centerY": 0.02728271484375,
+        "inside": true
+      },
+      {
+        "value": "<p data-rte-block=\"0\">다음 출시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+        "width": 169.5897216796875,
+        "height": 144.595458984375,
+        "centerX": 0.01239013671875,
+        "centerY": 0.02728271484375,
+        "inside": true
+      },
+      {
+        "value": "<p data-rte-block=\"0\"><strong>다음 출</strong>시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+        "width": 169.5897216796875,
+        "height": 144.595458984375,
+        "centerX": 0.01239013671875,
+        "centerY": 0.02728271484375,
+        "inside": true
+      },
+      {
+        "value": "<p data-rte-block=\"0\"><strong>다음 출</strong>시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+        "width": 169.5897216796875,
+        "height": 144.595458984375,
+        "centerX": 0.01239013671875,
+        "centerY": 0.02728271484375,
+        "inside": true
+      },
+      {
+        "value": "<p data-rte-block=\"0\"><strong>다음 출</strong>시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+        "width": 169.5897216796875,
+        "height": 144.595458984375,
+        "centerX": 0.01239013671875,
+        "centerY": 0.02728271484375,
+        "inside": true
+      }
+    ],
+    "resumed": [
+      "<ul><li data-rte-block=\"0\">다음 출시를 함께 준비해요.</li><li data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</li></ul>",
+      "<ul><li data-rte-block=\"0\">다음 출시를 함께 준비해요.</li><li data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</li></ul>",
+      "<ul><li data-rte-block=\"0\">다음 출시를 함께 준비해요.</li><li data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</li></ul>",
+      "<p data-rte-block=\"0\"><a href=\"https://example.com/guide\" rel=\"noopener noreferrer\">다음 출</a>시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+      "<p data-rte-block=\"0\"><a href=\"https://example.com/guide\" rel=\"noopener noreferrer\">다음 출</a>시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>",
+      "<p data-rte-block=\"0\"><a href=\"https://example.com/guide\" rel=\"noopener noreferrer\">다음 출</a>시를 함께 준비해요.</p><p data-rte-block=\"1\">아이디어를 모으고 담당자를 정하세요.</p>"
+    ]
+  },
+  {
+    "id": "social-login",
+    "samples": [
+      {
+        "value": "로그인 버튼을 눌러 흐름을 체험하세요.",
+        "width": 121.5059814453125,
+        "height": 144.6500244140625,
+        "centerX": 0.00152587890625,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "로그인 버튼을 눌러 흐름을 체험하세요.",
+        "width": 121.5059814453125,
+        "height": 144.6500244140625,
+        "centerX": 0.00152587890625,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "로그인 버튼을 눌러 흐름을 체험하세요.",
+        "width": 121.5059814453125,
+        "height": 144.6500244140625,
+        "centerX": 0.00152587890625,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "로그인 버튼을 눌러 흐름을 체험하세요.",
+        "width": 121.5059814453125,
+        "height": 144.6500244140625,
+        "centerX": 0.00152587890625,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "Google 응답을 기다리는 중입니다. (예제)",
+        "width": 121.5059814453125,
+        "height": 144.6500244140625,
+        "centerX": 0.00152587890625,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "Google 응답을 기다리는 중입니다. (예제)",
+        "width": 121.5059814453125,
+        "height": 144.6500244140625,
+        "centerX": 0.00152587890625,
+        "centerY": 0,
+        "inside": true
+      },
+      {
+        "value": "Google 응답을 기다리는 중입니다. (예제)",
+        "width": 121.5059814453125,
+        "height": 144.6500244140625,
+        "centerX": 0.00152587890625,
+        "centerY": 0,
+        "inside": true
+      }
+    ],
+    "resumed": [
+      "예제 연결을 완료했어요. 실제 로그인 세션은 변경하지 않았습니다.",
+      "예제 연결을 완료했어요. 실제 로그인 세션은 변경하지 않았습니다.",
+      "예제 연결을 완료했어요. 실제 로그인 세션은 변경하지 않았습니다.",
+      "로그인 버튼을 눌러 흐름을 체험하세요.",
+      "로그인 버튼을 눌러 흐름을 체험하세요.",
+      "로그인 버튼을 눌러 흐름을 체험하세요."
+    ]
+  }
+]

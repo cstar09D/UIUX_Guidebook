@@ -39,36 +39,36 @@ function Points({
                 terms.find((t) => t.id === item.targetDemoId) ||
                 terms.find((t) => t.demoId === item.targetDemoId);
               return target ? (
-                <a
-                  className="alternative-link"
-                  href={`?term=${encodeURIComponent(target.id)}`}
-                  onClick={(e) => {
-                    if (
-                      !onNavigate ||
-                      e.button !== 0 ||
-                      e.metaKey ||
-                      e.ctrlKey ||
-                      e.shiftKey ||
-                      e.altKey
-                    )
-                      return;
-                    e.preventDefault();
-                    onNavigate(target);
-                  }}
-                >
+                <div className="alternative-link">
                   <MotionPreview
                     key={target.demoId}
                     id={target.demoId}
                     simulation={target.customSimulation}
                   />
-                  <span className="alternative-card-caption">
+                  <a
+                    className="alternative-card-caption"
+                    href={`?term=${encodeURIComponent(target.id)}`}
+                    onClick={(e) => {
+                      if (
+                        !onNavigate ||
+                        e.button !== 0 ||
+                        e.metaKey ||
+                        e.ctrlKey ||
+                        e.shiftKey ||
+                        e.altKey
+                      )
+                        return;
+                      e.preventDefault();
+                      onNavigate(target);
+                    }}
+                  >
                     <strong>{target.english}</strong>
                     <span className="alternative-card-action">
                       바로가기 <ArrowRight size={14} aria-hidden="true" />
                     </span>
                     <span>{target.korean}</span>
-                  </span>
-                </a>
+                  </a>
+                </div>
               ) : (
                 <span className="alternative-unavailable">
                   현재 공개된 대안 상세가 없습니다.

@@ -1,0 +1,73 @@
+{
+  "results": [
+    {
+      "id": "shimmer",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 100,
+        "width": 560,
+        "height": 560
+      },
+      "after": {
+        "x": 232,
+        "y": 100,
+        "width": 560,
+        "height": 560
+      }
+    },
+    {
+      "id": "shimmer",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 100,
+        "width": 560,
+        "height": 560
+      },
+      "after": {
+        "x": 232,
+        "y": 100,
+        "width": 560,
+        "height": 560
+      }
+    },
+    {
+      "id": "shimmer",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 90,
+        "width": 328,
+        "height": 580
+      },
+      "after": {
+        "x": 16,
+        "y": 90,
+        "width": 328,
+        "height": 580
+      }
+    },
+    {
+      "id": "shimmer",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 90,
+        "width": 328,
+        "height": 580
+      },
+      "after": {
+        "x": 16,
+        "y": 90,
+        "width": 328,
+        "height": 580
+      }
+    }
+  ],
+  "errors": []
+}

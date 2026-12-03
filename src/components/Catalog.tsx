@@ -32,6 +32,7 @@ import { roleNames, type RoleName } from "@/lib/guide-content";
 import type { Content as Term } from "@/lib/content";
 import { scoreTerm } from "@/lib/search.mjs";
 import { createPlayback } from "@/lib/playback.mjs";
+import { createCatalogNavigation } from "@/lib/catalog-navigation.mjs";
 import { sceneMap } from "@/demos/scenes";
 import sources from "@/generated/sources.json";
 import SimulationExperience from "./SimulationExperience";
@@ -64,7 +65,7 @@ function Preview({
 }: {
   term: Term;
   playback: Playback;
-  onOpen: (trigger: HTMLAnchorElement) => void;
+  onOpen: (trigger: HTMLAnchorElement) => boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const g = guides[term.demoId];
@@ -154,8 +155,7 @@ function Preview({
             event.altKey
           )
             return;
-          event.preventDefault();
-          onOpen(event.currentTarget);
+          if (onOpen(event.currentTarget)) event.preventDefault();
         }}
       />
     </article>
@@ -196,7 +196,6 @@ function Detail({
   const [mode, setMode] = useState("live");
   const [format, setFormat] = useState<"react" | "html">("react");
   const [mobile, setMobile] = useState(false);
-  const [controlsHost, setControlsHost] = useState<HTMLDivElement | null>(null);
   const [reset, setReset] = useState(0);
   const [copyState, setCopyState] = useState("");
   const [role, setRole] = useState<RoleName>("기획");
@@ -204,10 +203,17 @@ function Detail({
   const [partIndex, setPartIndex] = useState(0);
   useEffect(() => {
     const el = dialog.current;
-    if (el && !el.open) el.showModal();
+    if (el && !el.matches(":modal")) {
+      if (el.open) el.close();
+      el.showModal();
+    }
+  }, [term]);
+  useEffect(() => {
+    const el = dialog.current;
     const old = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
+      if (el?.open) el.close();
       document.body.style.overflow = old;
     };
   }, []);
@@ -274,6 +280,10 @@ function Detail({
       ref={dialog}
       className="term-modal"
       aria-labelledby="detail-title"
+      onClose={(event) => {
+        // Ignore a delayed close event if the same element has already reopened.
+        if (!event.currentTarget.open) onClose();
+      }}
       onCancel={(e) => {
         e.preventDefault();
         onClose();
@@ -401,18 +411,15 @@ function Detail({
                     </button>
                   )}
                 </div>
-                <div className="experience-state-host" ref={setControlsHost} />
               </div>
               {mode === "live" || reference ? (
                 <SimulationExperience
                   key={term.id}
                   id={term.demoId}
                   simulation={custom}
-                  examples={term.guide.examples}
                   format={format}
                   mobile={mobile}
                   reset={reset}
-                  controlsHost={controlsHost}
                 />
               ) : (
                 <DemoObservation
@@ -702,6 +709,9 @@ export default function Catalog({
   }, [compactHeader]);
   const [notice, setNotice] = useState("");
   const opener = useRef<HTMLElement | null>(null);
+  const navigation = useRef<ReturnType<typeof createCatalogNavigation> | null>(
+    null,
+  );
 
   useEffect(() => {
     let raf = 0,
@@ -751,17 +761,30 @@ export default function Catalog({
     return () => document.removeEventListener("keydown", shortcut);
   }, [selected]);
   useEffect(() => {
-    const read = () => {
-      const id = new URLSearchParams(location.search).get("term");
-      if (id) {
-        const item = initialTerms.find((t) => t.id === id);
-        setSelected(item || null);
-        if (!item) setNotice("이 용어는 현재 표시되지 않아요.");
-      } else setSelected(null);
+    const controller = createCatalogNavigation(
+      window,
+      (id: string | null) => {
+        const item = initialTerms.find((term) => term.id === id);
+        // A repeated URL selection must also reopen a browser-closed dialog.
+        setSelected(item ? { ...item } : null);
+        if (id && !item) setNotice("이 용어는 현재 표시되지 않아요.");
+      },
+      () =>
+        requestAnimationFrame(() => {
+          const target = opener.current?.isConnected
+            ? opener.current
+            : document.querySelector<HTMLInputElement>(
+                '[aria-label="UI 용어 검색"]',
+              );
+          target?.focus({ preventScroll: true });
+        }),
+    );
+    navigation.current = controller;
+    controller.sync();
+    return () => {
+      controller.destroy();
+      if (navigation.current === controller) navigation.current = null;
     };
-    read();
-    window.addEventListener("popstate", read);
-    return () => window.removeEventListener("popstate", read);
   }, [initialTerms]);
   const visibleTerms = useMemo(
     () =>
@@ -783,7 +806,12 @@ export default function Catalog({
         .map((t) => t.term),
     [initialTerms, query, selectedCategories, sort],
   );
+  const previousFilters = useRef({ query, categories: selectedCategories });
   useEffect(() => {
+    const previous = previousFilters.current;
+    if (previous.query === query && previous.categories === selectedCategories)
+      return;
+    previousFilters.current = { query, categories: selectedCategories };
     const main = document.querySelector<HTMLElement>(".dictionary");
     const header = document.querySelector<HTMLElement>(".catalog-header");
     if (!main || !header) return;
@@ -798,27 +826,10 @@ export default function Catalog({
   }, [query, selectedCategories]);
   const open = (term: Term, trigger?: HTMLElement) => {
     opener.current = trigger || (document.activeElement as HTMLElement);
-    setSelected(term);
-    const url = new URL(location.href);
-    url.searchParams.set("term", term.id);
-    history.pushState({ uiNotes: true }, "", url);
+    return navigation.current?.open(term.id) ?? false;
   };
-  const related = (term: Term) => {
-    setSelected(term);
-    const url = new URL(location.href);
-    url.searchParams.set("term", term.id);
-    history.replaceState(history.state, "", url);
-  };
-  const close = () => {
-    setSelected(null);
-    if (history.state?.uiNotes) history.back();
-    else {
-      const url = new URL(location.href);
-      url.searchParams.delete("term");
-      history.replaceState(null, "", url);
-    }
-    requestAnimationFrame(() => opener.current?.focus());
-  };
+  const related = (term: Term) => navigation.current?.related(term.id);
+  const close = () => navigation.current?.close();
   const search = (value: string) => {
     setQuery(value);
     setSelectedCategories([]);

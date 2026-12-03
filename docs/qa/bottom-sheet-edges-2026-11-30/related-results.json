@@ -1,0 +1,47 @@
+[
+  {
+    "id": "navigation-drawer",
+    "format": "React",
+    "width": 1024,
+    "left": 0,
+    "top": 0,
+    "bottom": 760,
+    "height": 760
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "React",
+    "width": 360,
+    "left": 0,
+    "top": 0,
+    "bottom": 760,
+    "height": 760
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "HTML",
+    "width": 1024,
+    "left": 0,
+    "top": 0,
+    "bottom": 760,
+    "height": 760
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "HTML",
+    "width": 360,
+    "left": 0,
+    "top": 0,
+    "bottom": 760,
+    "height": 760
+  },
+  {
+    "id": "bottom-sheet",
+    "context": "public list",
+    "left": 0,
+    "right": 0,
+    "bottom": 0,
+    "height": 150.60858154296875,
+    "sceneHeight": 164.375
+  }
+]

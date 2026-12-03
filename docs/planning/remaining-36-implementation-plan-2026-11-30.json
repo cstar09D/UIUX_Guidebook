@@ -1,0 +1,774 @@
+{
+  "date": "2026-11-30",
+  "status": "stages 1–5 implemented and reviewed; registered as drafts; remaining stages specified",
+  "baselineRegistered": 137,
+  "baselinePublished": 137,
+  "missingCount": 36,
+  "targetTotal": 173,
+  "baselineAudit": "../qa/reference-gap-2026-11-29/comparison.json",
+  "stages": [
+    {
+      "stage": 1,
+      "name": "랜딩 정적 예시",
+      "count": 3,
+      "totalAfter": 140,
+      "ids": [
+        "testimonial",
+        "logo-cloud",
+        "stats-section"
+      ]
+    },
+    {
+      "stage": 2,
+      "name": "독립 컴포넌트",
+      "count": 4,
+      "totalAfter": 144,
+      "ids": [
+        "chat-widget",
+        "top-app-bar",
+        "countdown",
+        "video-player"
+      ]
+    },
+    {
+      "stage": 3,
+      "name": "오류·첫 실행·입력",
+      "count": 4,
+      "totalAfter": 148,
+      "ids": [
+        "error-page",
+        "onboarding",
+        "rich-text-editor",
+        "social-login"
+      ]
+    },
+    {
+      "stage": 4,
+      "name": "기본 효과",
+      "count": 5,
+      "totalAfter": 153,
+      "ids": [
+        "fade-transition",
+        "typewriter",
+        "count-up",
+        "lazy-loading",
+        "smooth-scroll"
+      ]
+    },
+    {
+      "stage": 5,
+      "name": "텍스트 모션",
+      "count": 5,
+      "totalAfter": 158,
+      "ids": [
+        "kinetic-typography",
+        "text-scramble",
+        "word-rotate",
+        "text-reveal",
+        "shimmer"
+      ]
+    },
+    {
+      "stage": 6,
+      "name": "진입·빛·배경",
+      "count": 5,
+      "totalAfter": 163,
+      "ids": [
+        "blur-fade",
+        "gooey",
+        "meteors",
+        "border-beam",
+        "animated-beam"
+      ]
+    },
+    {
+      "stage": 7,
+      "name": "요소 상호작용",
+      "count": 5,
+      "totalAfter": 168,
+      "ids": [
+        "orbiting-elements",
+        "card-flip",
+        "glitch",
+        "pixel-dissolve",
+        "dock-magnification"
+      ]
+    },
+    {
+      "stage": 8,
+      "name": "스크롤·벡터",
+      "count": 5,
+      "totalAfter": 173,
+      "ids": [
+        "scrollytelling",
+        "svg-line-drawing",
+        "squash-stretch",
+        "liquid-fill",
+        "lottie-animation"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "testimonial",
+      "name": "Testimonial",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#testimonial",
+      "category": "페이지 구성과 랜딩",
+      "relatedIds": [
+        "card",
+        "feature-section"
+      ],
+      "screen": "고객 후기 제목 아래 후기 3개를 배치한다. 인용문·작성자·역할·가상 조직명을 표시하고, 길이가 다른 후기에서도 작성자 위치와 카드 간격을 맞춘다. 실제 고객의 추천처럼 오인되지 않게 예시 데이터임을 안내한다.",
+      "behavior": "정적 화면 예시. 기본 3개 후기를 그대로 보여주며 자동 슬라이드·별점 입력·후기 등록·저장 완료 동작을 만들지 않는다.",
+      "mobile": "PC 3열, 모바일 1열. 인용문을 자르거나 작성자를 겹치게 배치하지 않는다.",
+      "preview": "정적 대표 화면. 상세와 같은 후기·순서·카드 스타일을 축소 표시한다.",
+      "acceptance": "긴 인용문·긴 작성자명으로 줄바꿈 확인. 목록과 상세의 인용문·작성자 구성이 일치하고 불필요한 조작 버튼이 없어야 한다.",
+      "stage": 1,
+      "kind": "reference",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "logo-cloud",
+      "name": "Logo Cloud",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#logocloud",
+      "category": "페이지 구성과 랜딩",
+      "relatedIds": [
+        "marquee",
+        "feature-section"
+      ],
+      "screen": "소개 문구와 가상 조직 로고 6개를 같은 시각적 높이로 정렬한다. 넓이가 다른 로고를 수평 중앙에 배치하고 로고별 접근 가능한 이름을 제공한다. 자작 SVG·워드마크를 사용한다.",
+      "behavior": "정적 로고 묶음. hover 시 의미 없는 확대나 자동 흐름을 넣지 않는다. 움직이는 로고 띠는 기존 Marquee와 구분한다.",
+      "mobile": "PC 6열, 모바일 2열. 같은 로고 6개와 순서를 유지하고 열 수만 바꾼다.",
+      "preview": "정적 대표 화면. 목록에서는 글자 대신 무관한 도형을 보여주는 별도 축약판을 만들지 않는다.",
+      "acceptance": "로고 비율을 왜곡하지 않고 색 대비를 확인한다. SVG 로드 실패 시 조직명이 남으며 모바일에 가로 넘침이 없어야 한다.",
+      "stage": 1,
+      "kind": "reference",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "stats-section",
+      "name": "Stats Section",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#stats",
+      "category": "페이지 구성과 랜딩",
+      "relatedIds": [
+        "charts",
+        "count-up"
+      ],
+      "screen": "가상 서비스의 월간 활성 사용자 12,400명·응답 만족도 96%·평균 처리 시간 2.4분을 수치·단위·설명으로 묶는다. 기준 시점과 예시 데이터 표기를 함께 둔다.",
+      "behavior": "정적 통계 섹션. 숫자는 처음부터 최종값으로 표시한다. Count-up 효과나 임의의 실시간 증가를 섞지 않는다.",
+      "mobile": "PC 3열, 모바일 1열. 숫자와 단위가 분리되지 않고 설명을 자연스럽게 줄바꿈한다.",
+      "preview": "정적 대표 화면. 수치와 기준 시점을 상세와 동일하게 표시한다.",
+      "acceptance": "스크린리더 읽기 순서가 수치→단위→설명이어야 한다. 비교 기준 없는 상승 화살표나 가짜 실시간 상태를 표시하지 않는다.",
+      "stage": 1,
+      "kind": "reference",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "chat-widget",
+      "name": "Chat Widget",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#chatwidget",
+      "category": "레이어와 도움말",
+      "relatedIds": [
+        "chat-thread",
+        "popover",
+        "notification-center"
+      ],
+      "screen": "하나의 서비스 페이지 우측 하단에 상담 실행 버튼을 두고, 열면 제목·닫기/최소화·대화 기록·입력창이 있는 상담 패널을 표시한다. 닫혀도 같은 배경 페이지를 유지한다.",
+      "behavior": "closed(기본 닫힘) → open(대화) → sending(로컬 응답 대기) → unread(최소화 중 새 답변) → failed(실패·재전송). 최소화는 대화를 보존하고 완전 초기화는 외부 초기화만 수행한다. 로컬 예제 대화임을 명시한다.",
+      "mobile": "휴대폰 화면 하단에서 거의 전체 폭으로 열되 상단 제목·닫기·입력창을 유지한다. 대화 본문만 내부 스크롤하고 키보드 대체 동작을 제공한다.",
+      "preview": "6초: 0초 닫힘→1초 열림→2.5초 전송→4초 답변→5초 최소화·미확인 표시. 같은 패널을 사용한다.",
+      "acceptance": "기존 Chat Thread의 전송·실패 로직을 대화 모델/렌더 함수로 추출한 뒤 재사용한다. 기존 Scene 전체를 중첩하지 않는다. 패널 개폐 전후 배경 크기·배율이 같고 Esc가 바깥 상세 모달을 닫지 않아야 한다.",
+      "stage": 2,
+      "kind": "interactive",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "top-app-bar",
+      "name": "Top App Bar",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#appbar",
+      "category": "탐색과 이동",
+      "relatedIds": [
+        "navigation-bar",
+        "menu-button",
+        "list-detail"
+      ],
+      "screen": "예제 노트 앱 상단에 뒤로 가기·현재 화면 제목·검색/더보기 행동을 둔다. 목록과 문서 상세를 같은 앱 틀 안에서 전환한다. Navbar와 달리 현재 작업 화면의 문맥을 보여준다.",
+      "behavior": "list(기본 목록) → detail(문서 선택) → overflow(더보기 메뉴) → long-title(긴 제목). 뒤로 가기는 예제 내부 목록으로 복귀하고 외부 브라우저 이력을 바꾸지 않는다.",
+      "mobile": "360px에서도 뒤로 가기와 더보기는 남긴다. 검색 보조 행동은 더보기로 옮기고 긴 제목은 말줄임하되 전체 이름에 접근할 수 있게 한다.",
+      "preview": "6초: 목록→문서 상세→더보기→메뉴 닫기. 상단 바와 본문을 함께 보여준다.",
+      "acceptance": "메뉴 선택 후 메뉴가 닫히고 초점이 돌아와야 한다. 긴 제목이 아이콘을 밀어내지 않으며 모바일에서도 44px 수준의 조작 공간을 확보한다.",
+      "stage": 2,
+      "kind": "interactive",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "countdown",
+      "name": "Countdown Timer",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#countdown",
+      "category": "피드백과 상태",
+      "relatedIds": [
+        "progress-bar",
+        "status-indicator"
+      ],
+      "screen": "남은 시간을 분:초와 보조 진행선으로 표시하는 타이머 카드를 만든다. 기본 체험은 10초이며 시작·일시 정지/계속·다시 시작을 제공한다. 구매 유도나 가짜 긴급성 문구는 넣지 않는다.",
+      "behavior": "idle(10초 준비) → running → paused → expired(00:00). deadline 기준으로 계산하고 일시 정지는 남은 시간을 보존한다. 만료는 한 번만 알리고 계속 0 이하로 감소하지 않는다.",
+      "mobile": "숫자 크기는 읽을 수 있게 유지하고 행동 버튼이 필요하면 두 줄로 흐른다. PC와 같은 시간 의미를 유지한다.",
+      "preview": "12초: 1초 대기→10초 실제 카운트→만료. 미리보기에서 임의로 시간을 4배 빨리 흐르게 하지 않는다.",
+      "acceptance": "탭을 숨겼다 돌아와도 실제 경과 시간과 일치해야 한다. 매초 스크린리더 알림을 반복하지 않고 시작·정지·만료만 알린다. 초기화 후 이전 타이머가 남지 않는다.",
+      "stage": 2,
+      "kind": "interactive",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "video-player",
+      "name": "Video Player",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#videoplayer",
+      "category": "이미지와 갤러리",
+      "relatedIds": [
+        "slider",
+        "icon-button"
+      ],
+      "screen": "직접 제작한 짧은 무음 영상·포스터·한국어 WebVTT 자막을 가진 실제 video 플레이어를 만든다. 기본 브라우저 컨트롤을 바탕으로 재생·탐색·음량·자막·전체 화면을 체험한다.",
+      "behavior": "poster(기본 정지) → playing → paused → ended, media-error(실제 로딩 실패·재시도). 시간·진행률은 실제 미디어 이벤트에 연결한다. 가짜 재생 막대를 만들지 않는다.",
+      "mobile": "16:9 비율을 유지하고 화면 폭에 맞춘다. 터치 조작과 자막 잘림을 검증한다. 모바일 자동 전체 화면은 브라우저 정책에 따르고 강제하지 않는다.",
+      "preview": "목록은 동일 포스터를 기본으로 한다. 자동 시연이 필요한 경우 보이는 카드에서만 muted/playsInline 재생하고 사용자 소리를 자동 재생하지 않는다.",
+      "acceptance": "영상·자막·포스터를 로컬 자산으로 준비한 뒤 실제 재생/탐색/종료/자막을 확인한다. iframe 전체 화면 권한과 자막 로드를 검증한다. 카드 이탈·모달 종료 시 재생을 중단한다.",
+      "stage": 2,
+      "kind": "interactive",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "error-page",
+      "name": "404 / Error Page",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#errorpage",
+      "category": "피드백과 상태",
+      "relatedIds": [
+        "empty-state",
+        "inline-alert",
+        "button"
+      ],
+      "screen": "실제 오류 페이지처럼 상태 코드·원인에 맞는 제목·짧은 설명·복구 행동을 표시한다. 장식 도형으로만 빈 화면을 채우지 않고 404/403/500의 차이를 드러낸다.",
+      "behavior": "not-found(기본 404·예제 홈) / forbidden(403·접근 안내) / server-error(500·다시 시도) / recovered(예제 홈). 404를 재시도로 해결되는 오류처럼 안내하지 않는다. 실제 사이트 라우트를 고장 내지 않는다.",
+      "mobile": "동일한 코드·설명·행동을 단일 열로 보여준다. 긴 문구와 버튼이 화면 밖으로 나가지 않게 한다.",
+      "preview": "8초: 404→403→500→복구 후 예제 홈. 같은 Scene을 사용하고 바깥 상세보기는 유지한다.",
+      "acceptance": "각 원인과 행동이 맞아야 한다. 예제 홈/재시도는 체험 내부에서 실제로 화면을 바꾸고 바깥 URL을 이동시키지 않는다.",
+      "stage": 3,
+      "kind": "interactive",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "onboarding",
+      "name": "Onboarding Screens",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#onboarding",
+      "category": "탐색과 이동",
+      "relatedIds": [
+        "stepper",
+        "product-tour"
+      ],
+      "screen": "첫 실행 소개 3단계를 같은 프레임 안에 구성한다. 단계별 자작 그림·짧은 제목·한 문장 설명·단계 표시·이전/다음·건너뛰기를 두고 마지막에 시작하기를 제공한다.",
+      "behavior": "step-1(기본) → step-2 → step-3 → completed / skipped. 다시 보기로 처음에 돌아간다. 상품 구매나 계정 생성 같은 별도 과업을 끼워 넣지 않는다.",
+      "mobile": "360px 단일 열에서 그림→설명→행동 순서를 유지한다. PC는 그림과 설명을 나란히 놓을 수 있으나 단계별 정보는 동일하게 한다.",
+      "preview": "8초: 1→2→3→완료. 세 단계 화면을 공유하며 그림만 별도 목록 버전으로 바꾸지 않는다.",
+      "acceptance": "이전으로 이동해도 현재 단계가 올바르고 건너뛰기와 완료를 구별한다. 단계 변경 후 제목으로 초점을 옮기며 실제 사용자 완료 기록을 DB에 저장하지 않는다.",
+      "stage": 3,
+      "kind": "interactive",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "rich-text-editor",
+      "name": "Rich Text Editor",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#richtext",
+      "category": "입력과 검색",
+      "relatedIds": [
+        "textarea",
+        "code-block",
+        "inline-edit"
+      ],
+      "screen": "노트 편집 영역과 굵게·기울임·목록·링크·실행 취소/다시 실행 툴바를 구성한다. 서식이 적용된 실제 문장을 보여주고 정리된 출력 보기는 접어서 보조 정보로 둔다.",
+      "behavior": "editing(기본) / selection(선택 서식) / linked(링크 삽입) / empty(빈 문서). contentEditable+Selection/Range와 제한된 문서 모델을 사용한다. 문단·strong·em·목록·안전한 링크만 지원하고 자체 undo/redo 이력을 관리한다.",
+      "mobile": "툴바를 줄바꿈하고 편집 영역을 360px 폭에 맞춘다. 모바일 입력 중 선택 영역을 잃지 않게 툴바 동작을 처리한다.",
+      "preview": "8초: 기본 문장→구간 선택·굵게→목록→링크. 실제 편집 결과와 동일한 문서 모델을 그린다.",
+      "acceptance": "execCommand나 임의 HTML 실행에 의존하지 않는다. 한글 IME·선택 후 툴바 클릭·텍스트 붙여넣기·undo/redo·금지 링크 프로토콜을 검증한다. 전체 워드프로세서/협업 편집은 범위 밖이다.",
+      "stage": 3,
+      "kind": "interactive",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "social-login",
+      "name": "Social Login Button",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sociallogin",
+      "category": "입력과 검색",
+      "relatedIds": [
+        "auth-form",
+        "button",
+        "inline-alert"
+      ],
+      "screen": "로그인 제목 아래 공식 사전 승인 Google 로그인 버튼을 원본 비율로 표시한다. 현재 제공자는 Google 1개이며 실제 계정 연결 없이 로컬 응답 흐름을 체험함을 명시한다.",
+      "behavior": "idle(기본) → authorizing(중복 클릭 방지) → connected(예제 성공) / cancelled / failed(재시도). 실제 계정 선택·외부 OAuth·토큰 발급은 하지 않는다.",
+      "mobile": "버튼을 전체 폭으로 정렬하고 아이콘과 문구를 겹치지 않게 한다. 제공자 수가 늘어도 버튼 높이와 간격을 유지한다.",
+      "preview": "8초: 제공자 선택→처리 중→예제 성공→초기 화면. 실패는 상태 선택으로 따로 확인한다.",
+      "acceptance": "취소는 오류와 구별하고 재시도 후 버튼이 다시 작동해야 한다. 실제 로그인된 것처럼 공용 사이트 세션을 변경하지 않는다. 승인된 브랜드 자산 확보가 구현 선행 조건이다.",
+      "stage": 3,
+      "kind": "interactive",
+      "status": "implemented; browser verified; Turso draft registered; pending deployment/publication"
+    },
+    {
+      "id": "fade-transition",
+      "name": "Fade In / Out",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fade",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "view-transition",
+        "scroll-reveal"
+      ],
+      "screen": "하나의 알림 카드가 같은 자리에서 서서히 나타나고 사라지는 모습을 보여준다. 효과를 설명하기 위한 별도 작업 공간은 만들지 않는다.",
+      "behavior": "visible(기본) / fading-out / hidden / fading-in. 표시 전환 버튼으로 왕복한다. 사라진 요소는 포커스·클릭 대상에서 제외하고 레이아웃 자리는 유지한다.",
+      "mobile": "동일 카드와 동작을 폭에 맞춰 배치한다. 장식 동작에 터치 hover를 요구하지 않는다.",
+      "preview": "4초: 표시→0.5초 사라짐→숨김→0.5초 나타남. 미리보기와 체험의 easing·지속 시간을 일치시킨다.",
+      "acceptance": "빠른 연속 토글에도 최종 상태가 맞아야 한다. opacity 0인 카드가 키보드 초점을 받지 않고 모션 축소 설정에서는 즉시 전환한다.",
+      "stage": 4,
+      "kind": "effect"
+    },
+    {
+      "id": "typewriter",
+      "name": "Typewriter Effect",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#typewriter",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "kinetic-typography",
+        "word-rotate"
+      ],
+      "screen": "짧은 한국어 문장 “작은 아이디어를 기록하세요.”를 타이핑 커서와 함께 완성한다. 최종 문장의 영역을 미리 확보해 주변 배치를 흔들지 않는다.",
+      "behavior": "typing(기본 자동 시작) → complete → deleting → idle. 다시 재생으로 반복하며 직접 체험은 무한 반복을 기본으로 하지 않는다. 글자 분리는 grapheme 기준으로 처리한다.",
+      "mobile": "같은 문장을 모바일에서 자연스럽게 줄바꿈한다. 한 글자씩 추가돼도 버튼 위치와 캔버스 배율은 바뀌지 않는다.",
+      "preview": "6초: 타이핑 2.5초→완성 유지 2초→삭제 1.5초. 고정된 문장·속도·커서 주기를 공유한다.",
+      "acceptance": "한글/이모지가 분해되지 않아야 한다. 스크린리더는 전체 문장을 한 번 읽고 매 글자 변경을 방송하지 않는다. 모션 축소 시 완성 문장을 즉시 표시한다.",
+      "stage": 4,
+      "kind": "effect"
+    },
+    {
+      "id": "count-up",
+      "name": "Count-up / Number Ticker",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#countup",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "stats-section",
+        "charts"
+      ],
+      "screen": "“누적 기록 12,400건” 한 개의 수치가 0에서 목표까지 증가하는 모습을 보여준다. 자리 수와 단위를 고정해 흔들림을 막는다.",
+      "behavior": "idle(0) → counting(2초) → complete(12,400), paused. 시작/일시 정지/다시 시작은 실제 수치 변화에 연결한다.",
+      "mobile": "PC·모바일 모두 같은 최종값과 단위를 사용한다. 큰 숫자와 단위는 한 묶음으로 유지한다.",
+      "preview": "5초: 0.5초 대기→2초 증가→최종값 유지. Stats Section과 달리 시간에 따른 수치 표현이 학습 대상이다.",
+      "acceptance": "진행률 기반 계산으로 프레임 손실 후에도 목표에 정확히 도달한다. 최종값을 보조 텍스트로 제공하고 매 프레임 aria-live를 갱신하지 않는다.",
+      "stage": 4,
+      "kind": "effect"
+    },
+    {
+      "id": "lazy-loading",
+      "name": "Lazy Loading",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#lazyload",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "infinite-scroll",
+        "skeleton",
+        "image-gallery"
+      ],
+      "screen": "높이가 정해진 이미지 카드 4개가 들어 있는 작은 내부 스크롤 목록을 만든다. 아직 들어오지 않은 이미지 자리와 진입 후 로드된 이미지를 같은 위치에서 비교한다.",
+      "behavior": "before-entry(기본) → loading → loaded / failed(대체 텍스트·다시 로드). 실제 이미지 src 부여를 진입 시점까지 미루고 이미지 크기를 선점한다.",
+      "mobile": "모바일은 한 열·PC는 두 열. 두 기기 모두 예제 내부 스크롤 컨테이너를 관찰 대상으로 쓴다.",
+      "preview": "8초: 내부 목록 이동→이미지 진입→로드→다음 카드. 목록은 같은 자산·순서를 결정적인 시간으로 재현한다.",
+      "acceptance": "화면 밖 카드가 초기부터 요청되지 않는지 확인한다. 이미지 로드 전후 카드 높이와 배율이 같아야 한다. 실패 대체·재시도와 관찰자 해제를 검증한다.",
+      "stage": 4,
+      "kind": "effect"
+    },
+    {
+      "id": "smooth-scroll",
+      "name": "Smooth Scroll",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#smoothscroll",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "table-of-contents",
+        "back-to-top"
+      ],
+      "screen": "예제 문서의 섹션 메뉴와 제목 3개를 둔다. 섹션 버튼을 누르면 예제 내부 스크롤 영역이 해당 제목으로 이동한다.",
+      "behavior": "top(기본) / moving / section-2 / section-3. 즉시 이동과 부드러운 이동을 상태 프리셋으로 비교한다. 사용자가 휠·터치로 개입하면 새 입력을 우선한다.",
+      "mobile": "모바일 메뉴를 한 줄 넘침/줄바꿈으로 정리하고 제목이 고정 메뉴에 가려지지 않게 한다. 외부 페이지 스크롤은 건드리지 않는다.",
+      "preview": "8초: 섹션1→3→2→처음. 같은 내부 스크롤 위치를 시간으로 재현한다.",
+      "acceptance": "이동 후 대상 제목을 키보드로 이어 읽을 수 있어야 한다. 모션 축소 시 즉시 이동하고 사용자 스크롤을 강제로 되돌리지 않는다.",
+      "stage": 4,
+      "kind": "effect"
+    },
+    {
+      "id": "kinetic-typography",
+      "name": "Kinetic Typography",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#kinetic",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "typewriter",
+        "easing"
+      ],
+      "screen": "완성된 제목 “작게 시작하고 크게 연결하세요”의 단어가 위치·회전·크기를 달리하며 리듬 있게 들어온다. 글자를 입력하는 효과와 구별한다.",
+      "behavior": "ready → playing(기본 재생) → settled / paused. 재생·정지는 외부 상태/초기화와 최소한의 공통 재생 컨트롤에 연결한다.",
+      "mobile": "PC 두 줄·모바일 세 줄로 기준 행을 지정한다. 이동 시작점은 각 단어의 최종 배치 기준으로 계산한다.",
+      "preview": "6초: 단어별 지연 진입 2.5초→완성 유지. 동일 단어와 최종 배치를 사용한다.",
+      "acceptance": "글자와 단어가 재생 중 캔버스 밖으로 잘리지 않아야 한다. 접근성 트리에는 완성 문장 하나만 남기고 축소 모션은 최종 배치를 보여준다.",
+      "stage": 5,
+      "kind": "effect"
+    },
+    {
+      "id": "text-scramble",
+      "name": "Text Scramble / Decode",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#scramble",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "typewriter",
+        "glitch"
+      ],
+      "screen": "제목 “DESIGN SYSTEM”이 임시 문자에서 실제 문자로 차례로 확정된다. 최종 텍스트와 같은 폭·행 높이를 확보한다.",
+      "behavior": "scrambling(기본) → resolved / paused. 다시 재생은 같은 seed·같은 순서로 실행하며 문자 수나 최종 문장을 임의로 바꾸지 않는다.",
+      "mobile": "모바일에서 한 줄이 넘으면 두 줄로 정한 동일 문구를 사용한다. 자리 확정 중 폭이 출렁이지 않게 한다.",
+      "preview": "5초: 1.8초 해독→최종 문장 유지. 랜덤 문자는 seed로 결정해 목록·상세를 일치시킨다.",
+      "acceptance": "표시용 임시 문자만 aria-hidden 처리하고 완성 문장은 항상 읽을 수 있어야 한다. 프레임마다 React 전체 트리를 갱신하지 않는다.",
+      "stage": 5,
+      "kind": "effect"
+    },
+    {
+      "id": "word-rotate",
+      "name": "Word Rotate",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#wordrotate",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "typewriter",
+        "carousel"
+      ],
+      "screen": "“아이디어를 [기록/정리/공유]하세요”에서 대괄호 자리에 해당하는 한 단어만 세로로 교체한다. 나머지 문장은 움직이지 않는다.",
+      "behavior": "record(기본) → organize → share / paused. 교체 영역은 가장 긴 단어 기준으로 확보하고 이전 단어는 비활성 처리한다.",
+      "mobile": "같은 세 단어를 사용한다. 문장 줄바꿈은 허용하되 교체 슬롯의 폭·높이는 해당 기기에서 일정하게 유지한다.",
+      "preview": "6초: 2초마다 단어 교체, 마지막에서 처음으로 연결. 공통 재생 시간에 따라 동일 슬롯을 렌더한다.",
+      "acceptance": "이전 단어와 새 단어가 접근성 트리에 중복 노출되지 않아야 한다. 정지 후 단어가 중간에 잘린 채 남지 않으며 모션 축소는 정적 단어 하나를 보여준다.",
+      "stage": 5,
+      "kind": "effect"
+    },
+    {
+      "id": "text-reveal",
+      "name": "Text Reveal / Mask Reveal",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#textreveal",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "scroll-reveal",
+        "stagger-animation"
+      ],
+      "screen": "완성된 제목 두 줄이 각 줄의 마스크 아래에서 위로 드러난다. 텍스트는 처음부터 존재하고 클리핑 영역만 변한다.",
+      "behavior": "masked → revealing(기본 재생) → revealed / paused. 다시 재생 외에 가짜 업무 완료 상태를 만들지 않는다.",
+      "mobile": "PC 두 줄·모바일 세 줄. 기기별 줄의 높이에 맞춰 마스크를 계산하고 자소·밑줄이 잘리지 않게 한다.",
+      "preview": "5초: 줄별 0.15초 지연·0.7초 reveal→완성 유지. 동일 줄 분할 규칙을 공유한다.",
+      "acceptance": "폰트 로드 후 경계를 재측정한다. 완성 후 텍스트 선택이 가능하고 모션 축소 시 마스크 없이 전체 문장을 표시한다.",
+      "stage": 5,
+      "kind": "effect"
+    },
+    {
+      "id": "shimmer",
+      "name": "Shiny Text / Shimmer",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#shinytext",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "skeleton",
+        "glow-orb"
+      ],
+      "screen": "읽을 수 있는 짧은 강조 문구 위로 얇은 빛이 한 번 지나간다. 로딩 중 Skeleton의 반짝임과 다른 용도임을 설명한다.",
+      "behavior": "rest(기본 정적 문구) → sweeping → rest / paused. 강조 재생 버튼으로 한 번 실행하고 연속 반복은 선택 프리셋으로만 제공한다.",
+      "mobile": "동일 문구와 읽기 대비를 유지한다. 빛의 폭은 글자 영역에 맞춰 제한한다.",
+      "preview": "5초: 대기→1.5초 빛 이동→정적 문구. 밝기 때문에 글자가 사라지지 않게 한다.",
+      "acceptance": "그라디언트 지원 여부와 무관하게 원문 색상으로 읽을 수 있어야 한다. 축소 모션에서는 빛만 제거하며 로딩 상태로 오인할 문구를 쓰지 않는다.",
+      "stage": 5,
+      "kind": "effect"
+    },
+    {
+      "id": "blur-fade",
+      "name": "Blur Fade / Blur-in",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#blurfade",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "fade-transition",
+        "scroll-reveal"
+      ],
+      "screen": "같은 사진 카드가 약한 흐림·투명도·짧은 이동을 줄이며 또렷해진다. Fade와 달리 선명도 변화가 핵심이다.",
+      "behavior": "blurred → entering(기본) → clear / paused. 다시 재생으로 같은 카드에 효과를 적용한다.",
+      "mobile": "사진과 제목을 같은 순서로 유지한다. 모바일에서는 blur 반경과 이동 거리를 낮춰 글자의 장시간 흐림을 피한다.",
+      "preview": "5초: 0.8초 진입→선명한 카드 유지. 목록에서만 과한 확대·다른 사진을 쓰지 않는다.",
+      "acceptance": "최종 상태의 filter를 제거해 글자가 흐릿하게 남지 않아야 한다. 필터 경계가 잘리지 않고 축소 모션은 처음부터 선명한 카드를 표시한다.",
+      "stage": 6,
+      "kind": "effect"
+    },
+    {
+      "id": "gooey",
+      "name": "Gooey / Metaball",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#gooey",
+      "category": "배경 효과",
+      "relatedIds": [
+        "blob",
+        "particles"
+      ],
+      "screen": "장식 원 두 개가 가까워지면 연결됐다가 떨어지는 Metaball 장면을 만든다. 이름만 Blob으로 바꾼 단일 도형 변형과 구별한다.",
+      "behavior": "separated(기본) → merging → joined → separating / paused. 합치기·분리 프리셋으로 두 원의 거리를 바꾼다.",
+      "mobile": "같은 두 원을 좁은 캔버스에 배치하고 합쳐짐을 유지한다. 터치 드래그가 필수인 예제로 만들지 않는다.",
+      "preview": "6초: 분리→접근→연결→분리. 결정된 궤적을 같은 SVG 필터로 그린다.",
+      "acceptance": "SVG 필터 경계를 충분히 확보해 가장자리가 잘리지 않아야 한다. 미지원 시 분리된 원으로 대체하고 읽을 콘텐츠·버튼에는 필터를 적용하지 않는다.",
+      "stage": 6,
+      "kind": "effect"
+    },
+    {
+      "id": "meteors",
+      "name": "Meteors / Shooting Stars",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#meteors",
+      "category": "배경 효과",
+      "relatedIds": [
+        "starfield",
+        "particles"
+      ],
+      "screen": "어두운 배경 위에 적은 수의 별똥별이 대각선으로 지나간다. 전경 제목은 별도 레이어에서 고정하고 대비를 확보한다.",
+      "behavior": "running(기본) / paused / sparse(낮은 밀도). 일정 seed의 위치·시작 시각을 사용하며 실사용 정보 상태처럼 성공/실패를 만들지 않는다.",
+      "mobile": "모바일은 입자 수를 줄이되 동일 방향·표현을 유지한다. 전체 모바일 화면을 가리는 커다란 광선을 만들지 않는다.",
+      "preview": "6초 반복, 궤적·지연을 같은 시간 함수로 계산한다. 포스터에는 별똥별이 보이는 시점을 선택한다.",
+      "acceptance": "내용 클릭을 방해하지 않도록 장식은 pointer-events none. 강한 번쩍임을 피하고 숨김/화면 이탈 시 정지, 축소 모션에서는 정적 별 배경을 표시한다.",
+      "stage": 6,
+      "kind": "effect"
+    },
+    {
+      "id": "border-beam",
+      "name": "Border Beam",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#borderbeam",
+      "category": "배경 효과",
+      "relatedIds": [
+        "glow-orb",
+        "card"
+      ],
+      "screen": "정적인 소개 카드의 테두리를 따라 짧은 빛이 한 바퀴 이동한다. 카드 내용과 버튼은 같은 자리에서 읽고 조작할 수 있다.",
+      "behavior": "running(기본) / paused / static. 테두리 경로·빛의 길이만 조절하고 카드 크기를 계속 바꾸지 않는다.",
+      "mobile": "카드 폭이 달라지면 모서리 곡률과 경로를 다시 맞춘다. 글자 주변을 가로지르는 빛으로 바꾸지 않는다.",
+      "preview": "6초 한 바퀴. 같은 경로·속도·빛 길이를 사용하며 목록은 카드 전체를 포함한다.",
+      "acceptance": "빛이 테두리 바깥으로 잘리지 않고 카드 내부 텍스트에 덮이지 않아야 한다. 정지 상태에도 경계선이 남고 축소 모션에서는 일반 테두리를 제공한다.",
+      "stage": 6,
+      "kind": "effect"
+    },
+    {
+      "id": "animated-beam",
+      "name": "Animated Beam",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#beam",
+      "category": "배경 효과",
+      "relatedIds": [
+        "timeline",
+        "beams"
+      ],
+      "screen": "원본→처리→결과 3개 노드를 연결하는 얇은 선 위로 빛이 흐른다. 연결 관계가 먼저 보이고 움직임이 방향을 보충한다.",
+      "behavior": "idle(기본 연결선) → flowing → arrived / paused. 전송 시연으로 한 번 흐르게 하며 실제 서버 처리라고 표현하지 않는다.",
+      "mobile": "PC 가로 3노드, 모바일 세로 3노드로 재배치한다. 연결선은 노드의 실제 중심에서 다시 계산한다.",
+      "preview": "6초: 연결선→왼쪽에서 오른쪽 흐름→결과 도착. 모바일은 위에서 아래 같은 의미를 유지한다.",
+      "acceptance": "노드 이동·폰트 로드 후 연결점이 맞아야 한다. 장식 배경 Beams와 구별하고 모션 축소에서도 화살표/레이블만으로 방향을 이해할 수 있어야 한다.",
+      "stage": 6,
+      "kind": "effect"
+    },
+    {
+      "id": "orbiting-elements",
+      "name": "Orbiting Circles",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#orbit",
+      "category": "배경 효과",
+      "relatedIds": [
+        "particles",
+        "avatar"
+      ],
+      "screen": "중앙의 핵심 기능 주위로 작은 아이콘 4개가 두 개의 궤도를 돈다. 공전 관계를 보여주는 장식 예시이며 실제 내비게이션으로 가장하지 않는다.",
+      "behavior": "orbiting(기본) / paused / static. 동일 주기·방향을 사용하는 결정적 궤도를 구현한다.",
+      "mobile": "모바일은 궤도 반경과 아이콘 수의 간격을 조정해 화면 안에 보이게 한다. 아이콘 자체의 읽을 수 있는 최소 크기는 유지한다.",
+      "preview": "8초 반복, 초기 각도와 궤도를 고정한다. 목록·상세 모두 중앙 노드와 궤도 2개를 포함한다.",
+      "acceptance": "아이콘이 서로 겹치거나 중심을 통과하지 않아야 한다. 의미 있는 레이블은 고정된 보조 목록으로도 읽을 수 있게 하고 축소 모션에서는 정지 배치한다.",
+      "stage": 7,
+      "kind": "effect"
+    },
+    {
+      "id": "card-flip",
+      "name": "Card Flip",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#flip",
+      "category": "커서와 인터랙션",
+      "relatedIds": [
+        "card",
+        "tilt-card"
+      ],
+      "screen": "앞면은 행사 요약, 뒷면은 일시·장소인 동일 크기 카드다. 앞뒤 전환 버튼을 명시하고 호버만으로 뒤집지 않는다.",
+      "behavior": "front(기본) → flipping → back. 다시 앞면으로 돌아간다. 같은 카드의 두 면을 사용하며 뒤집기 중 외곽 크기는 고정한다.",
+      "mobile": "탭으로 전환하고 앞/뒤 모두 폰 폭에 맞는 동일 크기로 배치한다. 모바일만 정보를 삭제하지 않는다.",
+      "preview": "6초: 앞면 유지→0.6초 뒤집기→뒷면 유지→복귀. 직접 체험과 같은 앞뒤 콘텐츠를 사용한다.",
+      "acceptance": "보이지 않는 면은 초점과 접근성 트리에서 제외한다. Space/Enter로 동작하고 뒤집은 후 조작 위치가 유지되며 축소 모션은 즉시 면을 교체한다.",
+      "stage": 7,
+      "kind": "effect"
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch Effect",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#glitch",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "text-scramble",
+        "kinetic-typography"
+      ],
+      "screen": "원문 제목에 짧은 수평 단절과 색상 채널 어긋남을 적용한다. 원문이 계속 읽히는 상태를 기본으로 삼는다.",
+      "behavior": "rest(기본) → burst(0.4초) → rest / paused. 효과 보기로 한 번만 실행하고 강한 지속 깜박임은 제공하지 않는다.",
+      "mobile": "같은 제목을 폭에 맞추고 흔들리는 장식 복제본은 원문 영역 안에 제한한다.",
+      "preview": "5초: 정적 원문→짧은 효과→정적 원문 유지. 프레임별 난수 대신 고정 패턴을 사용한다.",
+      "acceptance": "원문 접근성 텍스트는 하나여야 한다. 밝은 전체 화면 점멸을 금지하고 축소 모션에서는 원문만 표시한다. 제목이 실제 레이아웃을 좌우로 밀지 않는다.",
+      "stage": 7,
+      "kind": "effect"
+    },
+    {
+      "id": "pixel-dissolve",
+      "name": "Dispersion / Pixel Dissolve",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dispersion",
+      "category": "이미지와 갤러리",
+      "relatedIds": [
+        "image-gallery",
+        "fade-transition"
+      ],
+      "screen": "자작 이미지 한 장이 작은 타일로 흩어졌다가 같은 위치에 다시 모인다. 이미지가 없는 임의 점 효과로 대체하지 않는다.",
+      "behavior": "intact(기본) → dissolving → dispersed → assembling. 흩어짐/복원은 같은 타일 좌표·seed를 사용한다.",
+      "mobile": "모바일은 타일 수와 최대 이동 거리를 줄이고 동일 이미지 전체를 유지한다. 화면 밖 무한 확산을 하지 않는다.",
+      "preview": "8초: 원본→1.5초 분해→유지→1.5초 복원→원본. 재시작 시 같은 궤적이다.",
+      "acceptance": "로컬 이미지로 Canvas 오염을 피하고 타일 수를 제한한다. 복원 후 틈새·흐림이 없어야 하며 축소 모션에서는 원본/숨김을 즉시 교체한다.",
+      "stage": 7,
+      "kind": "effect"
+    },
+    {
+      "id": "dock-magnification",
+      "name": "Dock Magnification",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dock",
+      "category": "커서와 인터랙션",
+      "relatedIds": [
+        "bottom-navigation",
+        "tooltip"
+      ],
+      "screen": "화면 하단에 5개 앱 아이콘과 이름을 둔다. 포인터 가까운 아이콘이 커지지만 클릭 영역과 기준선은 안정적으로 유지한다.",
+      "behavior": "rest(기본) / magnified / focused / selected. 포인터 거리로 크기를 계산하고 키보드 초점에도 같은 강조를 제공한다. 앱 클릭은 예제 내부 선택만 바꾼다.",
+      "mobile": "모바일은 hover 확대를 제거하고 동일 아이콘의 탭 선택과 이름 표시를 제공한다. 터치에 PC 포인터 효과를 흉내 내도록 강요하지 않는다.",
+      "preview": "6초: 포인터가 좌→우 이동→아이콘 선택→원위치. 같은 아이콘·순서·선택 표시를 유지한다.",
+      "acceptance": "transform 확대가 레이아웃을 다시 밀어 포인터 진동을 만들지 않아야 한다. 아이콘 이름은 키보드/터치로도 보이고 외부 앱을 실행하지 않는다.",
+      "stage": 7,
+      "kind": "effect"
+    },
+    {
+      "id": "scrollytelling",
+      "name": "Scrollytelling / Sticky Scroll",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#scrollytelling",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "sticky-sidebar",
+        "scroll-progress",
+        "parallax-scroll"
+      ],
+      "screen": "짧은 제품 설명 3단계와 연결된 그림을 둔다. PC에서는 설명이 스크롤되는 동안 그림이 고정되고 현재 단계에 맞게 그림의 강조가 바뀐다.",
+      "behavior": "intro(기본) → step-2 → step-3 → end. 진행 기준은 예제 내부 스크롤 위치이며 외부 브라우저 스크롤을 가로채지 않는다.",
+      "mobile": "모바일은 단계별 설명 바로 아래 그림을 둔 선형 흐름으로 바꾼다. 360px에서 좁은 두 열을 억지로 유지하지 않는다.",
+      "preview": "10초: 내부 문서 진행 1→2→3→마지막. 상세의 동일 그림·설명을 시간 기반 스크롤로 재현한다.",
+      "acceptance": "고정 그림이 부모 영역 밖으로 남지 않아야 한다. 키보드/터치로 모든 단계를 읽을 수 있고 축소 모션은 단계별 정적 그림을 제공한다.",
+      "stage": 8,
+      "kind": "effect"
+    },
+    {
+      "id": "svg-line-drawing",
+      "name": "Line Drawing (SVG Path)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#linedraw",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "progress-bar",
+        "easing"
+      ],
+      "screen": "자작 SVG 체크 경로 또는 간단한 선화가 시작점부터 끝까지 그려진다. 실제 path의 dashoffset을 사용하고 완성 경로를 고정한다.",
+      "behavior": "ready → drawing(기본) → complete / paused. 다시 그리기로 재생한다. 체크 모양이 실제 저장 성공을 의미한다고 속이지 않는다.",
+      "mobile": "동일 viewBox와 경로를 비율 유지해 배치한다. 선 두께가 지나치게 얇아지지 않게 한다.",
+      "preview": "5초: 1.8초 그리기→완성 유지. 경로 길이를 측정하거나 정규화해 동일 진행률을 공유한다.",
+      "acceptance": "경로가 중간에서 끊기거나 끝점이 잘리지 않아야 한다. 의미 있는 그림에는 설명을 제공하고 축소 모션은 완성 경로를 즉시 표시한다.",
+      "stage": 8,
+      "kind": "effect"
+    },
+    {
+      "id": "squash-stretch",
+      "name": "Squash & Stretch",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#squash",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "easing",
+        "ripple"
+      ],
+      "screen": "바닥으로 떨어지는 원이 충돌 때 납작해지고 상승 때 길어지는 장면을 보여준다. 비교 프리셋에서 같은 이동에 변형만 제거해 차이를 보게 한다.",
+      "behavior": "ready → bouncing(기본) → settled / no-deformation / paused. 이동과 변형을 분리해 같은 궤적에서 비교한다.",
+      "mobile": "같은 바닥·원·이동 범위를 폰 폭 안에 두고 바닥이 움직이지 않게 한다.",
+      "preview": "6초: 낙하→충돌→반동→정지. 기준 이동은 같고 스케일만 변형한다.",
+      "acceptance": "접지 순간 transform-origin이 바닥에 맞아야 한다. scaleX와 scaleY를 대응시켜 부피감이 과도하게 변하지 않으며 축소 모션에서는 정지 원을 보여준다.",
+      "stage": 8,
+      "kind": "effect"
+    },
+    {
+      "id": "liquid-fill",
+      "name": "Liquid Fill / Wave",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#liquidfill",
+      "category": "피드백과 상태",
+      "relatedIds": [
+        "progress-bar",
+        "charts"
+      ],
+      "screen": "원형 게이지 안의 물결 높이로 65%를 표현한다. 숫자 65%를 항상 표시해 물결만으로 값을 판단하지 않게 한다.",
+      "behavior": "low(25%) / medium(기본 65%) / full(100%) / paused. 상태 변경은 물 높이로 반영하고 물결 이동은 부수 효과로 분리한다.",
+      "mobile": "같은 원형 게이지와 수치를 유지한다. 모바일에서 게이지 크기를 제한하되 숫자를 읽을 수 있게 한다.",
+      "preview": "8초: 25→65→100→65%. 동일 수치와 수면 높이 매핑을 사용한다.",
+      "acceptance": "0~100% 경계를 지키고 정지해도 값이 읽혀야 한다. 실제 작업 진행률과 연결되지 않은 예시임을 설명하며 축소 모션에서도 수치/물 높이 변화는 유지한다.",
+      "stage": 8,
+      "kind": "effect"
+    },
+    {
+      "id": "lottie-animation",
+      "name": "Lottie Animation",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#lottie",
+      "category": "레이아웃과 모션",
+      "relatedIds": [
+        "svg-line-drawing",
+        "loading-spinner"
+      ],
+      "screen": "직접 만든 벡터 JSON 애니메이션 하나를 실제 Lottie 렌더러로 표시한다. 재생/정지·다시 재생·프레임 이동·반복 선택을 제공한다. CSS 회전을 Lottie라고 부르지 않는다.",
+      "behavior": "ready → playing(기본) → paused → completed / load-error. lottie-web SVG 렌더러를 선택하되 도입 시 공식 문서·버전·라이선스를 확인하고 로컬 JSON과 전용 지연 로딩 번들로 묶는다.",
+      "mobile": "동일 JSON을 viewBox 비율로 맞춘다. 폰 화면 안에서 프레임 조작 버튼과 슬라이더가 겹치지 않게 한다.",
+      "preview": "원본 JSON의 6초 타임라인. 목록과 관찰은 같은 렌더러를 시간에 맞춰 seek하며 별도의 닮은 CSS 애니메이션을 만들지 않는다.",
+      "acceptance": "JSON 파싱/로딩 실패·재시도·seek·종료를 실제로 검증한다. 화면 이탈 시 정지하고 해제 시 renderer.destroy를 호출한다. 축소 모션은 의미 있는 정적 프레임을 제공하며 JSON 외부 이미지/폰트 요청을 금지한다.",
+      "stage": 8,
+      "kind": "effect"
+    }
+  ],
+  "progress": {
+    "date": "2026-12-01",
+    "implementedAndReviewed": [
+      "testimonial",
+      "logo-cloud",
+      "stats-section",
+      "chat-widget",
+      "top-app-bar",
+      "countdown",
+      "video-player",
+      "error-page",
+      "onboarding",
+      "rich-text-editor",
+      "social-login",
+      "fade-transition",
+      "typewriter",
+      "count-up",
+      "lazy-loading",
+      "smooth-scroll",
+      "kinetic-typography",
+      "text-scramble",
+      "word-rotate",
+      "text-reveal",
+      "shimmer"
+    ],
+    "registered": 158,
+    "published": 137,
+    "drafts": 21,
+    "remainingUnimplemented": 15,
+    "publication": "pending source deployment; never publish unserved demo IDs"
+  }
+}

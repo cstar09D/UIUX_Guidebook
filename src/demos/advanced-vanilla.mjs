@@ -462,7 +462,7 @@ function setupEmpty() {
         b.setAttribute("aria-pressed", String(b.dataset.emptyMode === mode)),
       );
     area.setAttribute("aria-busy", String(phase === "loading"));
-    failure.hidden = mode !== "error";
+    failure.hidden = mode !== "error" || phase === "data";
     failure.querySelector("input").disabled = phase === "loading";
     area.innerHTML =
       phase === "data"
@@ -484,6 +484,10 @@ function setupEmpty() {
       (b.onclick = () => {
         clearTimeout(timer);
         mode = b.dataset.emptyMode;
+        if (mode !== "error") {
+          fail = false;
+          failure.querySelector("input").checked = false;
+        }
         phase = "empty";
         render();
       }),
@@ -868,6 +872,7 @@ function setupLoad() {
       reader.dataset.reading = String(selected);
     }
     failure.disabled = pending;
+    failure.closest("label").hidden = count >= items.length;
     controls.innerHTML =
       (count < items.length
         ? `<button type="button" data-load-more ${pending ? "disabled" : ""}>${pending ? "불러오는 중" : failed ? "다시 불러오기" : "더 보기"}</button>`
@@ -1034,6 +1039,8 @@ function setupSticky() {
   }
   check.onchange = () => {
     title.classList.toggle("is-unpinned", !check.checked);
+    direction.closest("label").hidden = !check.checked;
+    if (!check.checked) direction.checked = false;
     title.classList.remove("is-direction-hidden");
     update();
   };

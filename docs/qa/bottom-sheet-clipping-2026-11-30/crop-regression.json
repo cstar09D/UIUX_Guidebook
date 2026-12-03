@@ -1,0 +1,38 @@
+[
+  {
+    "id": "modal",
+    "device": "PC",
+    "crop": {
+      "left": 0,
+      "top": 0
+    },
+    "result": "PASS"
+  },
+  {
+    "id": "modal",
+    "device": "모바일",
+    "crop": {
+      "left": 0,
+      "top": 0
+    },
+    "result": "PASS"
+  },
+  {
+    "id": "navigation-drawer",
+    "device": "PC",
+    "crop": {
+      "left": 0,
+      "top": 0
+    },
+    "result": "PASS"
+  },
+  {
+    "id": "navigation-drawer",
+    "device": "모바일",
+    "crop": {
+      "left": 0,
+      "top": 0
+    },
+    "result": "PASS"
+  }
+]

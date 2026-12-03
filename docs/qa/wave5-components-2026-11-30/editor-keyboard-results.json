@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "format": "React",
+      "width": 1024,
+      "result": "keyboard format/undo/redo, emoji, full selection Enter, paragraph caret, list Enter/exit, toolbar alignment PASS"
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "result": "keyboard format/undo/redo, emoji, full selection Enter, paragraph caret, list Enter/exit, toolbar alignment PASS"
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "result": "keyboard format/undo/redo, emoji, full selection Enter, paragraph caret, list Enter/exit, toolbar alignment PASS"
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "result": "keyboard format/undo/redo, emoji, full selection Enter, paragraph caret, list Enter/exit, toolbar alignment PASS"
+    }
+  ],
+  "errors": []
+}

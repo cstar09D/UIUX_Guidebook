@@ -219,7 +219,8 @@ export function W3ChartsScene({
   time = 0,
   reduced = false,
 }: W3Props) {
-  const root = useRef<HTMLDivElement>(null);
+  const root = useRef<HTMLDivElement>(null),
+    tooltipId = useId();
   useW3(root, attachWave3Charts, preview, time, [
     "bar",
     "line",
@@ -234,7 +235,7 @@ export function W3ChartsScene({
       preview={preview}
       reduced={reduced}
     >
-      <div className="w3-actions">
+      <div className="w3-actions w3-chart-controls">
         <label className="w3-field">
           집계 기간
           <DemoSelect data-w3-chart-period defaultValue="week">
@@ -242,7 +243,11 @@ export function W3ChartsScene({
             <option value="previous">지난 주</option>
           </DemoSelect>
         </label>
-        <div className="w3-actions" role="group" aria-label="차트 모양">
+        <div
+          className="w3-actions w3-chart-modes"
+          role="group"
+          aria-label="차트 모양"
+        >
           {[
             ["bar", "막대"],
             ["line", "선"],
@@ -264,60 +269,93 @@ export function W3ChartsScene({
         <strong className="w3-big-number" data-w3-chart-total>
           60건
         </strong>
-        <div className="w3-bars" data-w3-chart-panel="bar">
-          {["월", "화", "수"].map((name) => (
-            <button type="button" data-w3-bar key={name}>
-              <strong>0</strong>
-              <i />
-              <span>{name}</span>
-            </button>
-          ))}
-        </div>
-        <div className="w3-line" data-w3-chart-panel="line" hidden>
-          <svg
-            viewBox="0 0 250 145"
-            role="img"
-            aria-label="월·화·수 완료 건수 선 그래프"
-          >
-            <path d="M20 15V125H235" fill="none" stroke="#ccd8ec" />
-            <polyline
-              data-w3-line
-              fill="none"
-              stroke="#3478ee"
-              strokeWidth="4"
-              points="25,85 125,65 225,25"
+        <div className="w3-chart-plot" data-w3-chart-plot>
+          <div className="w3-bars" data-w3-chart-panel="bar">
+            {["월", "화", "수"].map((name) => (
+              <button type="button" data-w3-bar data-w3-chart-point key={name}>
+                <strong>0</strong>
+                <i />
+                <span>{name}</span>
+              </button>
+            ))}
+          </div>
+          <div className="w3-line" data-w3-chart-panel="line" hidden>
+            <svg
+              viewBox="0 0 250 145"
+              role="group"
+              aria-label="월·화·수 완료 건수 선 그래프"
+            >
+              <path d="M20 15V125H235" fill="none" stroke="#ccd8ec" />
+              <polyline
+                data-w3-line
+                fill="none"
+                stroke="#3478ee"
+                strokeWidth="4"
+                points="25,85 125,65 225,25"
+              />
+              {["월", "화", "수"].map((name, i) => (
+                <circle
+                  key={name}
+                  data-w3-line-point
+                  data-w3-chart-point
+                  data-index={i}
+                  cx={25 + i * 100}
+                  cy="85"
+                  r="6"
+                  tabIndex={0}
+                  role="button"
+                  aria-label={`${name} 완료 건수`}
+                  fill="#3478ee"
+                  stroke="white"
+                  strokeWidth="2"
+                />
+              ))}
+            </svg>
+            <p>월 · 화 · 수 (건)</p>
+          </div>
+          <div className="w3-donut" data-w3-chart-panel="donut" hidden>
+            <button
+              type="button"
+              className="w3-donut-hit"
+              data-w3-chart-point
+              data-w3-donut-point
+              aria-label="전체 중 월요일 완료 비중 보기"
             />
-          </svg>
-          <p>월 · 화 · 수 (건)</p>
-        </div>
-        <div className="w3-donut" data-w3-chart-panel="donut" hidden>
-          <svg
-            viewBox="0 0 120 120"
-            role="img"
-            aria-label="전체 중 월요일 완료 비중"
-          >
-            <circle
-              cx="60"
-              cy="60"
-              r="43"
-              fill="none"
-              stroke="#e6efff"
-              strokeWidth="16"
-            />
-            <circle
-              data-w3-donut
-              cx="60"
-              cy="60"
-              r="43"
-              pathLength="100"
-              fill="none"
-              stroke="#3478ee"
-              strokeWidth="16"
-              transform="rotate(-90 60 60)"
-            />
-          </svg>
-          <strong data-w3-share>20%</strong>
-          <span>전체 중 월요일</span>
+            <svg
+              viewBox="0 0 120 120"
+              role="img"
+              aria-label="전체 중 월요일 완료 비중"
+            >
+              <circle
+                cx="60"
+                cy="60"
+                r="43"
+                fill="none"
+                stroke="#e6efff"
+                strokeWidth="16"
+              />
+              <circle
+                data-w3-donut
+                cx="60"
+                cy="60"
+                r="43"
+                pathLength="100"
+                fill="none"
+                stroke="#3478ee"
+                strokeWidth="16"
+                transform="rotate(-90 60 60)"
+              />
+            </svg>
+            <strong data-w3-share>20%</strong>
+            <span>전체 중 월요일</span>
+          </div>
+          <div
+            id={tooltipId}
+            className="w3-chart-tooltip"
+            data-w3-chart-tooltip
+            role="tooltip"
+            hidden
+          />
         </div>
         <p data-w3-chart-empty-note hidden>
           집계 결과 0건 · 비율 없음
@@ -901,37 +939,59 @@ export function W3ConsentScene({
     <W3Frame
       root={root}
       id="consent-banner"
-      title="선택할 수 있는 동의 안내"
+      title="사이트의 쿠키 동의 배너"
       preview={preview}
       reduced={reduced}
     >
       <div className="w3-consent-page">
-        <div className="w3-copy-lines" aria-hidden="true">
-          <i />
-          <i />
-          <i />
-        </div>
-        <p data-w3-consent-summary />
-        <button type="button" data-w3-consent-reopen>
-          예제 동의 설정
-        </button>
+        <header className="w3-consent-site-header">
+          <strong>DESIGN NOTES</strong>
+          <span>디자인 읽을거리</span>
+        </header>
+        <article className="w3-consent-article">
+          <span className="w3-eyebrow">INTERFACE JOURNAL</span>
+          <h3>작은 차이가 만드는 편안한 화면</h3>
+          <p>
+            읽기 쉬운 제목, 충분한 여백, 명확한 버튼. 좋은 인터페이스는 작은
+            선택에서 시작됩니다.
+          </p>
+          <div className="w3-consent-cover" aria-hidden="true">
+            <i />
+            <i />
+            <i />
+          </div>
+          <h4>사용자가 다음 행동을 알 수 있도록</h4>
+          <p>
+            필요한 정보를 먼저 보여주고, 사용자가 선택한 흐름을 이어갈 수 있게
+            해주세요.
+          </p>
+        </article>
+        <footer className="w3-consent-site-footer">
+          <small>© DESIGN NOTES</small>
+          <button type="button" data-w3-consent-reopen aria-expanded="true">
+            쿠키 설정
+          </button>
+        </footer>
         <section
           className="w3-consent-banner"
           data-w3-consent-banner
-          aria-label="예제 동의 안내"
+          aria-label="쿠키 사용 안내"
         >
-          <h3>선택 항목을 직접 결정하세요</h3>
+          <h3 tabIndex={-1} data-w3-consent-heading>
+            쿠키 사용을 선택해 주세요
+          </h3>
           <p>
-            필수 항목은 서비스 동작을 위한 예시입니다. 선택 항목을 모두 거부해도
-            계속 볼 수 있어요.
+            사이트 이용에 필요한 쿠키 외에 이용 분석과 맞춤 광고 쿠키를 허용할지
+            선택할 수 있어요. 거부해도 이 페이지를 계속 이용할 수 있습니다.
           </p>
           <button type="button" data-w3-consent-details aria-expanded="false">
             선택 항목 설정
           </button>
           <div data-w3-consent-options hidden>
+            <p className="w3-note" data-w3-consent-summary />
             <label className="w3-check">
               <input type="checkbox" checked disabled readOnly />
-              필수 · 예제 동작
+              필수 · 사이트 기본 기능
             </label>
             <label className="w3-check">
               <input type="checkbox" data-w3-consent-analytics />
@@ -955,6 +1015,9 @@ export function W3ConsentScene({
           </div>
         </section>
       </div>
+      <p className="w3-note w3-extra">
+        동작을 설명하는 예제입니다. 실제 쿠키나 추적 도구는 사용하지 않습니다.
+      </p>
     </W3Frame>
   );
 }

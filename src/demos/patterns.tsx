@@ -1,3 +1,4 @@
+import { createScenarioController } from "./scenario-core";
 import { DemoSelect } from "./select-controls";
 import { InputMetrics } from "./input-metrics";
 import { measureText, limitText } from "./input-metrics.mjs";
@@ -479,6 +480,14 @@ function Calendar({
     </table>
   );
 }
+export function appointmentSlots(date: string) {
+  return ["09:30", "10:30", "11:30", "14:00", "15:00", "16:00"].map((time) => ({
+    time,
+    unavailable:
+      time === "11:30" ||
+      (time === "14:00" && new Date(`${date}T00:00:00Z`).getUTCDay() === 3),
+  }));
+}
 function SingleDatePicker({
   preview = false,
   time = 1700,
@@ -492,8 +501,18 @@ function SingleDatePicker({
     [calendarError, setCalendarError] = useState("");
   const dialog = useRef<HTMLDialogElement>(null),
     field = useRef<HTMLInputElement>(null),
-    calendarButton = useRef<HTMLButtonElement>(null);
+    calendarButton = useRef<HTMLButtonElement>(null),
+    opener = useRef<HTMLElement | null>(null);
   const [open, setOpen] = useState(false);
+  const [topic, setTopic] = useState("포트폴리오 피드백"),
+    [appliedDate, setAppliedDate] = useState(""),
+    [slot, setSlot] = useState(""),
+    [confirmed, setConfirmed] = useState(false);
+  const resetBooking = () => {
+    setAppliedDate("");
+    setSlot("");
+    setConfirmed(false);
+  };
   const uid = useId();
   const move = (iso: string) => {
     if (iso < DATE_MIN || iso > DATE_MAX) return;
@@ -507,6 +526,47 @@ function SingleDatePicker({
       ?.querySelector<HTMLElement>(`[data-date="${active}"]`)
       ?.focus();
   }, [open, active, month, preview]);
+  const openCalendar = (source: HTMLElement) => {
+    opener.current = source;
+    move(!travelDateError(value) ? value : "2026-11-16");
+    setCalendarError("");
+    setOpen(true);
+  };
+  useEffect(() => {
+    if (preview || !field.current) return;
+    const root = field.current.closest<HTMLElement>(".scene")!;
+    root.dataset.expansion = "date-picker";
+    const preset = (key: string) => {
+      const unavailable = key === "unavailable",
+        applied = key === "applied";
+      const date = unavailable ? "2026-11-26" : applied ? "2026-11-18" : "";
+      setValue(date);
+      setAppliedDate(applied ? date : "");
+      setSlot("");
+      setConfirmed(false);
+      setSaved(applied ? `${date} 예약을 선택했어요.` : "");
+      setError(unavailable ? appointmentDateError(date) : "");
+      setCalendarError(unavailable ? appointmentDateError(date) : "");
+      setActive(date || "2026-11-16");
+      setMonth(10);
+      opener.current = calendarButton.current;
+      const shouldOpen = ["calendar", "unavailable"].includes(key);
+      setOpen(shouldOpen);
+      if (!shouldOpen) dialog.current?.close();
+    };
+    const api = createScenarioController(
+      root,
+      Object.fromEntries(
+        ["default", "calendar", "unavailable", "applied"].map((key) => [
+          key,
+          () => preset(key),
+        ]),
+      ),
+    );
+    api.set("default");
+    api.ready();
+    return () => api.destroy();
+  }, [preview]);
   const choose = (iso: string) => {
     const issue = appointmentDateError(iso);
     if (issue) {
@@ -514,6 +574,7 @@ function SingleDatePicker({
       return;
     }
     setValue(iso);
+    resetBooking();
     setSaved("");
     setError("");
     setOpen(false);
@@ -576,13 +637,52 @@ function SingleDatePicker({
     </>
   );
   return (
-    <PatternFrame kind="date-picker" title="상담 날짜 예약" preview={preview}>
+    <PatternFrame
+      kind="date-picker"
+      title="1:1 디자인 상담 예약"
+      preview={preview}
+    >
       {controls}
+      <div className="booking-consultant">
+        <span className="booking-avatar" aria-hidden="true">
+          김
+        </span>
+        <div>
+          <strong>김민서 컨설턴트</strong>
+          <p>프로덕트 디자이너 · 화상 상담 30분</p>
+        </div>
+      </div>
       {preview ? (
-        <div className="pattern-preview-calendar">{calendar}</div>
+        <>
+          <div className="pattern-preview-calendar">{calendar}</div>
+          <div className="booking-preview-note">
+            포트폴리오 피드백 ·{" "}
+            {time >= 2200 ? "11월 18일 10:30 선택" : "날짜와 시간을 선택하세요"}
+          </div>
+        </>
       ) : (
         <>
+          <fieldset className="booking-topics">
+            <legend>상담 주제</legend>
+            {["포트폴리오 피드백", "커리어 상담"].map((item) => (
+              <label key={item}>
+                <input
+                  type="radio"
+                  name={`${uid}-topic`}
+                  data-booking-topic
+                  value={item}
+                  checked={topic === item}
+                  onChange={() => {
+                    setTopic(item);
+                    setConfirmed(false);
+                  }}
+                />
+                {item}
+              </label>
+            ))}
+          </fieldset>
           <form
+            className="booking-date-form"
             noValidate
             onSubmit={(e) => {
               e.preventDefault();
@@ -593,14 +693,19 @@ function SingleDatePicker({
                 field.current?.focus();
                 return;
               }
-              setSaved(`${value} 예약을 선택했어요.`);
+              setAppliedDate(value);
+              setSlot("");
+              setConfirmed(false);
+              setSaved(
+                `${value} 날짜를 적용했어요. 아래에서 상담 시간을 선택하세요.`,
+              );
             }}
           >
             <label className="pattern-label" htmlFor={`${uid}-date`}>
               예약 날짜
             </label>
             <p id={`${uid}-hint`} className="pattern-help">
-              예시: 2026-11-01~12-31 · 일요일과 11/26 제외
+              예약 기간 11/1~12/31 · 일요일·11/26 휴무
             </p>
             <div className="pattern-input-row">
               <input
@@ -610,9 +715,20 @@ function SingleDatePicker({
                 placeholder="YYYY-MM-DD"
                 value={value}
                 aria-invalid={!!error}
+                aria-haspopup="dialog"
+                aria-expanded={open}
+                aria-controls={`${uid}-calendar`}
                 aria-describedby={`${uid}-hint ${uid}-error`}
+                onClick={(event) => openCalendar(event.currentTarget)}
+                onKeyDown={(event) => {
+                  if (event.altKey && event.key === "ArrowDown") {
+                    event.preventDefault();
+                    openCalendar(event.currentTarget);
+                  }
+                }}
                 onChange={(e) => {
                   setValue(e.target.value);
+                  resetBooking();
                   setError("");
                   setSaved("");
                 }}
@@ -621,14 +737,10 @@ function SingleDatePicker({
                 ref={calendarButton}
                 type="button"
                 aria-label="예약 달력 열기"
-                onClick={() => {
-                  const initial = !appointmentDateError(value)
-                    ? value
-                    : "2026-11-16";
-                  move(initial);
-                  setCalendarError("");
-                  setOpen(true);
-                }}
+                aria-haspopup="dialog"
+                aria-expanded={open}
+                aria-controls={`${uid}-calendar`}
+                onClick={(event) => openCalendar(event.currentTarget)}
               >
                 달력
               </button>
@@ -643,28 +755,76 @@ function SingleDatePicker({
             <button className="demo-primary" type="submit">
               날짜 적용
             </button>
+            <p className="pattern-status" role="status">
+              {saved || "날짜 입력란을 눌러 달력을 열 수 있어요."}
+            </p>
           </form>
+          <fieldset className="booking-times" disabled={!appliedDate}>
+            <legend>
+              상담 시간{" "}
+              <span data-booking-time-hint>
+                {appliedDate ? "KST · 30분 상담" : "먼저 날짜를 적용하세요"}
+              </span>
+            </legend>
+            <div className="booking-slot-grid">
+              {appointmentSlots(appliedDate).map((item) => (
+                <button
+                  key={item.time}
+                  type="button"
+                  data-booking-slot={item.time}
+                  disabled={item.unavailable}
+                  aria-pressed={slot === item.time}
+                  onClick={() => {
+                    setSlot(item.time);
+                    setConfirmed(false);
+                  }}
+                >
+                  {item.time}
+                  {item.unavailable && <small>예약 마감</small>}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+          <section className="booking-summary" aria-label="예약 내용 확인">
+            <strong>예약 내용</strong>
+            <p data-booking-summary>
+              {topic}
+              <br />
+              {appliedDate || "날짜 미선택"} · {slot || "시간 미선택"}
+            </p>
+            <p>화상 상담 · 30분 · 무료</p>
+          </section>
+          <button
+            className="demo-primary booking-confirm"
+            type="button"
+            data-booking-confirm
+            disabled={!appliedDate || !slot || confirmed}
+            onClick={() => setConfirmed(true)}
+          >
+            {confirmed ? "예약 확인 완료" : "상담 예약 확인"}
+          </button>
+          <p className="booking-result" role="status" data-booking-result>
+            {confirmed
+              ? `${appliedDate} ${slot} 상담 예약이 완료됐어요. (예시)`
+              : "예약 과정을 체험하는 예시이며 실제 접수되지 않습니다."}
+          </p>
           <dialog
             ref={dialog}
+            id={`${uid}-calendar`}
             className="pattern-dialog pattern-date-dialog"
             aria-label="예약 날짜 선택"
             onCancel={() => setOpen(false)}
             onClose={() => {
               setOpen(false);
-              calendarButton.current?.focus();
+              (opener.current || calendarButton.current)?.focus({
+                preventScroll: true,
+              });
             }}
           >
             {calendar}
           </dialog>
         </>
       )}
-      <p className="pattern-status" role={preview ? undefined : "status"}>
-        {preview
-          ? time >= 2200
-            ? "11월 18일 선택"
-            : "예약할 날짜를 골라요"
-          : saved || "직접 입력하거나 달력에서 선택하세요."}
-      </p>
     </PatternFrame>
   );
 }
@@ -1093,6 +1253,23 @@ export function FileUploadScene({ preview = false, time = 1700 }: SceneProps) {
     </PatternFrame>
   );
 }
+export const drawerSections = {
+  home: [
+    ["이번 주 디자인 노트", "방금 수정 · 아이디어 8개"],
+    ["화면 개선 기록", "오늘 수정 · 검토 중"],
+    ["팀 공유 자료", "어제 수정 · 문서 12개"],
+  ],
+  saved: [
+    ["완료한 화면 설계", "보관한 자료 · 지난주"],
+    ["사용성 점검 결과", "보관한 자료 · 지난달"],
+    ["이전 디자인 시안", "보관한 자료 · 참고용"],
+  ],
+  profile: [
+    ["지수의 작업 공간", "참여 중인 프로젝트 3개"],
+    ["알림 환경", "멘션과 변경 사항 알림 사용"],
+    ["문서 공개 범위", "기본값: 팀 구성원만"],
+  ],
+};
 const destinations = [
   ["home", "홈"],
   ["saved", "저장한 노트"],
@@ -1215,6 +1392,20 @@ export function DrawerScene({ preview = false, time = 1700 }: SceneProps) {
                 ? "보관한 자료 3개를 확인하세요."
                 : "프로필과 작업 환경을 관리해요."}
           </p>
+          <section
+            className="drawer-document-list"
+            aria-label="선택한 공간의 내용"
+          >
+            {drawerSections[shown as keyof typeof drawerSections].map(
+              ([title, body], i) => (
+                <article key={title}>
+                  <span>{String(i + 1).padStart(2, "0")}</span>
+                  <h4>{title}</h4>
+                  <p>{body}</p>
+                </article>
+              ),
+            )}
+          </section>
         </div>
       </div>
       {!preview && (
@@ -1304,7 +1495,7 @@ export function BottomNavScene({ preview = false, time = 1700 }: SceneProps) {
               onClick={(e) => {
                 e.preventDefault();
                 setView(id);
-                requestAnimationFrame(() => heading.current?.focus());
+                requestAnimationFrame(() => heading.current?.focus({ preventScroll: true }));
               }}
             >
               <span aria-hidden="true">{["⌂", "▤", "○"][index]}</span>
@@ -1894,7 +2085,7 @@ export function AlertDialogScene({ preview = false, time = 1700 }: SceneProps) {
         </strong>
         {!preview && (
           <>
-            <label className="pattern-check">
+            <label className="pattern-check" hidden={deleted}>
               <input
                 type="checkbox"
                 checked={fail}

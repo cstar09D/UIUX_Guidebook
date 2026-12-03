@@ -1,0 +1,98 @@
+[
+  {
+    "format": "React",
+    "width": 1024,
+    "value": "helper",
+    "result": "PASS"
+  },
+  {
+    "format": "React",
+    "width": 1024,
+    "value": "rail",
+    "result": "PASS"
+  },
+  {
+    "format": "React",
+    "width": 1024,
+    "value": "sidebar",
+    "result": "PASS"
+  },
+  {
+    "format": "React",
+    "width": 1024,
+    "value": "modal",
+    "result": "PASS"
+  },
+  {
+    "format": "React",
+    "width": 360,
+    "value": "helper",
+    "result": "PASS"
+  },
+  {
+    "format": "React",
+    "width": 360,
+    "value": "rail",
+    "result": "PASS"
+  },
+  {
+    "format": "React",
+    "width": 360,
+    "value": "sidebar",
+    "result": "PASS"
+  },
+  {
+    "format": "React",
+    "width": 360,
+    "value": "modal",
+    "result": "PASS"
+  },
+  {
+    "format": "HTML",
+    "width": 1024,
+    "value": "helper",
+    "result": "PASS"
+  },
+  {
+    "format": "HTML",
+    "width": 1024,
+    "value": "rail",
+    "result": "PASS"
+  },
+  {
+    "format": "HTML",
+    "width": 1024,
+    "value": "sidebar",
+    "result": "PASS"
+  },
+  {
+    "format": "HTML",
+    "width": 1024,
+    "value": "modal",
+    "result": "PASS"
+  },
+  {
+    "format": "HTML",
+    "width": 360,
+    "value": "helper",
+    "result": "PASS"
+  },
+  {
+    "format": "HTML",
+    "width": 360,
+    "value": "rail",
+    "result": "PASS"
+  },
+  {
+    "format": "HTML",
+    "width": 360,
+    "value": "sidebar",
+    "result": "PASS"
+  },
+  {
+    "format": "HTML",
+    "width": 360,
+    "value": "modal",
+    "result": "PASS"
+  }
+]

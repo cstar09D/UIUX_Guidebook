@@ -1,8 +1,19 @@
+import { wave8States } from "./wave8-registry.mjs";
+import { wave7States } from "./wave7-registry.mjs";
+import { wave6States } from "./wave6-registry.mjs";
+import { wave5States } from "./wave5-registry.mjs";
+import { wave4States } from "./wave4-registry.mjs";
 import { wave3States } from "./wave3-registry.mjs";
 import { wave2States } from "./wave2-registry.mjs";
 /** Developer-owned state keys. Stored labels never become executable commands. */
 /** @type {Record<string, string[]>} */
 export const scenarioIds = {
+  ...wave6States,
+  ...wave7States,
+  ...wave8States,
+  "date-picker": ["calendar", "unavailable", "applied"],
+  ...wave4States,
+  ...wave5States,
   ...wave2States,
   ...wave3States,
   "split-view": ["balanced", "dragging", "minimum", "maximum", "compact"],

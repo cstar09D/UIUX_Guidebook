@@ -1,0 +1,2745 @@
+{
+  "rows": [
+    {
+      "id": "blur-fade",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-blur-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-blur-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "blur-fade",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-blur-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-blur-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "blur-fade",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-blur-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-blur-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "blur-fade",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-blur-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-blur-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "gooey",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-goo-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-goo-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "gooey",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-goo-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-goo-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "gooey",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-goo-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-goo-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "gooey",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-goo-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-goo-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "meteors",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-night",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-night",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "meteors",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-night",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-night",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "meteors",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-night",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-night",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "meteors",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-night",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-night",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "border-beam",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-border-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-border-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "border-beam",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-border-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 74,
+            "bottom": 619
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-border-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 74,
+            "bottom": 619
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "border-beam",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-border-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-border-stage",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "border-beam",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-border-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 74,
+            "bottom": 619
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-border-stage",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 74,
+            "bottom": 619
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "animated-beam",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-network",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-network",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "animated-beam",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-network",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-network",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "animated-beam",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-network",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "after": {
+        "x": 212,
+        "y": 160,
+        "w": 600,
+        "h": 580,
+        "sw": 598,
+        "sh": 578,
+        "cw": 598,
+        "ch": 578,
+        "doc": 1024,
+        "vw": 1024,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 185,
+            "h": 13,
+            "bottom": 198
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 208,
+            "h": 32.1875,
+            "bottom": 240.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 250.1875,
+            "h": 45,
+            "bottom": 295.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-network",
+            "y": 305.1875,
+            "h": 240,
+            "bottom": 545.1875
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 555.1875,
+            "h": 40,
+            "bottom": 595.1875
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 637,
+            "h": 42,
+            "bottom": 679
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 689,
+            "h": 26,
+            "bottom": 715
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    },
+    {
+      "id": "animated-beam",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-network",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "after": {
+        "x": 16,
+        "y": 130,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "sh": 638,
+        "cw": 326,
+        "ch": 638,
+        "doc": 360,
+        "vw": 360,
+        "children": [
+          {
+            "tag": "SPAN",
+            "cls": "w8-eyebrow",
+            "y": 149,
+            "h": 13,
+            "bottom": 162
+          },
+          {
+            "tag": "H2",
+            "cls": "",
+            "y": 172,
+            "h": 28,
+            "bottom": 200
+          },
+          {
+            "tag": "P",
+            "cls": "w8-help",
+            "y": 210,
+            "h": 55,
+            "bottom": 265
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-stage w8-network",
+            "y": 275,
+            "h": 260,
+            "bottom": 535
+          },
+          {
+            "tag": "DIV",
+            "cls": "w8-controls",
+            "y": 545,
+            "h": 40,
+            "bottom": 585
+          },
+          {
+            "tag": "P",
+            "cls": "w8-status",
+            "y": 675,
+            "h": 40,
+            "bottom": 715
+          },
+          {
+            "tag": "LABEL",
+            "cls": "w8-option",
+            "y": 725,
+            "h": 26,
+            "bottom": 751
+          }
+        ]
+      },
+      "checks": [
+        "pause/resume",
+        "direct controls",
+        "stable bounds",
+        "reduced motion"
+      ]
+    }
+  ],
+  "errors": []
+}

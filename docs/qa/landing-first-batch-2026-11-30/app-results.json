@@ -1,0 +1,25 @@
+{
+  "publicCount": 137,
+  "registeredCount": 140,
+  "results": [
+    {
+      "id": "testimonial",
+      "draft": true,
+      "preview": true,
+      "mobileColumns": 1
+    },
+    {
+      "id": "logo-cloud",
+      "draft": true,
+      "preview": true,
+      "mobileColumns": 2
+    },
+    {
+      "id": "stats-section",
+      "draft": true,
+      "preview": true,
+      "mobileColumns": 1
+    }
+  ],
+  "errors": []
+}

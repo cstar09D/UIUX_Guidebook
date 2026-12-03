@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 680,
+    "state": "not-found",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "주소가 바뀌었거나 삭제된 페이지예요. 홈에서 필요한 노",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 680,
+    "state": "forbidden",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "이 기록을 볼 권한이 없어요. 담당자에게 접근 권한을 ",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 680,
+    "state": "server-error",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "서버에서 요청을 처리하지 못했어요. 잠시 후 다시 시도",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 680,
+    "state": "retrying",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "기록을 확인하는 동안 잠시 기다려 주세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 680,
+    "state": "recovered",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "찾고 있던 기록을 여기에서 이어가세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "예제 홈으로 돌아왔어요. 바깥 페이지는 이동하지 않습니",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 680,
+    "state": "step-1",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "흩어진 메모와 회의 기록을 노트로 정리하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 680,
+    "state": "step-2",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "필요한 노트를 공유하고 맥락을 함께 이어가세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 680,
+    "state": "step-3",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "해야 할 일과 담당자를 남기고 실행으로 연결하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 680,
+    "state": "completed",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "세 단계의 소개를 모두 확인했어요. 이제 노트를 시작할",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "소개 완료 · 실제 계정 설정은 변경하지 않았어요.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 680,
+    "state": "skipped",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "소개는 나중에 다시 볼 수 있어요. 필요한 순간에 확인",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "건너뛰기 · 완료와 구분해 표시합니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 680,
+    "state": "editing",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 680,
+    "state": "selection",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 680,
+    "state": "list",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 680,
+    "state": "linked",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 680,
+    "state": "empty",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "본문을 입력하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 420,
+    "state": "idle",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로그인 버튼을 눌러 흐름을 체험하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 420,
+    "state": "authorizing",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "Google 응답을 기다리는 중입니다. (예제)",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 420,
+    "state": "connected",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "예제 연결을 완료했어요. 실제 로그인 세션은 변경하지 ",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 420,
+    "state": "cancelled",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로그인을 취소했어요. 원하면 다시 시작할 수 있어요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 420,
+    "state": "failed",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "연결하지 못했어요. 예제 응답을 바꾸고 다시 시도하세요",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 328,
+    "state": "not-found",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "주소가 바뀌었거나 삭제된 페이지예요. 홈에서 필요한 노",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 328,
+    "state": "forbidden",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "이 기록을 볼 권한이 없어요. 담당자에게 접근 권한을 ",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 328,
+    "state": "server-error",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "서버에서 요청을 처리하지 못했어요. 잠시 후 다시 시도",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 328,
+    "state": "retrying",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "기록을 확인하는 동안 잠시 기다려 주세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "React",
+    "width": 328,
+    "state": "recovered",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "찾고 있던 기록을 여기에서 이어가세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "예제 홈으로 돌아왔어요. 바깥 페이지는 이동하지 않습니",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 328,
+    "state": "step-1",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "흩어진 메모와 회의 기록을 노트로 정리하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 328,
+    "state": "step-2",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "필요한 노트를 공유하고 맥락을 함께 이어가세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 328,
+    "state": "step-3",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "해야 할 일과 담당자를 남기고 실행으로 연결하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 328,
+    "state": "completed",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "세 단계의 소개를 모두 확인했어요. 이제 노트를 시작할",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "소개 완료 · 실제 계정 설정은 변경하지 않았어요.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "React",
+    "width": 328,
+    "state": "skipped",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "소개는 나중에 다시 볼 수 있어요. 필요한 순간에 확인",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "건너뛰기 · 완료와 구분해 표시합니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 328,
+    "state": "editing",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 328,
+    "state": "selection",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 328,
+    "state": "list",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 328,
+    "state": "linked",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "React",
+    "width": 328,
+    "state": "empty",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "문장을 선택해 서식을 적용하세요. 변경 내용은 이 예제",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "본문을 입력하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 328,
+    "state": "idle",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로그인 버튼을 눌러 흐름을 체험하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 328,
+    "state": "authorizing",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "Google 응답을 기다리는 중입니다. (예제)",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 328,
+    "state": "connected",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "예제 연결을 완료했어요. 실제 로그인 세션은 변경하지 ",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 328,
+    "state": "cancelled",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로그인을 취소했어요. 원하면 다시 시작할 수 있어요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "React",
+    "width": 328,
+    "state": "failed",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "연결하지 못했어요. 예제 응답을 바꾸고 다시 시도하세요",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로컬 흐름 예제입니다. 실제 Google 계정에 연결하",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 680,
+    "state": "not-found",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "주소가 바뀌었거나 삭제된 페이지예요. 홈에서 필요한 노",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 680,
+    "state": "forbidden",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "이 기록을 볼 권한이 없어요. 담당자에게 접근 권한을 ",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 680,
+    "state": "server-error",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "서버에서 요청을 처리하지 못했어요. 잠시 후 다시 시도",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 680,
+    "state": "retrying",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "기록을 확인하는 동안 잠시 기다려 주세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 680,
+    "state": "recovered",
+    "height": 540,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "찾고 있던 기록을 여기에서 이어가세요.",
+        "font": "14px",
+        "line": "25.2px"
+      },
+      {
+        "text": "예제 홈으로 돌아왔어요. 바깥 페이지는 이동하지 않습니",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 680,
+    "state": "step-1",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "흩어진 메모와 회의 기록을 노트로 정리하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 680,
+    "state": "step-2",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "필요한 노트를 공유하고 맥락을 함께 이어가세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 680,
+    "state": "step-3",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "해야 할 일과 담당자를 남기고 실행으로 연결하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 680,
+    "state": "completed",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "세 단계의 소개를 모두 확인했어요. 이제 노트를 시작할",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "소개 완료 · 실제 계정 설정은 변경하지 않았어요.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 680,
+    "state": "skipped",
+    "height": 500,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "소개는 나중에 다시 볼 수 있어요. 필요한 순간에 확인",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "건너뛰기 · 완료와 구분해 표시합니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 680,
+    "state": "editing",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 680,
+    "state": "selection",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 680,
+    "state": "list",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 680,
+    "state": "linked",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 680,
+    "state": "empty",
+    "height": 579.78125,
+    "scrollWidth": 680,
+    "clientWidth": 680,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "본문을 입력하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 420,
+    "state": "idle",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로그인 버튼을 눌러 흐름을 체험하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 420,
+    "state": "authorizing",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "Google 응답을 기다리는 중입니다. (예제)",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 420,
+    "state": "connected",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "예제 연결을 완료했어요. 실제 로그인 세션은 변경하지 ",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 420,
+    "state": "cancelled",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로그인을 취소했어요. 원하면 다시 시작할 수 있어요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 420,
+    "state": "failed",
+    "height": 500,
+    "scrollWidth": 420,
+    "clientWidth": 420,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "연결하지 못했어요. 예제 응답을 바꾸고 다시 시도하세요",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 328,
+    "state": "not-found",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "주소가 바뀌었거나 삭제된 페이지예요. 홈에서 필요한 노",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 328,
+    "state": "forbidden",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "이 기록을 볼 권한이 없어요. 담당자에게 접근 권한을 ",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 328,
+    "state": "server-error",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "서버에서 요청을 처리하지 못했어요. 잠시 후 다시 시도",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 328,
+    "state": "retrying",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "기록을 확인하는 동안 잠시 기다려 주세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "실제 사이트 연결에는 영향을 주지 않는 예제입니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "error-page",
+    "format": "HTML",
+    "width": 328,
+    "state": "recovered",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "찾고 있던 기록을 여기에서 이어가세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "예제 홈으로 돌아왔어요. 바깥 페이지는 이동하지 않습니",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 328,
+    "state": "step-1",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "흩어진 메모와 회의 기록을 노트로 정리하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 328,
+    "state": "step-2",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "필요한 노트를 공유하고 맥락을 함께 이어가세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 328,
+    "state": "step-3",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "해야 할 일과 담당자를 남기고 실행으로 연결하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 328,
+    "state": "completed",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "세 단계의 소개를 모두 확인했어요. 이제 노트를 시작할",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "소개 완료 · 실제 계정 설정은 변경하지 않았어요.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "onboarding",
+    "format": "HTML",
+    "width": 328,
+    "state": "skipped",
+    "height": 620,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "소개는 나중에 다시 볼 수 있어요. 필요한 순간에 확인",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "건너뛰기 · 완료와 구분해 표시합니다.",
+        "font": "11px",
+        "line": "17.6px"
+      }
+    ],
+    "art": 1
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 328,
+    "state": "editing",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 328,
+    "state": "selection",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 328,
+    "state": "list",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 328,
+    "state": "linked",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "다음 출시를 함께 준비해요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "아이디어를 모으고 담당자를 정하세요.",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "문장을 선택해 서식을 적용하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "rich-text-editor",
+    "format": "HTML",
+    "width": 328,
+    "state": "empty",
+    "height": 625.5625,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "\n              문장을 선택해 서식을 적용하",
+        "font": "12px",
+        "line": "20.4px"
+      },
+      {
+        "text": "",
+        "font": "15px",
+        "line": "27px"
+      },
+      {
+        "text": "본문을 입력하세요.",
+        "font": "12px",
+        "line": "19.2px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 328,
+    "state": "idle",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로그인 버튼을 눌러 흐름을 체험하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 328,
+    "state": "authorizing",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "Google 응답을 기다리는 중입니다. (예제)",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 328,
+    "state": "connected",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "예제 연결을 완료했어요. 실제 로그인 세션은 변경하지 ",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 328,
+    "state": "cancelled",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "로그인을 취소했어요. 원하면 다시 시작할 수 있어요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  },
+  {
+    "id": "social-login",
+    "format": "HTML",
+    "width": 328,
+    "state": "failed",
+    "height": 530,
+    "scrollWidth": 328,
+    "clientWidth": 328,
+    "outside": [],
+    "text": [
+      {
+        "text": "사용 중인 계정으로 간편하게 시작하세요.",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "연결하지 못했어요. 예제 응답을 바꾸고 다시 시도하세요",
+        "font": "13px",
+        "line": "23.4px"
+      },
+      {
+        "text": "\n            로컬 흐름 예제입니다. 실제 G",
+        "font": "11px",
+        "line": "18.7px"
+      }
+    ],
+    "art": 0
+  }
+]

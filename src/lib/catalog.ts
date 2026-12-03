@@ -1,3 +1,9 @@
+import { wave8Seeds } from "./wave8-content";
+import { wave7Seeds } from "./wave7-content";
+import { wave6Seeds } from "./wave6-content";
+import { wave5Seeds } from "./wave5-content";
+import { wave4Seeds } from "./wave4-content";
+import { landingSeeds } from "./landing-content";
 import type { HtmlSimulation } from "./html-simulation";
 import { wave3Seeds } from "./wave3-content";
 import { wave2Seeds } from "./wave2-content";
@@ -271,7 +277,17 @@ export const seeds: Term[] = [
   ...backgroundSeeds,
   ...expansionSeeds,
 ];
-export const availableSeeds: Term[] = [...seeds, ...wave2Seeds, ...wave3Seeds];
+export const availableSeeds: Term[] = [
+  ...seeds,
+  ...wave2Seeds,
+  ...wave3Seeds,
+  ...landingSeeds,
+  ...wave4Seeds,
+  ...wave5Seeds,
+  ...wave6Seeds,
+  ...wave7Seeds,
+  ...wave8Seeds,
+];
 // Executable metadata has one source of truth in the developer registry.
 export type Guide = {
   steps: readonly string[];

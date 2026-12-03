@@ -1,0 +1,15 @@
+{
+  "applied": false,
+  "added": [],
+  "skipped": [
+    "fade-transition",
+    "typewriter",
+    "count-up",
+    "lazy-loading",
+    "smooth-scroll"
+  ],
+  "categoriesAdded": [],
+  "checkpoint": null,
+  "publicCount": 137,
+  "totalCount": 153
+}

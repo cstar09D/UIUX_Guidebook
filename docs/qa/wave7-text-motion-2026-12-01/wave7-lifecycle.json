@@ -1,0 +1,72 @@
+[
+  {
+    "format": "React",
+    "id": "kinetic-typography",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "React",
+    "id": "text-scramble",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "React",
+    "id": "word-rotate",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "React",
+    "id": "text-reveal",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "React",
+    "id": "shimmer",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "React",
+    "id": "text-scramble",
+    "kind": "hidden/offscreen pause resume"
+  },
+  {
+    "format": "React",
+    "id": "shimmer",
+    "kind": "opt in repeat/stop"
+  },
+  {
+    "format": "HTML",
+    "id": "kinetic-typography",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "HTML",
+    "id": "text-scramble",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "HTML",
+    "id": "word-rotate",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "HTML",
+    "id": "text-reveal",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "HTML",
+    "id": "shimmer",
+    "kind": "OS reduced motion"
+  },
+  {
+    "format": "HTML",
+    "id": "text-scramble",
+    "kind": "hidden/offscreen pause resume"
+  },
+  {
+    "format": "HTML",
+    "id": "shimmer",
+    "kind": "opt in repeat/stop"
+  }
+]

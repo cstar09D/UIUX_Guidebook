@@ -1,0 +1,35 @@
+[
+  {
+    "id": "bottom-navigation",
+    "scene": "rgba(0, 0, 0, 0)",
+    "image": "none",
+    "body": "rgba(0, 0, 0, 0)",
+    "card": "rgb(255, 255, 255)",
+    "canvas": {
+      "color": "rgba(0, 0, 0, 0)",
+      "shadow": "none"
+    }
+  },
+  {
+    "id": "radio-group",
+    "scene": "rgba(0, 0, 0, 0)",
+    "image": "none",
+    "body": "rgba(0, 0, 0, 0)",
+    "card": "rgb(255, 255, 255)",
+    "canvas": {
+      "color": "rgba(0, 0, 0, 0)",
+      "shadow": "none"
+    }
+  },
+  {
+    "id": "charts",
+    "scene": "rgba(0, 0, 0, 0)",
+    "image": "none",
+    "body": "rgba(0, 0, 0, 0)",
+    "card": "rgb(255, 255, 255)",
+    "canvas": {
+      "color": "rgba(0, 0, 0, 0)",
+      "shadow": "none"
+    }
+  }
+]

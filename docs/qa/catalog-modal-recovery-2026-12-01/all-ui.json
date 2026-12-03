@@ -1,0 +1,745 @@
+{
+  "results": [
+    {
+      "id": "accordion",
+      "width": 1000,
+      "title": "Accordion"
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1800,
+      "title": "Bottom Sheet"
+    },
+    {
+      "id": "modal",
+      "width": 1400,
+      "title": "Modal Dialog"
+    },
+    {
+      "id": "skeleton",
+      "width": 390,
+      "title": "Skeleton Screen"
+    },
+    {
+      "id": "tooltip",
+      "width": 1400,
+      "title": "Tooltip"
+    },
+    {
+      "id": "popover",
+      "width": 390,
+      "title": "Popover"
+    },
+    {
+      "id": "data-grid",
+      "width": 1800,
+      "title": "Data Grid"
+    },
+    {
+      "id": "combobox",
+      "width": 1000,
+      "title": "Combobox"
+    },
+    {
+      "id": "switch",
+      "width": 1000,
+      "title": "Switch"
+    },
+    {
+      "id": "tabs",
+      "width": 390,
+      "title": "Tabs"
+    },
+    {
+      "id": "toast",
+      "width": 1400,
+      "title": "Toast"
+    },
+    {
+      "id": "select",
+      "width": 1800,
+      "title": "Select"
+    },
+    {
+      "id": "button",
+      "width": 1400,
+      "title": "Button"
+    },
+    {
+      "id": "checkbox",
+      "width": 1000,
+      "title": "Checkbox"
+    },
+    {
+      "id": "radio-group",
+      "width": 390,
+      "title": "Radio Group"
+    },
+    {
+      "id": "icon-button",
+      "width": 1800,
+      "title": "Icon Button"
+    },
+    {
+      "id": "toggle-button",
+      "width": 1400,
+      "title": "Toggle Button"
+    },
+    {
+      "id": "text-field",
+      "width": 390,
+      "title": "Text Field"
+    },
+    {
+      "id": "segmented-control",
+      "width": 1000,
+      "title": "Segmented Control"
+    },
+    {
+      "id": "textarea",
+      "width": 1800,
+      "title": "Textarea"
+    },
+    {
+      "id": "breadcrumb",
+      "width": 1000,
+      "title": "Breadcrumb"
+    },
+    {
+      "id": "slider",
+      "width": 390,
+      "title": "Slider"
+    },
+    {
+      "id": "search-field",
+      "width": 1400,
+      "title": "Search Field"
+    },
+    {
+      "id": "pagination",
+      "width": 1800,
+      "title": "Pagination"
+    },
+    {
+      "id": "date-picker",
+      "width": 1800,
+      "title": "Date Picker (Single)"
+    },
+    {
+      "id": "inline-alert",
+      "width": 390,
+      "title": "Inline Alert"
+    },
+    {
+      "id": "floating-action-button",
+      "width": 1400,
+      "title": "Floating Action Button"
+    },
+    {
+      "id": "disclosure",
+      "width": 1000,
+      "title": "Disclosure"
+    },
+    {
+      "id": "file-upload",
+      "width": 390,
+      "title": "File Upload"
+    },
+    {
+      "id": "bottom-navigation",
+      "width": 1000,
+      "title": "Bottom Navigation"
+    },
+    {
+      "id": "date-range-picker",
+      "width": 1800,
+      "title": "Date Picker (Range)"
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1400,
+      "title": "Navigation Drawer"
+    },
+    {
+      "id": "card",
+      "width": 1800,
+      "title": "Card"
+    },
+    {
+      "id": "menu-button",
+      "width": 390,
+      "title": "Menu Button"
+    },
+    {
+      "id": "stepper",
+      "width": 1000,
+      "title": "Stepper"
+    },
+    {
+      "id": "list",
+      "width": 1400,
+      "title": "List"
+    },
+    {
+      "id": "progress-bar",
+      "width": 390,
+      "title": "Progress Bar"
+    },
+    {
+      "id": "alert-dialog",
+      "width": 1800,
+      "title": "Alert Dialog"
+    },
+    {
+      "id": "loading-spinner",
+      "width": 1000,
+      "title": "Loading Spinner"
+    },
+    {
+      "id": "tree-view",
+      "width": 1400,
+      "title": "Tree View"
+    },
+    {
+      "id": "snackbar",
+      "width": 1000,
+      "title": "Snackbar"
+    },
+    {
+      "id": "data-table",
+      "width": 1800,
+      "title": "Data Table"
+    },
+    {
+      "id": "carousel",
+      "width": 390,
+      "title": "Carousel"
+    },
+    {
+      "id": "empty-state",
+      "width": 1400,
+      "title": "Empty State"
+    },
+    {
+      "id": "filtering",
+      "width": 1800,
+      "title": "Filtering"
+    },
+    {
+      "id": "sorting",
+      "width": 1000,
+      "title": "Sorting"
+    },
+    {
+      "id": "load-more",
+      "width": 390,
+      "title": "Load More"
+    },
+    {
+      "id": "drag-and-drop",
+      "width": 1400,
+      "title": "Drag and Drop"
+    },
+    {
+      "id": "responsive-layout",
+      "width": 1800,
+      "title": "Responsive Layout"
+    },
+    {
+      "id": "sticky-header",
+      "width": 1000,
+      "title": "Sticky Header"
+    },
+    {
+      "id": "easing",
+      "width": 390,
+      "title": "Easing"
+    },
+    {
+      "id": "magnetic-button",
+      "width": 1400,
+      "title": "Magnetic Button"
+    },
+    {
+      "id": "blend-cursor",
+      "width": 390,
+      "title": "Blend Mode Cursor"
+    },
+    {
+      "id": "hover-reveal",
+      "width": 1000,
+      "title": "Hover Reveal"
+    },
+    {
+      "id": "image-trail",
+      "width": 1800,
+      "title": "Image Trail"
+    },
+    {
+      "id": "spotlight",
+      "width": 1400,
+      "title": "Spotlight"
+    },
+    {
+      "id": "tilt-card",
+      "width": 390,
+      "title": "Tilt Card"
+    },
+    {
+      "id": "cursor-label",
+      "width": 1000,
+      "title": "Cursor Label"
+    },
+    {
+      "id": "ripple",
+      "width": 1800,
+      "title": "Ripple"
+    },
+    {
+      "id": "cursor-trail",
+      "width": 1400,
+      "title": "Cursor Trail"
+    },
+    {
+      "id": "masonry",
+      "width": 390,
+      "title": "Masonry"
+    },
+    {
+      "id": "lightbox",
+      "width": 1000,
+      "title": "Lightbox"
+    },
+    {
+      "id": "before-after-slider",
+      "width": 1800,
+      "title": "Before/After Slider"
+    },
+    {
+      "id": "ken-burns",
+      "width": 1400,
+      "title": "Ken Burns Effect"
+    },
+    {
+      "id": "image-magnifier",
+      "width": 390,
+      "title": "Image Magnifier"
+    },
+    {
+      "id": "image-accordion",
+      "width": 1000,
+      "title": "Image Accordion"
+    },
+    {
+      "id": "image-hotspot",
+      "width": 1800,
+      "title": "Image Hotspot"
+    },
+    {
+      "id": "halftone",
+      "width": 1400,
+      "title": "Halftone"
+    },
+    {
+      "id": "mesh-gradient",
+      "width": 390,
+      "title": "Mesh Gradient"
+    },
+    {
+      "id": "grain",
+      "width": 1800,
+      "title": "Grain"
+    },
+    {
+      "id": "aurora",
+      "width": 1000,
+      "title": "Aurora"
+    },
+    {
+      "id": "dot-grid",
+      "width": 1400,
+      "title": "Dot Grid"
+    },
+    {
+      "id": "beams",
+      "width": 390,
+      "title": "Beams"
+    },
+    {
+      "id": "glow-orb",
+      "width": 1000,
+      "title": "Glow Orb"
+    },
+    {
+      "id": "blob",
+      "width": 1800,
+      "title": "Blob"
+    },
+    {
+      "id": "particles",
+      "width": 1400,
+      "title": "Particles"
+    },
+    {
+      "id": "starfield",
+      "width": 390,
+      "title": "Starfield"
+    },
+    {
+      "id": "badge",
+      "width": 1000,
+      "title": "Badge"
+    },
+    {
+      "id": "chip-tag",
+      "width": 1800,
+      "title": "Chip / Tag"
+    },
+    {
+      "id": "avatar",
+      "width": 1400,
+      "title": "Avatar"
+    },
+    {
+      "id": "command-palette",
+      "width": 390,
+      "title": "Command Palette"
+    },
+    {
+      "id": "context-menu",
+      "width": 1000,
+      "title": "Context Menu"
+    },
+    {
+      "id": "split-button",
+      "width": 1800,
+      "title": "Split Button"
+    },
+    {
+      "id": "password-field",
+      "width": 1400,
+      "title": "Password Field"
+    },
+    {
+      "id": "otp-input",
+      "width": 390,
+      "title": "OTP / PIN Input"
+    },
+    {
+      "id": "multi-select",
+      "width": 1000,
+      "title": "Multi-select / Tag Input"
+    },
+    {
+      "id": "number-stepper",
+      "width": 1800,
+      "title": "Number Stepper / Spinbutton"
+    },
+    {
+      "id": "time-picker",
+      "width": 1400,
+      "title": "Time Picker"
+    },
+    {
+      "id": "rating",
+      "width": 390,
+      "title": "Rating"
+    },
+    {
+      "id": "inline-edit",
+      "width": 1400,
+      "title": "Inline Edit"
+    },
+    {
+      "id": "hover-card",
+      "width": 1800,
+      "title": "Hover Card"
+    },
+    {
+      "id": "notification-center",
+      "width": 1000,
+      "title": "Notification Center"
+    },
+    {
+      "id": "infinite-scroll",
+      "width": 390,
+      "title": "Infinite Scroll"
+    },
+    {
+      "id": "pull-to-refresh",
+      "width": 1800,
+      "title": "Pull to Refresh"
+    },
+    {
+      "id": "swipe-actions",
+      "width": 1400,
+      "title": "Swipe Actions"
+    },
+    {
+      "id": "split-view",
+      "width": 1000,
+      "title": "Split View / Resizable Panels"
+    },
+    {
+      "id": "mega-menu",
+      "width": 390,
+      "title": "Mega Menu"
+    },
+    {
+      "id": "parallax-scroll",
+      "width": 390,
+      "title": "Parallax Scrolling"
+    },
+    {
+      "id": "scroll-snap",
+      "width": 1000,
+      "title": "Scroll Snap"
+    },
+    {
+      "id": "scroll-reveal",
+      "width": 1800,
+      "title": "Scroll Reveal"
+    },
+    {
+      "id": "stagger-animation",
+      "width": 1400,
+      "title": "Stagger Animation"
+    },
+    {
+      "id": "navigation-bar",
+      "width": 390,
+      "title": "Navbar / GNB"
+    },
+    {
+      "id": "hero-section",
+      "width": 1000,
+      "title": "Hero Section"
+    },
+    {
+      "id": "bento-grid",
+      "width": 1800,
+      "title": "Bento Grid"
+    },
+    {
+      "id": "list-detail",
+      "width": 1400,
+      "title": "List–Detail Layout"
+    },
+    {
+      "id": "sticky-sidebar",
+      "width": 1000,
+      "title": "Sticky Sidebar"
+    },
+    {
+      "id": "pricing-table",
+      "width": 1400,
+      "title": "Pricing Table"
+    },
+    {
+      "id": "table-of-contents",
+      "width": 390,
+      "title": "Table of Contents"
+    },
+    {
+      "id": "horizontal-scroll",
+      "width": 1800,
+      "title": "Horizontal Scroll"
+    },
+    {
+      "id": "feature-section",
+      "width": 1000,
+      "title": "Feature Section"
+    },
+    {
+      "id": "cta-section",
+      "width": 1400,
+      "title": "Call to Action Section"
+    },
+    {
+      "id": "image-gallery",
+      "width": 390,
+      "title": "Image Gallery"
+    },
+    {
+      "id": "marquee",
+      "width": 1800,
+      "title": "Marquee / Logo Slider"
+    },
+    {
+      "id": "autosave",
+      "width": 390,
+      "title": "Autosave Indicator"
+    },
+    {
+      "id": "color-picker",
+      "width": 1400,
+      "title": "Color Picker"
+    },
+    {
+      "id": "input-mask",
+      "width": 1000,
+      "title": "Input Mask"
+    },
+    {
+      "id": "auth-form",
+      "width": 1800,
+      "title": "Login / Sign-up Form"
+    },
+    {
+      "id": "code-block",
+      "width": 390,
+      "title": "Code Block + Copy"
+    },
+    {
+      "id": "status-indicator",
+      "width": 1400,
+      "title": "Status Indicator"
+    },
+    {
+      "id": "kanban-board",
+      "width": 1000,
+      "title": "Kanban Board"
+    },
+    {
+      "id": "product-tour",
+      "width": 1800,
+      "title": "Coachmark / Product Tour"
+    },
+    {
+      "id": "back-to-top",
+      "width": 390,
+      "title": "Back to Top"
+    },
+    {
+      "id": "optimistic-ui",
+      "width": 1400,
+      "title": "Optimistic UI"
+    },
+    {
+      "id": "scroll-progress",
+      "width": 1000,
+      "title": "Scroll Progress"
+    },
+    {
+      "id": "view-transition",
+      "width": 1800,
+      "title": "View Transition"
+    },
+    {
+      "id": "charts",
+      "width": 1400,
+      "title": "Charts (Bar / Line / Donut)"
+    },
+    {
+      "id": "dashboard-layout",
+      "width": 390,
+      "title": "Dashboard Layout"
+    },
+    {
+      "id": "calendar-view",
+      "width": 1000,
+      "title": "Calendar View"
+    },
+    {
+      "id": "timeline",
+      "width": 1800,
+      "title": "Timeline"
+    },
+    {
+      "id": "address-search",
+      "width": 390,
+      "title": "Address Search"
+    },
+    {
+      "id": "comment-thread",
+      "width": 1400,
+      "title": "Comment Thread"
+    },
+    {
+      "id": "footer",
+      "width": 1000,
+      "title": "Footer"
+    },
+    {
+      "id": "chat-thread",
+      "width": 1400,
+      "title": "Chat Bubbles / Conversation"
+    },
+    {
+      "id": "contact-form",
+      "width": 1800,
+      "title": "Contact Form"
+    },
+    {
+      "id": "newsletter-form",
+      "width": 390,
+      "title": "Newsletter / Waitlist Form"
+    },
+    {
+      "id": "consent-banner",
+      "width": 1000,
+      "title": "Consent Banner"
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "width": 1400,
+      "title": "Sticky Bottom Bar"
+    },
+    {
+      "id": "logo-cloud",
+      "width": 390,
+      "title": "Logo Cloud"
+    },
+    {
+      "id": "testimonial",
+      "width": 1800,
+      "title": "Testimonial"
+    },
+    {
+      "id": "stats-section",
+      "width": 1000,
+      "title": "Stats Section"
+    },
+    {
+      "id": "chat-widget",
+      "width": 1400,
+      "title": "Chat Widget"
+    },
+    {
+      "id": "top-app-bar",
+      "width": 390,
+      "title": "Top App Bar"
+    },
+    {
+      "id": "countdown",
+      "width": 1800,
+      "title": "Countdown Timer"
+    },
+    {
+      "id": "video-player",
+      "width": 1000,
+      "title": "Video Player"
+    },
+    {
+      "id": "error-page",
+      "width": 1400,
+      "title": "404 / Error Page"
+    },
+    {
+      "id": "onboarding",
+      "width": 390,
+      "title": "Onboarding Screens"
+    },
+    {
+      "id": "rich-text-editor",
+      "width": 1800,
+      "title": "Rich Text Editor"
+    },
+    {
+      "id": "social-login",
+      "width": 1000,
+      "title": "Social Login Button"
+    }
+  ],
+  "errors": []
+}

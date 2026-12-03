@@ -1,0 +1,323 @@
+{
+  "rows": [
+    {
+      "id": "blur-fade",
+      "width": 1024,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "blur-fade",
+      "width": 360,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "gooey",
+      "width": 1024,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "gooey",
+      "width": 360,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "meteors",
+      "width": 1024,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "meteors",
+      "width": 360,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "border-beam",
+      "width": 1024,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "border-beam",
+      "width": 360,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "animated-beam",
+      "width": 1024,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "animated-beam",
+      "width": 360,
+      "check": "OS reduced motion static"
+    },
+    {
+      "id": "meteors",
+      "check": "document hide/offscreen pause/resume"
+    },
+    {
+      "id": "border-beam",
+      "check": "document hide/offscreen pause/resume"
+    },
+    {
+      "id": "blur-fade",
+      "mode": "preview",
+      "before": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "blur-fade",
+      "mode": "observe",
+      "before": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "gooey",
+      "mode": "preview",
+      "before": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "gooey",
+      "mode": "observe",
+      "before": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "meteors",
+      "mode": "preview",
+      "before": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "meteors",
+      "mode": "observe",
+      "before": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "border-beam",
+      "mode": "preview",
+      "before": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "border-beam",
+      "mode": "observe",
+      "before": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "animated-beam",
+      "mode": "preview",
+      "before": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 76.5625,
+        "y": 11,
+        "w": 166.875,
+        "h": 178,
+        "sw": 598,
+        "cw": 598,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    },
+    {
+      "id": "animated-beam",
+      "mode": "observe",
+      "before": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      },
+      "after": {
+        "x": 16,
+        "y": 60,
+        "w": 328,
+        "h": 640,
+        "sw": 326,
+        "cw": 326,
+        "sh": 638,
+        "ch": 638,
+        "sy": 0
+      }
+    }
+  ],
+  "errors": []
+}

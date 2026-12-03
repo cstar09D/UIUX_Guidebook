@@ -26,6 +26,7 @@ export const effectMarkup = Object.fromEntries(
 function trackPointer(surface, draw) {
   let sample = false;
   const update = (e) => {
+    if (e.pointerType === "touch") return;
     const r = surface.getBoundingClientRect();
     draw(
       Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100)),
@@ -57,7 +58,7 @@ function setupMagnet() {
   });
   b.onclick = () => {
     root.querySelector(".fx-status").textContent =
-      "프로젝트 소개를 선택했어요. 버튼의 클릭 영역도 함께 이동합니다.";
+      "버튼을 눌렀어요. 포인터를 따라 클릭 영역도 함께 이동합니다.";
   };
 }
 function setupImageTrail(artSources) {
@@ -161,8 +162,11 @@ function setupCursorLabel() {
   button.onclick = () => {
     open = !open;
     button.querySelector("span").textContent = open
-      ? "프로젝트 소개를 열었어요"
+      ? "해안의 기록 · 소개 닫기"
       : "해안의 기록 · 프로젝트 보기";
+    button.setAttribute("aria-expanded", String(open));
+    button.setAttribute("aria-label", open ? "해안의 기록 프로젝트 소개 닫기" : "해안의 기록 프로젝트 보기");
+    root.querySelector(".fx-project-preview").hidden = !open;
   };
 }
 function setupRipple() {

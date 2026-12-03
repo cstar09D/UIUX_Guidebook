@@ -1,0 +1,347 @@
+{
+  "registered": 144,
+  "checkboxLabels": 68,
+  "configurationLabels": 51,
+  "rows": [
+    {
+      "id": "bottom-sheet",
+      "label": "링크 복사 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "accordion",
+      "label": "여러 항목 동시에 열기",
+      "configuration": true
+    },
+    {
+      "id": "tabs",
+      "label": "수동 활성화 (Enter로 전환)",
+      "configuration": false
+    },
+    {
+      "id": "switch",
+      "label": "저장 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "checkbox",
+      "label": "",
+      "configuration": false
+    },
+    {
+      "id": "checkbox",
+      "label": "",
+      "configuration": false
+    },
+    {
+      "id": "button",
+      "label": "저장 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "icon-button",
+      "label": "링크 복사 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "text-field",
+      "label": "플로팅 라벨",
+      "configuration": true
+    },
+    {
+      "id": "text-field",
+      "label": "필수 입력",
+      "configuration": true
+    },
+    {
+      "id": "search-field",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "inline-alert",
+      "label": "재시도도 실패",
+      "configuration": true
+    },
+    {
+      "id": "file-upload",
+      "label": "전송 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "list",
+      "label": "완료 항목 숨기기",
+      "configuration": true
+    },
+    {
+      "id": "alert-dialog",
+      "label": "삭제 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "progress-bar",
+      "label": "60%에서 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "data-table",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "empty-state",
+      "label": "재시도 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "sorting",
+      "label": "내 담당만",
+      "configuration": false
+    },
+    {
+      "id": "filtering",
+      "label": "내 담당만",
+      "configuration": false
+    },
+    {
+      "id": "filtering",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "load-more",
+      "label": "추가 조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "sticky-header",
+      "label": "헤더 고정",
+      "configuration": true
+    },
+    {
+      "id": "sticky-header",
+      "label": "아래로 읽을 때 헤더 숨기기",
+      "configuration": true
+    },
+    {
+      "id": "badge",
+      "label": "0개도 표시",
+      "configuration": false
+    },
+    {
+      "id": "command-palette",
+      "label": "다음 실행 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "context-menu",
+      "label": "보관 권한 없음 모의",
+      "configuration": true
+    },
+    {
+      "id": "split-button",
+      "label": "다음 저장 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "multi-select",
+      "label": "새 태그 허용",
+      "configuration": false
+    },
+    {
+      "id": "time-picker",
+      "label": "오전·오후로 표시",
+      "configuration": false
+    },
+    {
+      "id": "notification-center",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "inline-edit",
+      "label": "저장 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "infinite-scroll",
+      "label": "자동 불러오기",
+      "configuration": true
+    },
+    {
+      "id": "infinite-scroll",
+      "label": "추가 조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "swipe-actions",
+      "label": "보관·삭제 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "pull-to-refresh",
+      "label": "새로고침 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "mega-menu",
+      "label": "마우스 올려 열기",
+      "configuration": false
+    },
+    {
+      "id": "sticky-sidebar",
+      "label": "일반 배치 비교",
+      "configuration": true
+    },
+    {
+      "id": "marquee",
+      "label": "반대 방향",
+      "configuration": false
+    },
+    {
+      "id": "marquee",
+      "label": "정적 목록",
+      "configuration": false
+    },
+    {
+      "id": "color-picker",
+      "label": "흰 글자 고정으로 대비 비교",
+      "configuration": true
+    },
+    {
+      "id": "autosave",
+      "label": "저장 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "auth-form",
+      "label": "비밀번호 보기",
+      "configuration": false
+    },
+    {
+      "id": "auth-form",
+      "label": "이용약관 동의 (필수)",
+      "configuration": true
+    },
+    {
+      "id": "auth-form",
+      "label": "요청 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "code-block",
+      "label": "복사 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "status-indicator",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "kanban-board",
+      "label": "이동 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "optimistic-ui",
+      "label": "저장 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "view-transition",
+      "label": "기본 전환 비교",
+      "configuration": true
+    },
+    {
+      "id": "view-transition",
+      "label": "모션 감소 예시",
+      "configuration": false
+    },
+    {
+      "id": "dashboard-layout",
+      "label": "빈 결과 모의",
+      "configuration": true
+    },
+    {
+      "id": "dashboard-layout",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "charts",
+      "label": "0건 모의",
+      "configuration": true
+    },
+    {
+      "id": "charts",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "calendar-view",
+      "label": "빈 일정 모의",
+      "configuration": true
+    },
+    {
+      "id": "calendar-view",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "comment-thread",
+      "label": "전송 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "address-search",
+      "label": "조회 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "contact-form",
+      "label": "예제 문의 처리 동의",
+      "configuration": false
+    },
+    {
+      "id": "contact-form",
+      "label": "전송 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "newsletter-form",
+      "label": "예제 소식 수신 동의",
+      "configuration": false
+    },
+    {
+      "id": "chat-thread",
+      "label": "전송 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "consent-banner",
+      "label": "필수 · 사이트 기본 기능",
+      "configuration": true
+    },
+    {
+      "id": "consent-banner",
+      "label": "선택 · 이용 분석",
+      "configuration": false
+    },
+    {
+      "id": "consent-banner",
+      "label": "선택 · 맞춤 광고",
+      "configuration": false
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "label": "담기 실패 모의",
+      "configuration": true
+    },
+    {
+      "id": "chat-widget",
+      "label": "전송 실패 모의",
+      "configuration": true
+    }
+  ]
+}

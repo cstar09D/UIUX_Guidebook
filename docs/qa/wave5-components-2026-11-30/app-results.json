@@ -1,0 +1,199 @@
+{
+  "publicCount": 137,
+  "registeredCount": 148,
+  "results": [
+    {
+      "id": "error-page",
+      "pc": {
+        "viewport": 1024,
+        "width": 680,
+        "height": 540
+      },
+      "scale": 1,
+      "narrow": {
+        "viewport": 1024,
+        "width": 680
+      },
+      "mobile": {
+        "viewport": 360,
+        "width": 328
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328
+      },
+      "toolbar": [
+        {
+          "text": "직접 체험",
+          "height": 30,
+          "top": 191.25
+        },
+        {
+          "text": "동작 살펴보기",
+          "height": 30,
+          "top": 191.25
+        },
+        {
+          "text": "PC",
+          "height": 36,
+          "top": 188.25
+        },
+        {
+          "text": "모바일",
+          "height": 36,
+          "top": 188.25
+        },
+        {
+          "text": "기본 체험 · 직접 조작",
+          "height": 36,
+          "top": 188.25
+        }
+      ]
+    },
+    {
+      "id": "onboarding",
+      "pc": {
+        "viewport": 1024,
+        "width": 680,
+        "height": 500
+      },
+      "scale": 1,
+      "narrow": {
+        "viewport": 1024,
+        "width": 680
+      },
+      "mobile": {
+        "viewport": 360,
+        "width": 328
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328
+      },
+      "toolbar": [
+        {
+          "text": "직접 체험",
+          "height": 30,
+          "top": 191.25
+        },
+        {
+          "text": "동작 살펴보기",
+          "height": 30,
+          "top": 191.25
+        },
+        {
+          "text": "PC",
+          "height": 36,
+          "top": 188.25
+        },
+        {
+          "text": "모바일",
+          "height": 36,
+          "top": 188.25
+        },
+        {
+          "text": "기본 체험 · 직접 조작",
+          "height": 36,
+          "top": 188.25
+        }
+      ]
+    },
+    {
+      "id": "rich-text-editor",
+      "pc": {
+        "viewport": 1024,
+        "width": 680,
+        "height": 579.78125
+      },
+      "scale": 1,
+      "narrow": {
+        "viewport": 1024,
+        "width": 680
+      },
+      "mobile": {
+        "viewport": 360,
+        "width": 328
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328
+      },
+      "toolbar": [
+        {
+          "text": "직접 체험",
+          "height": 30,
+          "top": 191.25
+        },
+        {
+          "text": "동작 살펴보기",
+          "height": 30,
+          "top": 191.25
+        },
+        {
+          "text": "PC",
+          "height": 36,
+          "top": 188.25
+        },
+        {
+          "text": "모바일",
+          "height": 36,
+          "top": 188.25
+        },
+        {
+          "text": "기본 체험 · 직접 조작",
+          "height": 36,
+          "top": 188.25
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "pc": {
+        "viewport": 1024,
+        "width": 420,
+        "height": 500
+      },
+      "scale": 1,
+      "narrow": {
+        "viewport": 1024,
+        "width": 420
+      },
+      "mobile": {
+        "viewport": 360,
+        "width": 328
+      },
+      "observation": {
+        "viewport": 360,
+        "width": 328
+      },
+      "toolbar": [
+        {
+          "text": "직접 체험",
+          "height": 30,
+          "top": 191.25
+        },
+        {
+          "text": "동작 살펴보기",
+          "height": 30,
+          "top": 191.25
+        },
+        {
+          "text": "PC",
+          "height": 36,
+          "top": 188.25
+        },
+        {
+          "text": "모바일",
+          "height": 36,
+          "top": 188.25
+        },
+        {
+          "text": "기본 체험 · 직접 조작",
+          "height": 36,
+          "top": 188.25
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

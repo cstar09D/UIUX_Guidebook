@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "width": 1500,
+      "historyDelayMs": 0,
+      "cycles": 3,
+      "checks": "A close→B open→B close, Back/Forward, Escape, related link, deep link, single dialog, body unlock PASS"
+    },
+    {
+      "width": 1500,
+      "historyDelayMs": 80,
+      "cycles": 3,
+      "checks": "A close→B open→B close, Back/Forward, Escape, related link, deep link, single dialog, body unlock PASS"
+    },
+    {
+      "width": 1500,
+      "historyDelayMs": 400,
+      "cycles": 3,
+      "checks": "A close→B open→B close, Back/Forward, Escape, related link, deep link, single dialog, body unlock PASS"
+    },
+    {
+      "width": 390,
+      "historyDelayMs": 0,
+      "cycles": 3,
+      "checks": "A close→B open→B close, Back/Forward, Escape, related link, deep link, single dialog, body unlock PASS"
+    },
+    {
+      "width": 390,
+      "historyDelayMs": 80,
+      "cycles": 3,
+      "checks": "A close→B open→B close, Back/Forward, Escape, related link, deep link, single dialog, body unlock PASS"
+    },
+    {
+      "width": 390,
+      "historyDelayMs": 400,
+      "cycles": 3,
+      "checks": "A close→B open→B close, Back/Forward, Escape, related link, deep link, single dialog, body unlock PASS"
+    }
+  ],
+  "errors": []
+}

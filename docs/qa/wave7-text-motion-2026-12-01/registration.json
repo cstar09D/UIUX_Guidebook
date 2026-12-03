@@ -1,0 +1,19 @@
+{
+  "applied": true,
+  "added": [
+    "kinetic-typography",
+    "text-scramble",
+    "word-rotate",
+    "text-reveal",
+    "shimmer"
+  ],
+  "skipped": [],
+  "categoriesAdded": [],
+  "checkpoint": {
+    "id": "catalog-1796060629158-bf6de39d-e365-4cce-9607-74c611db14af",
+    "createdAt": "2026-11-30T17:43:49.159Z",
+    "reason": "catalog"
+  },
+  "publicCount": 137,
+  "totalCount": 158
+}

@@ -1,0 +1,53 @@
+{
+  "results": [
+    {
+      "format": "React",
+      "width": 1024,
+      "gap": 14,
+      "dimensions": {
+        "width": 560,
+        "height": 672.390625,
+        "viewport": 760,
+        "overflow": false
+      },
+      "result": "2026-11-27 09:30 상담 예약이 완료됐어요. (예시)"
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "gap": 14,
+      "dimensions": {
+        "width": 328,
+        "height": 679.234375,
+        "viewport": 760,
+        "overflow": false
+      },
+      "result": "2026-11-27 09:30 상담 예약이 완료됐어요. (예시)"
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "gap": 14,
+      "dimensions": {
+        "width": 560,
+        "height": 672.390625,
+        "viewport": 760,
+        "overflow": false
+      },
+      "result": "2026-11-27 09:30 상담 예약이 완료됐어요. (예시)"
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "gap": 14,
+      "dimensions": {
+        "width": 328,
+        "height": 679.234375,
+        "viewport": 760,
+        "overflow": false
+      },
+      "result": "2026-11-27 09:30 상담 예약이 완료됐어요. (예시)"
+    }
+  ],
+  "errors": []
+}

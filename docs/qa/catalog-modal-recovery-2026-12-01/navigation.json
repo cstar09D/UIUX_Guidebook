@@ -1,0 +1,20 @@
+[
+  {
+    "mode": "normal",
+    "title": "Filtering",
+    "documents": 1,
+    "reopened": true
+  },
+  {
+    "mode": "stalled-history",
+    "title": "Filtering",
+    "documents": 2,
+    "reopened": true
+  },
+  {
+    "mode": "delayed-history",
+    "title": "Filtering",
+    "documents": 1,
+    "reopened": true
+  }
+]

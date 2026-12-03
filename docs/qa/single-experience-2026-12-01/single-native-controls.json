@@ -1,0 +1,54 @@
+[
+  {
+    "id": "disclosure",
+    "format": "React",
+    "width": 1024,
+    "nativeControl": "summary",
+    "toggle": true
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 1024,
+    "nativeControl": "video controls"
+  },
+  {
+    "id": "disclosure",
+    "format": "React",
+    "width": 360,
+    "nativeControl": "summary",
+    "toggle": true
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 360,
+    "nativeControl": "video controls"
+  },
+  {
+    "id": "disclosure",
+    "format": "HTML",
+    "width": 1024,
+    "nativeControl": "summary",
+    "toggle": true
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 1024,
+    "nativeControl": "video controls"
+  },
+  {
+    "id": "disclosure",
+    "format": "HTML",
+    "width": 360,
+    "nativeControl": "summary",
+    "toggle": true
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 360,
+    "nativeControl": "video controls"
+  }
+]

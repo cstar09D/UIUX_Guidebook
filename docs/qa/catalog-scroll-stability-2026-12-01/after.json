@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Search Field",
+    "result": [
+      {
+        "t": 2461,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색2자 · 6 byte (UTF-8)모달 대화상자“모달” 검색 결과 1개",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 2514,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색0자 · 0 byte (UTF-8)검색어를 입력한 뒤 검색하세요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 3126,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색2자 · 6 byte (UTF-8)검색 결과를 불러오는 중…",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 4175,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색2자 · 6 byte (UTF-8)모달 대화상자“모달” 검색 결과 1개",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 6492,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색0자 · 0 byte (UTF-8)검색어를 입력한 뒤 검색하세요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 7141,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색2자 · 6 byte (UTF-8)검색 결과를 불러오는 중…",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 8192,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색2자 · 6 byte (UTF-8)모달 대화상자“모달” 검색 결과 1개",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 10492,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색0자 · 0 byte (UTF-8)검색어를 입력한 뒤 검색하세요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 11143,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색2자 · 6 byte (UTF-8)검색 결과를 불러오는 중…",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 12192,
+        "y": 2969,
+        "height": 19350,
+        "width": 1600,
+        "card": "Search Field",
+        "top": -100.5,
+        "animation": "UI 노트 검색검색어검색2자 · 6 byte (UTF-8)모달 대화상자“모달” 검색 결과 1개",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      }
+    ]
+  },
+  {
+    "name": "Date Picker",
+    "result": [
+      {
+        "t": 13016,
+        "y": 3474,
+        "height": 19350,
+        "width": 1600,
+        "card": "Disclosure",
+        "top": -99.875,
+        "animation": "배송 안내기본 배송은 2~3일이 걸려요.추가 배송 조건도서·산간 지역은 1~2일 더 걸릴 수 있어요.추가 배송비는 결제 전에 표시합니다.일정이 바뀌면 주문 내역에서 안내합니다.추가 조건이 펼쳐졌어요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 13492,
+        "y": 3474,
+        "height": 19350,
+        "width": 1600,
+        "card": "Disclosure",
+        "top": -99.875,
+        "animation": "배송 안내기본 배송은 2~3일이 걸려요.추가 배송 조건도서·산간 지역은 1~2일 더 걸릴 수 있어요.추가 배송비는 결제 전에 표시합니다.일정이 바뀌면 주문 내역에서 안내합니다.필요한 설명만 펼쳐서 읽어보세요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 15192,
+        "y": 3474,
+        "height": 19350,
+        "width": 1600,
+        "card": "Disclosure",
+        "top": -99.875,
+        "animation": "배송 안내기본 배송은 2~3일이 걸려요.추가 배송 조건도서·산간 지역은 1~2일 더 걸릴 수 있어요.추가 배송비는 결제 전에 표시합니다.일정이 바뀌면 주문 내역에서 안내합니다.추가 조건이 펼쳐졌어요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 17492,
+        "y": 3474,
+        "height": 19350,
+        "width": 1600,
+        "card": "Disclosure",
+        "top": -99.875,
+        "animation": "배송 안내기본 배송은 2~3일이 걸려요.추가 배송 조건도서·산간 지역은 1~2일 더 걸릴 수 있어요.추가 배송비는 결제 전에 표시합니다.일정이 바뀌면 주문 내역에서 안내합니다.필요한 설명만 펼쳐서 읽어보세요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 19192,
+        "y": 3474,
+        "height": 19350,
+        "width": 1600,
+        "card": "Disclosure",
+        "top": -99.875,
+        "animation": "배송 안내기본 배송은 2~3일이 걸려요.추가 배송 조건도서·산간 지역은 1~2일 더 걸릴 수 있어요.추가 배송비는 결제 전에 표시합니다.일정이 바뀌면 주문 내역에서 안내합니다.추가 조건이 펼쳐졌어요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 21491,
+        "y": 3474,
+        "height": 19350,
+        "width": 1600,
+        "card": "Disclosure",
+        "top": -99.875,
+        "animation": "배송 안내기본 배송은 2~3일이 걸려요.추가 배송 조건도서·산간 지역은 1~2일 더 걸릴 수 있어요.추가 배송비는 결제 전에 표시합니다.일정이 바뀌면 주문 내역에서 안내합니다.필요한 설명만 펼쳐서 읽어보세요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      },
+      {
+        "t": 23197,
+        "y": 3474,
+        "height": 19350,
+        "width": 1600,
+        "card": "Disclosure",
+        "top": -99.875,
+        "animation": "배송 안내기본 배송은 2~3일이 걸려요.추가 배송 조건도서·산간 지역은 1~2일 더 걸릴 수 있어요.추가 배송비는 결제 전에 표시합니다.일정이 바뀌면 주문 내역에서 안내합니다.추가 조건이 펼쳐졌어요.",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      }
+    ]
+  },
+  {
+    "name": "Bottom Sheet",
+    "result": [
+      {
+        "t": 23544,
+        "y": 440,
+        "height": 19350,
+        "width": 1600,
+        "card": "Modal Dialog",
+        "top": -99.625,
+        "animation": " 나의 작업 공간작업 공간 설정작업 공간 설정에서 이름을 변경할 수 있어요.✦작업 공간 설정함께 일하는 공간에 이름을 지어주세요.공간 이름8 / 30자 · 20 byte (UTF-8)취소변경 저장",
+        "anchor": "none",
+        "cardHeight": 485.625,
+        "focus": "BODY"
+      }
+    ]
+  }
+]

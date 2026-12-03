@@ -1037,6 +1037,146 @@
       "candidateId": "sticky-bottom-bar",
       "demoId": "sticky-bottom-bar",
       "implemented": true
+    },
+    {
+      "candidateId": "testimonial",
+      "demoId": "testimonial",
+      "implemented": true
+    },
+    {
+      "candidateId": "logo-cloud",
+      "demoId": "logo-cloud",
+      "implemented": true
+    },
+    {
+      "candidateId": "stats-section",
+      "demoId": "stats-section",
+      "implemented": true
+    },
+    {
+      "candidateId": "chat-widget",
+      "demoId": "chat-widget",
+      "implemented": true
+    },
+    {
+      "candidateId": "top-app-bar",
+      "demoId": "top-app-bar",
+      "implemented": true
+    },
+    {
+      "candidateId": "countdown",
+      "demoId": "countdown",
+      "implemented": true
+    },
+    {
+      "candidateId": "video-player",
+      "demoId": "video-player",
+      "implemented": true
+    },
+    {
+      "candidateId": "error-page",
+      "demoId": "error-page",
+      "implemented": true
+    },
+    {
+      "candidateId": "onboarding",
+      "demoId": "onboarding",
+      "implemented": true
+    },
+    {
+      "candidateId": "rich-text-editor",
+      "demoId": "rich-text-editor",
+      "implemented": true
+    },
+    {
+      "candidateId": "social-login",
+      "demoId": "social-login",
+      "implemented": true
+    },
+    {
+      "candidateId": "fade-transition",
+      "demoId": "fade-transition",
+      "implemented": true
+    },
+    {
+      "candidateId": "typewriter",
+      "demoId": "typewriter",
+      "implemented": true
+    },
+    {
+      "candidateId": "count-up",
+      "demoId": "count-up",
+      "implemented": true
+    },
+    {
+      "candidateId": "lazy-loading",
+      "demoId": "lazy-loading",
+      "implemented": true
+    },
+    {
+      "candidateId": "smooth-scroll",
+      "demoId": "smooth-scroll",
+      "implemented": true
+    },
+    {
+      "candidateId": "kinetic-typography",
+      "demoId": "kinetic-typography",
+      "implemented": true
+    },
+    {
+      "candidateId": "text-scramble",
+      "demoId": "text-scramble",
+      "implemented": true
+    },
+    {
+      "candidateId": "word-rotate",
+      "demoId": "word-rotate",
+      "implemented": true
+    },
+    {
+      "candidateId": "text-reveal",
+      "demoId": "text-reveal",
+      "implemented": true
+    },
+    {
+      "candidateId": "shimmer",
+      "demoId": "shimmer",
+      "implemented": true
+    },
+    {
+      "candidateId": "blur-fade",
+      "demoId": "blur-fade",
+      "implemented": true
+    },
+    {
+      "candidateId": "gooey",
+      "demoId": "gooey",
+      "implemented": true
+    },
+    {
+      "candidateId": "meteors",
+      "demoId": "meteors",
+      "implemented": true
+    },
+    {
+      "candidateId": "border-beam",
+      "demoId": "border-beam",
+      "implemented": true
+    },
+    {
+      "candidateId": "animated-beam",
+      "demoId": "animated-beam",
+      "implemented": true
+    },
+    {
+      "candidateId": "orbiting-elements",
+      "demoId": "orbiting-elements",
+      "implemented": true
+    },
+    {
+      "candidateId": "card-flip",
+      "demoId": "card-flip",
+      "implemented": true
     }
   ]
 }

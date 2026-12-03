@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { isReferenceDemo } from "../src/demos/presentation.mjs";
 import { build } from "esbuild";
 import { readFile, mkdir, writeFile } from "node:fs/promises";
@@ -14,7 +15,13 @@ let css =
 const waveCss =
   (await readFile("src/demos/wave2.css", "utf8")) +
   "\n" +
-  (await readFile("src/demos/wave3.css", "utf8"));
+  (await readFile("src/demos/wave3.css", "utf8")) +
+  "\n" +
+  (await readFile("src/demos/landing.css", "utf8")) +
+  "\n" +
+  (await readFile("src/demos/wave4.css", "utf8")) +
+  "\n" +
+  (await readFile("src/demos/wave5.css", "utf8")) + "\n" + (await readFile("src/demos/wave6.css", "utf8")) + "\n" + (await readFile("src/demos/wave7.css", "utf8")) + "\n" + (await readFile("src/demos/wave8.css", "utf8"));
 const sceneModule = await readFile("src/demos/scenes.tsx", "utf8");
 const modules = new Map();
 for (const file of new Set(simulationRegistry.map((demo) => demo.file))) {
@@ -31,7 +38,16 @@ for (const file of new Set(simulationRegistry.map((demo) => demo.file))) {
 for (const file of [
   "src/demos/wave2-runtime.ts",
   "src/demos/wave3-runtime.ts",
+  "src/demos/wave4-runtime.ts",
+  "src/demos/wave5-runtime.ts",
+  "src/demos/wave6-runtime.ts",
+  "src/demos/wave7-runtime.ts",
+  "src/demos/wave8-runtime.ts",
+  "src/demos/social-login-assets.ts",
+  "src/demos/conversation-core.ts",
+  "src/demos/video-assets.ts",
   "src/demos/scenario-core.ts",
+  "src/demos/motion-core.ts",
 ]) {
   const component = await readFile(file, "utf8");
   modules.set(file, {
@@ -156,7 +172,17 @@ function componentSource(name, file) {
     .filter((node) => needed.has(node))
     .map((node) => node.getText(tree))
     .join("\n\n");
-  if (file === "src/demos/wave2.tsx" || file === "src/demos/wave3.tsx") {
+  if (
+    [
+      "src/demos/wave2.tsx",
+      "src/demos/wave3.tsx",
+      "src/demos/wave4.tsx",
+      "src/demos/wave5.tsx",
+      "src/demos/wave6.tsx",
+      "src/demos/wave7.tsx",
+      "src/demos/wave8.tsx",
+    ].includes(file)
+  ) {
     const runtime = modules.get(file.replace(".tsx", "-runtime.ts"));
     const symbols = [...body.matchAll(/\battachWave\w+\b/g)].map(
       (match) => match[0],
@@ -190,6 +216,16 @@ function componentSource(name, file) {
       "\n" +
       body;
   }
+  if (/\b(conversationNodes|ConversationMessage)\b/.test(body))
+    body =
+      modules.get("src/demos/conversation-core.ts").component + "\n" + body;
+  if (/\b(demoVideo|demoVideoPoster|demoVideoCaptions)\b/.test(body))
+    body = modules.get("src/demos/video-assets.ts").component + "\n" + body;
+  if (body.includes("googleSignInButton"))
+    body =
+      modules.get("src/demos/social-login-assets.ts").component + "\n" + body;
+  if (body.includes("createMotionClock") || body.includes("motionEase"))
+    body = modules.get("src/demos/motion-core.ts").component + "\n" + body;
   if (body.includes("createScenarioController"))
     body = modules.get("src/demos/scenario-core.ts").component + "\n" + body;
   const imports = tree.statements
@@ -201,7 +237,14 @@ function componentSource(name, file) {
         node.moduleSpecifier.text !== "./select-controls" &&
         node.moduleSpecifier.text !== "./scenario-core" &&
         node.moduleSpecifier.text !== "./wave2-runtime" &&
-        node.moduleSpecifier.text !== "./wave3-runtime",
+        node.moduleSpecifier.text !== "./wave3-runtime" &&
+        node.moduleSpecifier.text !== "./wave4-runtime" &&
+        node.moduleSpecifier.text !== "./wave5-runtime" &&
+        node.moduleSpecifier.text !== "./wave6-runtime" &&
+        node.moduleSpecifier.text !== "./wave7-runtime" &&
+        node.moduleSpecifier.text !== "./wave8-runtime" &&
+        node.moduleSpecifier.text !== "./social-login-assets" &&
+        node.moduleSpecifier.text !== "./video-assets",
     )
     .map((node) => node.getText(tree))
     .join("\n");
@@ -303,7 +346,8 @@ for (const [id, name] of Object.entries(names)) {
   };
 }
 await writeFile("src/generated/sources.json", JSON.stringify(sources));
-await writeFile("src/generated/styles.json", JSON.stringify({ css }));
+const revision = createHash("sha256").update(await readFile("public/demo-bundle.js")).update(css).update(await readFile("src/lib/demo-frame-fit.ts")).digest("hex").slice(0, 16);
+await writeFile("src/generated/styles.json", JSON.stringify({ css, revision }));
 console.log(
   `${simulationRegistry.length}개 데모 · UI별 코드 조각 · 전체 실행 예제 준비 완료`,
 );

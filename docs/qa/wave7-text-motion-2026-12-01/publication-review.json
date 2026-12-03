@@ -1,0 +1,40 @@
+{
+  "applied": false,
+  "digest": "1c21f2f9bad68ba5530351ce42ddaa1140d68635520e1f38d5a9a3bfda31583c",
+  "candidates": [
+    {
+      "id": "kinetic-typography",
+      "demoId": "kinetic-typography",
+      "english": "Kinetic Typography",
+      "revision": 1
+    },
+    {
+      "id": "text-scramble",
+      "demoId": "text-scramble",
+      "english": "Text Scramble / Decode",
+      "revision": 1
+    },
+    {
+      "id": "word-rotate",
+      "demoId": "word-rotate",
+      "english": "Word Rotate",
+      "revision": 1
+    },
+    {
+      "id": "text-reveal",
+      "demoId": "text-reveal",
+      "english": "Text Reveal / Mask Reveal",
+      "revision": 1
+    },
+    {
+      "id": "shimmer",
+      "demoId": "shimmer",
+      "english": "Shiny Text / Shimmer",
+      "revision": 1
+    }
+  ],
+  "skipped": [],
+  "publicBefore": 137,
+  "publicAfter": 137,
+  "checkpoint": null
+}

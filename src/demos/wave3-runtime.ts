@@ -1,3 +1,4 @@
+import { conversationNodes, type ConversationMessage } from "./conversation-core";
 import { createScenarioController } from "./scenario-core";
 import { formatTextMetrics, limitText } from "./input-metrics.mjs";
 type W3Control = ReturnType<typeof createScenarioController>;
@@ -207,7 +208,63 @@ export function attachWave3Charts(root: HTMLElement, preview = false) {
     error = false;
   let c: W3Control;
   const labels = ["월", "화", "수"];
+  const plot = q(root, "[data-w3-chart-plot]"),
+    tooltip = q(root, "[data-w3-chart-tooltip]");
+  let activePoint: Element | null = null,
+    pinned = false;
+  const dismiss = () => {
+    activePoint?.removeAttribute("aria-describedby");
+    activePoint = null;
+    pinned = false;
+    tooltip.hidden = true;
+  };
+  const positionTooltip = () => {
+    if (!activePoint || tooltip.hidden) return;
+    const bounds = plot.getBoundingClientRect(),
+      target = (
+        activePoint.querySelector("i") ?? activePoint
+      ).getBoundingClientRect(),
+      // Layout coordinates remain correct inside a scaled demo iframe.
+      scaleX = bounds.width / plot.offsetWidth || 1,
+      scaleY = bounds.height / plot.offsetHeight || 1,
+      width = tooltip.offsetWidth,
+      height = tooltip.offsetHeight,
+      x = (target.left + target.width / 2 - bounds.left) / scaleX,
+      y = (target.top - bounds.top) / scaleY;
+    if (activePoint.hasAttribute("data-w3-donut-point")) {
+      tooltip.style.left =
+        Math.max(4, Math.min(plot.clientWidth - width - 4, x - width / 2)) +
+        "px";
+      tooltip.style.top = (target.top - bounds.top) / scaleY + 8 + "px";
+      return;
+    }
+    tooltip.style.left =
+      Math.max(4, Math.min(plot.clientWidth - width - 4, x - width / 2)) + "px";
+    tooltip.style.top =
+      (y >= height + 8
+        ? y - height - 8
+        : (target.bottom - bounds.top) / scaleY + 8) + "px";
+  };
+  const showPoint = (point: Element) => {
+    if (error || empty) return;
+    dismiss();
+    activePoint = point;
+    const index = point.hasAttribute("data-w3-donut-point")
+        ? 0
+        : point.hasAttribute("data-w3-line-point")
+          ? Number(point.getAttribute("data-index"))
+          : Array.from(root.querySelectorAll("[data-w3-bar]")).indexOf(point),
+      values = period === "week" ? [12, 18, 30] : [48, 72, 120],
+      share = point.hasAttribute("data-w3-donut-point")
+        ? ` · ${chartSummary(values).share}%`
+        : "";
+    tooltip.textContent = `${labels[index]}요일 · ${values[index]}건${share} · ${period === "week" ? "이번 주" : "지난 주"}`;
+    tooltip.hidden = false;
+    point.setAttribute("aria-describedby", tooltip.id);
+    positionTooltip();
+  };
   const paint = () => {
+    dismiss();
     const values = empty
       ? [0, 0, 0]
       : period === "week"
@@ -234,6 +291,14 @@ export function attachWave3Charts(root: HTMLElement, preview = false) {
       el.setAttribute("aria-label", `${labels[i]} ${values[i]}건`);
       q(el, "strong").textContent = String(values[i]);
     });
+    root.querySelectorAll("[data-w3-line-point]").forEach((point, i) => {
+      point.setAttribute("cy", String(125 - (values[i] / summary.max) * 100));
+      point.setAttribute("aria-label", `${labels[i]} ${values[i]}건`);
+    });
+    q(root, "[data-w3-donut-point]").setAttribute(
+      "aria-label",
+      `월요일 ${values[0]}건 · ${summary.share}%`,
+    );
     q(root, "[data-w3-line]").setAttribute(
       "points",
       values
@@ -262,7 +327,7 @@ export function attachWave3Charts(root: HTMLElement, preview = false) {
         ? "집계 조회 실패 · 0건으로 표시하지 않아요. 다시 조회하세요."
         : empty
           ? "집계는 성공했지만 모든 값이 0이에요. 비율은 계산하지 않습니다."
-          : `총 ${summary.total}건 · 단위와 기준 기간을 표에서도 확인하세요.`,
+          : "",
     );
   };
   c = createScenarioController(
@@ -327,15 +392,47 @@ export function attachWave3Charts(root: HTMLElement, preview = false) {
     paint();
     c.state(error ? "error" : empty ? "empty" : mode);
   });
-  root.querySelectorAll<HTMLElement>("[data-w3-bar]").forEach((el, i) => {
-    const read = () =>
-      status(
-        root,
-        `${labels[i]}: ${q(el, "strong").textContent}건 · ${period === "week" ? "이번 주" : "지난 주"}`,
-      );
-    c.on(el, "focus", read);
-    c.on(el, "pointerenter", read);
+  root.querySelectorAll<Element>("[data-w3-chart-point]").forEach((point) => {
+    c.on(point, "pointerenter", () => {
+      if (!pinned) showPoint(point);
+    });
+    c.on(point, "focus", () => showPoint(point));
+    c.on(point, "click", () => {
+      showPoint(point);
+      pinned = true;
+    });
+    if (point.hasAttribute("data-w3-line-point")) {
+      c.on(point, "keydown", (e: KeyboardEvent) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          showPoint(point);
+          pinned = true;
+        }
+      });
+    }
   });
+  c.on(plot, "pointerleave", () => {
+    if (!pinned && !plot.contains(document.activeElement)) dismiss();
+  });
+  c.on(plot, "focusout", (e: FocusEvent) => {
+    if (!pinned && !plot.contains(e.relatedTarget as Node | null)) dismiss();
+  });
+  c.on(document, "pointerdown", (e: PointerEvent) => {
+    if (
+      !(e.target as Element).closest(
+        "[data-w3-chart-point], [data-w3-chart-tooltip]",
+      )
+    )
+      dismiss();
+  });
+  c.on(root, "keydown", (e: KeyboardEvent) => {
+    if (e.key === "Escape" && !tooltip.hidden) {
+      e.preventDefault();
+      e.stopPropagation();
+      dismiss();
+    }
+  });
+  c.on(window, "resize", positionTooltip);
   c.set("default");
   c.ready();
   return c;
@@ -1593,12 +1690,7 @@ export function attachWave3Newsletter(root: HTMLElement, preview = false) {
   return c;
 }
 export function attachWave3Chat(root: HTMLElement, preview = false) {
-  type Message = {
-    id: number;
-    role: "me" | "guide";
-    text: string;
-    state: "sent" | "pending" | "failed";
-  };
+  type Message = ConversationMessage;
   let rows: Message[] = [],
     typing = false,
     busy = false,
@@ -1635,36 +1727,7 @@ export function attachWave3Chat(root: HTMLElement, preview = false) {
   const paint = (forceScroll = false) => {
     const atBottom =
       view.scrollHeight - view.clientHeight - view.scrollTop < 40;
-    view.replaceChildren(
-      ...rows.map((m) => {
-        const li = item(
-          "li",
-          "",
-          m.role === "me" ? "w3-chat-me" : "w3-chat-guide",
-        );
-        li.dataset.messageId = String(m.id);
-        li.append(
-          item("small", m.role === "me" ? "나" : "예제 가이드"),
-          item("p", m.text),
-          item(
-            "small",
-            m.state === "pending"
-              ? "전송 중"
-              : m.state === "failed"
-                ? "전송 실패"
-                : "전송됨",
-          ),
-        );
-        if (m.state === "failed") {
-          const retry = item("button", "다시 전송") as HTMLButtonElement;
-          retry.type = "button";
-          retry.dataset.w3ChatRetry = String(m.id);
-          retry.disabled = busy;
-          li.append(retry);
-        }
-        return li;
-      }),
-    );
+    view.replaceChildren(...conversationNodes(rows, busy, "data-w3-chat-retry", {me:"w3-chat-me", guide:"w3-chat-guide"}));
     q(root, "[data-w3-chat-typing]").hidden = !typing;
     q<HTMLButtonElement>(root, "[data-w3-chat-send]").disabled = busy;
     input.disabled = busy;
@@ -1838,6 +1901,10 @@ export function attachWave3Consent(root: HTMLElement, preview = false) {
   let c: W3Control;
   const paint = () => {
     q(root, "[data-w3-consent-banner]").hidden = !open;
+    q(root, "[data-w3-consent-reopen]").setAttribute(
+      "aria-expanded",
+      String(open),
+    );
     q(root, "[data-w3-consent-options]").hidden = !details;
     q<HTMLInputElement>(root, "[data-w3-consent-analytics]").checked =
       analytics;
@@ -1850,7 +1917,7 @@ export function attachWave3Consent(root: HTMLElement, preview = false) {
       ? "설정 접기"
       : "선택 항목 설정";
     q(root, "[data-w3-consent-summary]").textContent = saved
-      ? `예제 설정 · 필수 유지 · 분석 ${saved.analytics ? "허용" : "거부"} · 광고 ${saved.ads ? "허용" : "거부"}`
+      ? `저장된 선택 · 필수 유지 · 분석 ${saved.analytics ? "허용" : "거부"} · 광고 ${saved.ads ? "허용" : "거부"}`
       : "아직 선택하지 않았어요. 필수 항목과 선택 항목을 구분해 결정하세요.";
   };
   const save = (all: boolean | null) => {
@@ -1858,10 +1925,7 @@ export function attachWave3Consent(root: HTMLElement, preview = false) {
     saved = { analytics, ads };
     open = false;
     paint();
-    status(
-      root,
-      `예제 선택 저장 · 분석 ${analytics ? "허용" : "거부"}, 광고 ${ads ? "허용" : "거부"}. 실제 쿠키나 추적 도구는 변경하지 않습니다.`,
-    );
+    status(root, "");
     if (!preview) q(root, "[data-w3-consent-reopen]").focus();
   };
   c = createScenarioController(
@@ -1873,10 +1937,7 @@ export function attachWave3Consent(root: HTMLElement, preview = false) {
         analytics = ads = false;
         saved = null;
         paint();
-        status(
-          root,
-          "필수 항목은 유지하고 선택 항목은 거부하거나 별도로 선택할 수 있어요.",
-        );
+        status(root, "");
       },
       prompt: () => {
         open = true;
@@ -1884,17 +1945,14 @@ export function attachWave3Consent(root: HTMLElement, preview = false) {
         analytics = ads = false;
         saved = null;
         paint();
-        status(
-          root,
-          "필수와 선택 항목을 읽고 결정하세요. 미선택을 동의로 취급하지 않습니다.",
-        );
+        status(root, "");
       },
       settings: () => {
         open = details = true;
         analytics = true;
         ads = false;
         paint();
-        status(root, "분석만 선택한 상태 · 저장하기 전에는 확정하지 않아요.");
+        status(root, "");
       },
       accepted: () => save(true),
       essential: () => save(false),
@@ -1939,10 +1997,8 @@ export function attachWave3Consent(root: HTMLElement, preview = false) {
     }
     open = details = true;
     paint();
-    status(
-      root,
-      "마지막 예제 선택을 불러왔어요. 저장 전까지 확정 값은 유지됩니다.",
-    );
+    status(root, "");
+    if (!preview) q(root, "[data-w3-consent-heading]").focus();
     c.state("settings");
   });
   c.set("default");

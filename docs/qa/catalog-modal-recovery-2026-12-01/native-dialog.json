@@ -1,0 +1,38 @@
+[
+  {
+    "state": "closed",
+    "before": {
+      "url": "http://127.0.0.1:3000/",
+      "modal": 0
+    },
+    "after": {
+      "url": "http://127.0.0.1:3000/?term=modal",
+      "modal": 1
+    },
+    "closed": true
+  },
+  {
+    "state": "nonmodal",
+    "before": {
+      "url": "http://127.0.0.1:3000/?term=modal",
+      "modal": 0
+    },
+    "after": {
+      "url": "http://127.0.0.1:3000/?term=modal",
+      "modal": 1
+    },
+    "closed": true
+  },
+  {
+    "state": "detached",
+    "before": {
+      "url": "http://127.0.0.1:3000/?term=modal",
+      "modal": 0
+    },
+    "after": {
+      "url": "http://127.0.0.1:3000/?term=modal",
+      "modal": 1
+    },
+    "closed": true
+  }
+]

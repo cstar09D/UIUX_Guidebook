@@ -1,0 +1,3638 @@
+{
+  "pages": 592,
+  "results": [
+    {
+      "id": "skeleton",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "로딩 결과",
+      "cycles": [
+        {
+          "triggerX": 22,
+          "triggerY": 200.34375,
+          "popupX": 22,
+          "popupY": 245.34375,
+          "width": 152,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 22,
+          "triggerY": 200.34375,
+          "popupX": 22,
+          "popupY": 245.34375,
+          "width": 152,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "로딩 결과",
+      "cycles": [
+        {
+          "triggerX": 22,
+          "triggerY": 200.34375,
+          "popupX": 22,
+          "popupY": 245.34375,
+          "width": 152,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 22,
+          "triggerY": 200.34375,
+          "popupX": 22,
+          "popupY": 245.34375,
+          "width": 152,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "로딩 결과",
+      "cycles": [
+        {
+          "triggerX": 244,
+          "triggerY": 226.09375,
+          "popupX": 244,
+          "popupY": 271.09375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 244,
+          "triggerY": 226.09375,
+          "popupX": 244,
+          "popupY": 271.09375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "로딩 결과",
+      "cycles": [
+        {
+          "triggerX": 244,
+          "triggerY": 226.09375,
+          "popupX": 244,
+          "popupY": 271.09375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 244,
+          "triggerY": 226.09375,
+          "popupX": 244,
+          "popupY": 271.09375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "format": "HTML",
+      "width": 360,
+      "index": 1,
+      "name": "대기 시간",
+      "cycles": [
+        {
+          "triggerX": 186,
+          "triggerY": 200.34375,
+          "popupX": 186,
+          "popupY": 245.34375,
+          "width": 152,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 186,
+          "triggerY": 200.34375,
+          "popupX": 186,
+          "popupY": 245.34375,
+          "width": 152,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "format": "React",
+      "width": 360,
+      "index": 1,
+      "name": "대기 시간",
+      "cycles": [
+        {
+          "triggerX": 186,
+          "triggerY": 200.34375,
+          "popupX": 186,
+          "popupY": 245.34375,
+          "width": 152,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 186,
+          "triggerY": 200.34375,
+          "popupX": 186,
+          "popupY": 245.34375,
+          "width": 152,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "format": "HTML",
+      "width": 1024,
+      "index": 1,
+      "name": "대기 시간",
+      "cycles": [
+        {
+          "triggerX": 463.453125,
+          "triggerY": 226.09375,
+          "popupX": 463.453125,
+          "popupY": 271.09375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 463.453125,
+          "triggerY": 226.09375,
+          "popupX": 463.453125,
+          "popupY": 271.09375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "format": "React",
+      "width": 1024,
+      "index": 1,
+      "name": "대기 시간",
+      "cycles": [
+        {
+          "triggerX": 463.453125,
+          "triggerY": 226.09375,
+          "popupX": 463.453125,
+          "popupY": 271.09375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 463.453125,
+          "triggerY": 226.09375,
+          "popupX": 463.453125,
+          "popupY": 271.09375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "combobox",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "",
+      "cycles": [
+        {
+          "triggerX": 328,
+          "triggerY": 179.984375,
+          "popupX": 327,
+          "popupY": 262.671875,
+          "width": 370,
+          "error": -1,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "combobox",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "",
+      "cycles": [
+        {
+          "triggerX": 21,
+          "triggerY": 170.390625,
+          "popupX": 20,
+          "popupY": 253.078125,
+          "width": 320,
+          "error": -1,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "combobox",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "",
+      "cycles": [
+        {
+          "triggerX": 328,
+          "triggerY": 179.984375,
+          "popupX": 327,
+          "popupY": 266.671875,
+          "width": 370,
+          "error": -1,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "combobox",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "",
+      "cycles": [
+        {
+          "triggerX": 21,
+          "triggerY": 170.390625,
+          "popupX": 20,
+          "popupY": 256.4244384765625,
+          "width": 320,
+          "error": -1,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "select",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "주기를 선택하세요",
+      "cycles": [
+        {
+          "triggerX": 323,
+          "triggerY": 368.796875,
+          "popupX": 323,
+          "popupY": 424.390625,
+          "width": 378,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        },
+        {
+          "triggerX": 323,
+          "triggerY": 368.796875,
+          "popupX": 323,
+          "popupY": 424.390625,
+          "width": 378,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "select",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "주기를 선택하세요",
+      "cycles": [
+        {
+          "triggerX": 31,
+          "triggerY": 369.140625,
+          "popupX": 31,
+          "popupY": 424.734375,
+          "width": 298,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        },
+        {
+          "triggerX": 31,
+          "triggerY": 369.140625,
+          "popupX": 31,
+          "popupY": 424.734375,
+          "width": 298,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "select",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "\n            주기를 선택하세요\n                \n          ",
+      "cycles": [
+        {
+          "triggerX": 31,
+          "triggerY": 369.140625,
+          "popupX": 31,
+          "popupY": 424.734375,
+          "width": 298,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        },
+        {
+          "triggerX": 31,
+          "triggerY": 369.140625,
+          "popupX": 31,
+          "popupY": 424.734375,
+          "width": 298,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "select",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "\n            주기를 선택하세요\n                \n          ",
+      "cycles": [
+        {
+          "triggerX": 323,
+          "triggerY": 368.796875,
+          "popupX": 323,
+          "popupY": 424.390625,
+          "width": 378,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        },
+        {
+          "triggerX": 323,
+          "triggerY": 368.796875,
+          "popupX": 323,
+          "popupY": 424.390625,
+          "width": 378,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "checkbox",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "예제 유형",
+      "cycles": [
+        {
+          "triggerX": 323,
+          "triggerY": 271.59375,
+          "popupX": 323,
+          "popupY": 316.59375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 323,
+          "triggerY": 271.59375,
+          "popupX": 323,
+          "popupY": 316.59375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "checkbox",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "예제 유형",
+      "cycles": [
+        {
+          "triggerX": 31,
+          "triggerY": 270.1875,
+          "popupX": 31,
+          "popupY": 315.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 31,
+          "triggerY": 270.1875,
+          "popupX": 31,
+          "popupY": 315.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "checkbox",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "예제 유형",
+      "cycles": [
+        {
+          "triggerX": 323,
+          "triggerY": 271.59375,
+          "popupX": 323,
+          "popupY": 316.59375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 323,
+          "triggerY": 271.59375,
+          "popupX": 323,
+          "popupY": 316.59375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "checkbox",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "예제 유형",
+      "cycles": [
+        {
+          "triggerX": 31,
+          "triggerY": 270.1875,
+          "popupX": 31,
+          "popupY": 315.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 31,
+          "triggerY": 270.1875,
+          "popupX": 31,
+          "popupY": 315.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "패널 형태",
+      "cycles": [
+        {
+          "triggerX": 105.34375,
+          "triggerY": 256.671875,
+          "popupX": 105.34375,
+          "popupY": 301.671875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 105.34375,
+          "triggerY": 256.671875,
+          "popupX": 105.34375,
+          "popupY": 301.671875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "패널 형태",
+      "cycles": [
+        {
+          "triggerX": 384.34375,
+          "triggerY": 265.671875,
+          "popupX": 384.34375,
+          "popupY": 310.671875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 384.34375,
+          "triggerY": 265.671875,
+          "popupX": 384.34375,
+          "popupY": 310.671875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "패널 형태",
+      "cycles": [
+        {
+          "triggerX": 384.34375,
+          "triggerY": 265.671875,
+          "popupX": 384.34375,
+          "popupY": 310.671875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 384.34375,
+          "triggerY": 265.671875,
+          "popupX": 384.34375,
+          "popupY": 310.671875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "navigation-drawer",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "패널 형태",
+      "cycles": [
+        {
+          "triggerX": 105.34375,
+          "triggerY": 256.671875,
+          "popupX": 105.34375,
+          "popupY": 301.671875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 105.34375,
+          "triggerY": 256.671875,
+          "popupX": 105.34375,
+          "popupY": 301.671875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "진행률 표현",
+      "cycles": [
+        {
+          "triggerX": 396.453125,
+          "triggerY": 324.828125,
+          "popupX": 396.453125,
+          "popupY": 369.828125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 396.453125,
+          "triggerY": 324.828125,
+          "popupX": 396.453125,
+          "popupY": 369.828125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "진행률 표현",
+      "cycles": [
+        {
+          "triggerX": 117.453125,
+          "triggerY": 324.828125,
+          "popupX": 117.453125,
+          "popupY": 369.828125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 117.453125,
+          "triggerY": 324.828125,
+          "popupX": 117.453125,
+          "popupY": 369.828125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "진행률 표현",
+      "cycles": [
+        {
+          "triggerX": 117.453125,
+          "triggerY": 324.828125,
+          "popupX": 117.453125,
+          "popupY": 369.828125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 117.453125,
+          "triggerY": 324.828125,
+          "popupX": 117.453125,
+          "popupY": 369.828125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "progress-bar",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "진행률 표현",
+      "cycles": [
+        {
+          "triggerX": 396.453125,
+          "triggerY": 324.828125,
+          "popupX": 396.453125,
+          "popupY": 369.828125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 396.453125,
+          "triggerY": 324.828125,
+          "popupX": 396.453125,
+          "popupY": 369.828125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "표 유형",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 181.890625,
+          "popupX": 309,
+          "popupY": 226.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 181.890625,
+          "popupX": 309,
+          "popupY": 226.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "표 유형",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 175.25,
+          "popupX": 26,
+          "popupY": 220.25,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 175.25,
+          "popupX": 26,
+          "popupY": 220.25,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "표 유형",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 175.25,
+          "popupX": 26,
+          "popupY": 220.25,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 175.25,
+          "popupX": 26,
+          "popupY": 220.25,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "표 유형",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 181.890625,
+          "popupX": 309,
+          "popupY": 226.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 181.890625,
+          "popupX": 309,
+          "popupY": 226.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "format": "React",
+      "width": 1024,
+      "index": 1,
+      "name": "조회 월",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 263.390625,
+          "popupX": 309,
+          "popupY": 308.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 263.390625,
+          "popupX": 309,
+          "popupY": 308.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "format": "React",
+      "width": 360,
+      "index": 1,
+      "name": "조회 월",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 256.75,
+          "popupX": 26,
+          "popupY": 301.75,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 256.75,
+          "popupX": 26,
+          "popupY": 301.75,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "format": "HTML",
+      "width": 1024,
+      "index": 1,
+      "name": "조회 월",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 263.390625,
+          "popupX": 309,
+          "popupY": 308.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 263.390625,
+          "popupX": 309,
+          "popupY": 308.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "data-table",
+      "format": "HTML",
+      "width": 360,
+      "index": 1,
+      "name": "조회 월",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 256.75,
+          "popupX": 26,
+          "popupY": 301.75,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 256.75,
+          "popupX": 26,
+          "popupY": 301.75,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "분류",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 216.640625,
+          "popupX": 309,
+          "popupY": 261.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 216.640625,
+          "popupX": 309,
+          "popupY": 261.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "분류",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 217,
+          "popupX": 26,
+          "popupY": 262,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 217,
+          "popupX": 26,
+          "popupY": 262,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "분류",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 216.640625,
+          "popupX": 309,
+          "popupY": 261.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 216.640625,
+          "popupX": 309,
+          "popupY": 261.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "분류",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 217,
+          "popupX": 26,
+          "popupY": 262,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 217,
+          "popupX": 26,
+          "popupY": 262,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "format": "React",
+      "width": 1024,
+      "index": 1,
+      "name": "정렬 기준",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 296.140625,
+          "popupX": 309,
+          "popupY": 341.140625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 296.140625,
+          "popupX": 309,
+          "popupY": 341.140625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "format": "HTML",
+      "width": 1024,
+      "index": 1,
+      "name": "정렬 기준",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 296.140625,
+          "popupX": 309,
+          "popupY": 341.140625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 296.140625,
+          "popupX": 309,
+          "popupY": 341.140625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "format": "React",
+      "width": 360,
+      "index": 1,
+      "name": "정렬 기준",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 296.5,
+          "popupX": 26,
+          "popupY": 341.5,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 296.5,
+          "popupX": 26,
+          "popupY": 341.5,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sorting",
+      "format": "HTML",
+      "width": 360,
+      "index": 1,
+      "name": "정렬 기준",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 296.5,
+          "popupX": 26,
+          "popupY": 341.5,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 296.5,
+          "popupX": 26,
+          "popupY": 341.5,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "전체 분류",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 248.890625,
+          "popupX": 309,
+          "popupY": 291.890625,
+          "width": 170,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 248.890625,
+          "popupX": 309,
+          "popupY": 291.890625,
+          "width": 170,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "\n              전체 분류\n                  \n            ",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 248.890625,
+          "popupX": 309,
+          "popupY": 291.890625,
+          "width": 170,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 248.890625,
+          "popupX": 309,
+          "popupY": 291.890625,
+          "width": 170,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "전체 분류",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 223,
+          "popupX": 26,
+          "popupY": 266,
+          "width": 231.140625,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 223,
+          "popupX": 26,
+          "popupY": 266,
+          "width": 231.140625,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "\n              전체 분류\n                  \n            ",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 223,
+          "popupX": 26,
+          "popupY": 266,
+          "width": 231.140625,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 223,
+          "popupX": 26,
+          "popupY": 266,
+          "width": 231.140625,
+          "error": 0,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "format": "React",
+      "width": 1024,
+      "index": 1,
+      "name": "결과 정렬",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 327.390625,
+          "popupX": 309,
+          "popupY": 372.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 327.390625,
+          "popupX": 309,
+          "popupY": 372.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "format": "HTML",
+      "width": 1024,
+      "index": 1,
+      "name": "결과 정렬",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 327.390625,
+          "popupX": 309,
+          "popupY": 372.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 327.390625,
+          "popupX": 309,
+          "popupY": 372.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "format": "React",
+      "width": 360,
+      "index": 1,
+      "name": "결과 정렬",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 301.5,
+          "popupX": 26,
+          "popupY": 346.5,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 301.5,
+          "popupX": 26,
+          "popupY": 346.5,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "filtering",
+      "format": "HTML",
+      "width": 360,
+      "index": 1,
+      "name": "결과 정렬",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 301.5,
+          "popupX": 26,
+          "popupY": 346.5,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 301.5,
+          "popupX": 26,
+          "popupY": 346.5,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "속도 곡선",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 263.640625,
+          "popupX": 309,
+          "popupY": 308.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 263.640625,
+          "popupX": 309,
+          "popupY": 308.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "속도 곡선",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 262.25,
+          "popupX": 26,
+          "popupY": 307.25,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 262.25,
+          "popupX": 26,
+          "popupY": 307.25,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "속도 곡선",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 263.640625,
+          "popupX": 309,
+          "popupY": 308.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 263.640625,
+          "popupX": 309,
+          "popupY": 308.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "easing",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "속도 곡선",
+      "cycles": [
+        {
+          "triggerX": 26,
+          "triggerY": 262.25,
+          "popupX": 26,
+          "popupY": 307.25,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 26,
+          "triggerY": 262.25,
+          "popupX": 26,
+          "popupY": 307.25,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "입자 용도",
+      "cycles": [
+        {
+          "triggerX": 335.59375,
+          "triggerY": 472.796875,
+          "popupX": 335.59375,
+          "popupY": 517.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 335.59375,
+          "triggerY": 472.796875,
+          "popupX": 335.59375,
+          "popupY": 517.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "입자 용도",
+      "cycles": [
+        {
+          "triggerX": 90.59375,
+          "triggerY": 470.703125,
+          "popupX": 90.59375,
+          "popupY": 515.703125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 90.59375,
+          "triggerY": 470.703125,
+          "popupX": 90.59375,
+          "popupY": 515.703125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "입자 용도",
+      "cycles": [
+        {
+          "triggerX": 335.59375,
+          "triggerY": 472.796875,
+          "popupX": 335.59375,
+          "popupY": 517.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 335.59375,
+          "triggerY": 472.796875,
+          "popupX": 335.59375,
+          "popupY": 517.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "입자 용도",
+      "cycles": [
+        {
+          "triggerX": 90.59375,
+          "triggerY": 470.703125,
+          "popupX": 90.59375,
+          "popupY": 515.703125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 90.59375,
+          "triggerY": 470.703125,
+          "popupX": 90.59375,
+          "popupY": 515.703125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "chip-tag",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "사용 형태",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 315.1875,
+          "popupX": 309,
+          "popupY": 360.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 315.1875,
+          "popupX": 309,
+          "popupY": 360.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "chip-tag",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "사용 형태",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 314.546875,
+          "popupX": 37,
+          "popupY": 359.546875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 314.546875,
+          "popupX": 37,
+          "popupY": 359.546875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "chip-tag",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "사용 형태",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 315.1875,
+          "popupX": 309,
+          "popupY": 360.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 315.1875,
+          "popupX": 309,
+          "popupY": 360.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "chip-tag",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "사용 형태",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 314.546875,
+          "popupX": 37,
+          "popupY": 359.546875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 314.546875,
+          "popupX": 37,
+          "popupY": 359.546875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "password-field",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "입력 용도",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 262.640625,
+          "popupX": 309,
+          "popupY": 307.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 262.640625,
+          "popupX": 309,
+          "popupY": 307.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "password-field",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "입력 용도",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 262,
+          "popupX": 37,
+          "popupY": 307,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 262,
+          "popupX": 37,
+          "popupY": 307,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "password-field",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "입력 용도",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 262,
+          "popupX": 37,
+          "popupY": 307,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 262,
+          "popupX": 37,
+          "popupY": 307,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "password-field",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "입력 용도",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 262.640625,
+          "popupX": 309,
+          "popupY": 307.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 262.640625,
+          "popupX": 309,
+          "popupY": 307.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "multi-select",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "",
+      "cycles": [
+        {
+          "triggerX": 317,
+          "triggerY": 265.546875,
+          "popupX": 309,
+          "popupY": 311.546875,
+          "width": 406,
+          "error": -8,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "multi-select",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "",
+      "cycles": [
+        {
+          "triggerX": 317,
+          "triggerY": 265.546875,
+          "popupX": 309,
+          "popupY": 311.546875,
+          "width": 406,
+          "error": -8,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "multi-select",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "",
+      "cycles": [
+        {
+          "triggerX": 45,
+          "triggerY": 264.15625,
+          "popupX": 37,
+          "popupY": 310.15625,
+          "width": 286,
+          "error": -8,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "multi-select",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "",
+      "cycles": [
+        {
+          "triggerX": 45,
+          "triggerY": 264.15625,
+          "popupX": 37,
+          "popupY": 310.15625,
+          "width": 286,
+          "error": -8,
+          "custom": true,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "예제 유형",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 291.640625,
+          "popupX": 309,
+          "popupY": 336.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 291.640625,
+          "popupX": 309,
+          "popupY": 336.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "예제 유형",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 291,
+          "popupX": 37,
+          "popupY": 336,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 291,
+          "popupX": 37,
+          "popupY": 336,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "예제 유형",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 291,
+          "popupX": 37,
+          "popupY": 336,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 291,
+          "popupX": 37,
+          "popupY": 336,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "rating",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "예제 유형",
+      "cycles": [
+        {
+          "triggerX": 309,
+          "triggerY": 291.640625,
+          "popupX": 309,
+          "popupY": 336.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 309,
+          "triggerY": 291.640625,
+          "popupX": 309,
+          "popupY": 336.640625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "notification-center",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "목록",
+      "cycles": [
+        {
+          "triggerX": 314,
+          "triggerY": 304.890625,
+          "popupX": 314,
+          "popupY": 349.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 314,
+          "triggerY": 304.890625,
+          "popupX": 314,
+          "popupY": 349.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "notification-center",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "목록",
+      "cycles": [
+        {
+          "triggerX": 52,
+          "triggerY": 293.296875,
+          "popupX": 52,
+          "popupY": 338.296875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 52,
+          "triggerY": 293.296875,
+          "popupX": 52,
+          "popupY": 338.296875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "notification-center",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "목록",
+      "cycles": [
+        {
+          "triggerX": 314,
+          "triggerY": 304.890625,
+          "popupX": 314,
+          "popupY": 349.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 314,
+          "triggerY": 304.890625,
+          "popupX": 314,
+          "popupY": 349.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "notification-center",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "목록",
+      "cycles": [
+        {
+          "triggerX": 52,
+          "triggerY": 293.296875,
+          "popupX": 52,
+          "popupY": 338.296875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 52,
+          "triggerY": 293.296875,
+          "popupX": 52,
+          "popupY": 338.296875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "실행 횟수",
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "triggerY": 219.1875,
+          "popupX": 331.859375,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 331.859375,
+          "triggerY": 219.1875,
+          "popupX": 331.859375,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "실행 횟수",
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "triggerY": 193.796875,
+          "popupX": 93.859375,
+          "popupY": 238.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 93.859375,
+          "triggerY": 193.796875,
+          "popupX": 93.859375,
+          "popupY": 238.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "실행 횟수",
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "triggerY": 193.796875,
+          "popupX": 93.859375,
+          "popupY": 238.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 93.859375,
+          "triggerY": 193.796875,
+          "popupX": 93.859375,
+          "popupY": 238.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "실행 횟수",
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "triggerY": 219.1875,
+          "popupX": 331.859375,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 331.859375,
+          "triggerY": 219.1875,
+          "popupX": 331.859375,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "format": "React",
+      "width": 1024,
+      "index": 1,
+      "name": "진입 비율",
+      "cycles": [
+        {
+          "triggerX": 516.71875,
+          "triggerY": 219.1875,
+          "popupX": 516.71875,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 516.71875,
+          "triggerY": 219.1875,
+          "popupX": 516.71875,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "format": "HTML",
+      "width": 360,
+      "index": 1,
+      "name": "진입 비율",
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "triggerY": 241.796875,
+          "popupX": 93.859375,
+          "popupY": 286.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 93.859375,
+          "triggerY": 241.796875,
+          "popupX": 93.859375,
+          "popupY": 286.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "format": "React",
+      "width": 360,
+      "index": 1,
+      "name": "진입 비율",
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "triggerY": 241.796875,
+          "popupX": 93.859375,
+          "popupY": 286.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 93.859375,
+          "triggerY": 241.796875,
+          "popupX": 93.859375,
+          "popupY": 286.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-reveal",
+      "format": "HTML",
+      "width": 1024,
+      "index": 1,
+      "name": "진입 비율",
+      "cycles": [
+        {
+          "triggerX": 516.71875,
+          "triggerY": 219.1875,
+          "popupX": 516.71875,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 516.71875,
+          "triggerY": 219.1875,
+          "popupX": 516.71875,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "stagger-animation",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "항목 간격",
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "triggerY": 207.1875,
+          "popupX": 331.859375,
+          "popupY": 252.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 331.859375,
+          "triggerY": 207.1875,
+          "popupX": 331.859375,
+          "popupY": 252.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "stagger-animation",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "항목 간격",
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "triggerY": 185.796875,
+          "popupX": 93.859375,
+          "popupY": 230.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 93.859375,
+          "triggerY": 185.796875,
+          "popupX": 93.859375,
+          "popupY": 230.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "stagger-animation",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "항목 간격",
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "triggerY": 207.1875,
+          "popupX": 331.859375,
+          "popupY": 252.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 331.859375,
+          "triggerY": 207.1875,
+          "popupX": 331.859375,
+          "popupY": 252.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "stagger-animation",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "항목 간격",
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "triggerY": 185.796875,
+          "popupX": 93.859375,
+          "popupY": 230.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 93.859375,
+          "triggerY": 185.796875,
+          "popupX": 93.859375,
+          "popupY": 230.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-snap",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "정착 강도",
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "triggerY": 193.046875,
+          "popupX": 331.859375,
+          "popupY": 238.046875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 331.859375,
+          "triggerY": 193.046875,
+          "popupX": 331.859375,
+          "popupY": 238.046875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-snap",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "정착 강도",
+      "cycles": [
+        {
+          "triggerX": 331.859375,
+          "triggerY": 193.046875,
+          "popupX": 331.859375,
+          "popupY": 238.046875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 331.859375,
+          "triggerY": 193.046875,
+          "popupX": 331.859375,
+          "popupY": 238.046875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-snap",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "정착 강도",
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "triggerY": 182.109375,
+          "popupX": 93.859375,
+          "popupY": 227.109375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 93.859375,
+          "triggerY": 182.109375,
+          "popupX": 93.859375,
+          "popupY": 227.109375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "scroll-snap",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "정착 강도",
+      "cycles": [
+        {
+          "triggerX": 93.859375,
+          "triggerY": 182.109375,
+          "popupX": 93.859375,
+          "popupY": 227.109375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 93.859375,
+          "triggerY": 182.109375,
+          "popupX": 93.859375,
+          "popupY": 227.109375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "parallax-scroll",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "배경 움직임",
+      "cycles": [
+        {
+          "triggerX": 342.234375,
+          "triggerY": 219.1875,
+          "popupX": 342.234375,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 342.234375,
+          "triggerY": 219.1875,
+          "popupX": 342.234375,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "parallax-scroll",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "배경 움직임",
+      "cycles": [
+        {
+          "triggerX": 104.234375,
+          "triggerY": 217.796875,
+          "popupX": 104.234375,
+          "popupY": 262.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 104.234375,
+          "triggerY": 217.796875,
+          "popupX": 104.234375,
+          "popupY": 262.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "parallax-scroll",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "배경 움직임",
+      "cycles": [
+        {
+          "triggerX": 104.234375,
+          "triggerY": 217.796875,
+          "popupX": 104.234375,
+          "popupY": 262.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 104.234375,
+          "triggerY": 217.796875,
+          "popupX": 104.234375,
+          "popupY": 262.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "parallax-scroll",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "배경 움직임",
+      "cycles": [
+        {
+          "triggerX": 342.234375,
+          "triggerY": 219.1875,
+          "popupX": 342.234375,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 342.234375,
+          "triggerY": 219.1875,
+          "popupX": 342.234375,
+          "popupY": 264.1875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "React",
+      "width": 1024,
+      "index": 1,
+      "name": "자료 조사 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 269,
+          "triggerY": 330.390625,
+          "popupX": 269,
+          "popupY": 364.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 269,
+          "triggerY": 330.390625,
+          "popupX": 269,
+          "popupY": 364.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "HTML",
+      "width": 1024,
+      "index": 1,
+      "name": "자료 조사 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 269,
+          "triggerY": 330.390625,
+          "popupX": 269,
+          "popupY": 364.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 269,
+          "triggerY": 330.390625,
+          "popupX": 269,
+          "popupY": 364.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "표시할 열",
+      "cycles": [
+        {
+          "triggerX": 34,
+          "triggerY": 186.546875,
+          "popupX": 34,
+          "popupY": 231.546875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 34,
+          "triggerY": 186.546875,
+          "popupX": 34,
+          "popupY": 231.546875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "표시할 열",
+      "cycles": [
+        {
+          "triggerX": 34,
+          "triggerY": 186.546875,
+          "popupX": 34,
+          "popupY": 231.546875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 34,
+          "triggerY": 186.546875,
+          "popupX": 34,
+          "popupY": 231.546875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "React",
+      "width": 1024,
+      "index": 2,
+      "name": "화면 설계 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 269,
+          "triggerY": 447.890625,
+          "popupX": 269,
+          "popupY": 481.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 269,
+          "triggerY": 447.890625,
+          "popupX": 269,
+          "popupY": 481.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "HTML",
+      "width": 1024,
+      "index": 2,
+      "name": "화면 설계 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 269,
+          "triggerY": 447.890625,
+          "popupX": 269,
+          "popupY": 481.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 269,
+          "triggerY": 447.890625,
+          "popupX": 269,
+          "popupY": 481.890625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "React",
+      "width": 360,
+      "index": 1,
+      "name": "자료 조사 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 56,
+          "triggerY": 356.046875,
+          "popupX": 56,
+          "popupY": 395.046875,
+          "width": 248,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 56,
+          "triggerY": 356.046875,
+          "popupX": 56,
+          "popupY": 395.046875,
+          "width": 248,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "HTML",
+      "width": 360,
+      "index": 1,
+      "name": "자료 조사 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 56,
+          "triggerY": 356.046875,
+          "popupX": 56,
+          "popupY": 395.046875,
+          "width": 248,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 56,
+          "triggerY": 356.046875,
+          "popupX": 56,
+          "popupY": 395.046875,
+          "width": 248,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "React",
+      "width": 1024,
+      "index": 3,
+      "name": "프로토타입 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 448.65625,
+          "triggerY": 330.390625,
+          "popupX": 448.65625,
+          "popupY": 364.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 448.65625,
+          "triggerY": 330.390625,
+          "popupX": 448.65625,
+          "popupY": 364.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "HTML",
+      "width": 1024,
+      "index": 3,
+      "name": "프로토타입 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 448.65625,
+          "triggerY": 330.390625,
+          "popupX": 448.65625,
+          "popupY": 364.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 448.65625,
+          "triggerY": 330.390625,
+          "popupX": 448.65625,
+          "popupY": 364.390625,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "React",
+      "width": 360,
+      "index": 2,
+      "name": "화면 설계 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 56,
+          "triggerY": 481.546875,
+          "popupX": 56,
+          "popupY": 520.546875,
+          "width": 248,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 56,
+          "triggerY": 481.546875,
+          "popupX": 56,
+          "popupY": 520.546875,
+          "width": 248,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "kanban-board",
+      "format": "HTML",
+      "width": 360,
+      "index": 2,
+      "name": "화면 설계 이동할 열",
+      "cycles": [
+        {
+          "triggerX": 56,
+          "triggerY": 481.546875,
+          "popupX": 56,
+          "popupY": 520.546875,
+          "width": 248,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 56,
+          "triggerY": 481.546875,
+          "popupX": 56,
+          "popupY": 520.546875,
+          "width": 248,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "dashboard-layout",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "담당 범위",
+      "cycles": [
+        {
+          "triggerX": 339,
+          "triggerY": 217.734375,
+          "popupX": 339,
+          "popupY": 262.734375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 339,
+          "triggerY": 217.734375,
+          "popupX": 339,
+          "popupY": 262.734375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "dashboard-layout",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "담당 범위",
+      "cycles": [
+        {
+          "triggerX": 339,
+          "triggerY": 217.734375,
+          "popupX": 339,
+          "popupY": 262.734375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 339,
+          "triggerY": 217.734375,
+          "popupX": 339,
+          "popupY": 262.734375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "dashboard-layout",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "담당 범위",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 249.34375,
+          "popupX": 37,
+          "popupY": 294.34375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 249.34375,
+          "popupX": 37,
+          "popupY": 294.34375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "dashboard-layout",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "담당 범위",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 249.34375,
+          "popupX": 37,
+          "popupY": 294.34375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 249.34375,
+          "popupX": 37,
+          "popupY": 294.34375,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "집계 기간",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 226.203125,
+          "popupX": 37,
+          "popupY": 271.203125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 226.203125,
+          "popupX": 37,
+          "popupY": 271.203125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "집계 기간",
+      "cycles": [
+        {
+          "triggerX": 237,
+          "triggerY": 237.796875,
+          "popupX": 237,
+          "popupY": 282.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 237,
+          "triggerY": 237.796875,
+          "popupX": 237,
+          "popupY": 282.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "집계 기간",
+      "cycles": [
+        {
+          "triggerX": 237,
+          "triggerY": 237.796875,
+          "popupX": 237,
+          "popupY": 282.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 237,
+          "triggerY": 237.796875,
+          "popupX": 237,
+          "popupY": 282.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "charts",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "집계 기간",
+      "cycles": [
+        {
+          "triggerX": 37,
+          "triggerY": 226.203125,
+          "popupX": 37,
+          "popupY": 271.203125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 37,
+          "triggerY": 226.203125,
+          "popupX": 37,
+          "popupY": 271.203125,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "옵션",
+      "cycles": [
+        {
+          "triggerX": 256,
+          "triggerY": 364.71875,
+          "popupX": 256,
+          "popupY": 409.71875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 256,
+          "triggerY": 364.71875,
+          "popupX": 256,
+          "popupY": 409.71875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "옵션",
+      "cycles": [
+        {
+          "triggerX": 256,
+          "triggerY": 364.71875,
+          "popupX": 256,
+          "popupY": 409.71875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 256,
+          "triggerY": 364.71875,
+          "popupX": 256,
+          "popupY": 409.71875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "옵션",
+      "cycles": [
+        {
+          "triggerX": 56,
+          "triggerY": 353.796875,
+          "popupX": 56,
+          "popupY": 398.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 56,
+          "triggerY": 353.796875,
+          "popupX": 56,
+          "popupY": 398.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "옵션",
+      "cycles": [
+        {
+          "triggerX": 56,
+          "triggerY": 353.796875,
+          "popupX": 56,
+          "popupY": 398.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 56,
+          "triggerY": 353.796875,
+          "popupX": 56,
+          "popupY": 398.796875,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "format": "React",
+      "width": 1024,
+      "index": 0,
+      "name": "예제 응답",
+      "cycles": [
+        {
+          "triggerX": 480.421875,
+          "triggerY": 505,
+          "popupX": 480.421875,
+          "popupY": 550,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 480.421875,
+          "triggerY": 505,
+          "popupX": 480.421875,
+          "popupY": 550,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "format": "HTML",
+      "width": 1024,
+      "index": 0,
+      "name": "예제 응답",
+      "cycles": [
+        {
+          "triggerX": 480.421875,
+          "triggerY": 505,
+          "popupX": 480.421875,
+          "popupY": 550,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 480.421875,
+          "triggerY": 505,
+          "popupX": 480.421875,
+          "popupY": 550,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "format": "HTML",
+      "width": 360,
+      "index": 0,
+      "name": "예제 응답",
+      "cycles": [
+        {
+          "triggerX": 148.421875,
+          "triggerY": 526,
+          "popupX": 148.421875,
+          "popupY": 571,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 148.421875,
+          "triggerY": 526,
+          "popupX": 148.421875,
+          "popupY": 571,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "id": "social-login",
+      "format": "React",
+      "width": 360,
+      "index": 0,
+      "name": "예제 응답",
+      "cycles": [
+        {
+          "triggerX": 148.421875,
+          "triggerY": 526,
+          "popupX": 148.421875,
+          "popupY": 571,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        },
+        {
+          "triggerX": 148.421875,
+          "triggerY": 526,
+          "popupX": 148.421875,
+          "popupY": 571,
+          "width": 150,
+          "error": 0,
+          "custom": false,
+          "overflow": false
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

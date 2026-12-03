@@ -1,0 +1,178 @@
+[
+  {
+    "format": "React",
+    "viewport": 1440,
+    "before": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "open": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "closed": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "added": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "deleted": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    }
+  },
+  {
+    "format": "HTML",
+    "viewport": 1440,
+    "before": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "open": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "closed": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "added": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "deleted": {
+      "scale": 1,
+      "width": 454,
+      "height": 434,
+      "canvas": "translate(-285px, -143px)",
+      "sizeWidth": 454,
+      "sizeHeight": 434
+    }
+  },
+  {
+    "format": "React",
+    "viewport": 1800,
+    "before": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "open": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "closed": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "added": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "deleted": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    }
+  },
+  {
+    "format": "HTML",
+    "viewport": 1800,
+    "before": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "open": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "closed": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "added": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    },
+    "deleted": {
+      "scale": 1,
+      "width": 454,
+      "height": 396,
+      "canvas": "translate(-285px, -162px)",
+      "sizeWidth": 454,
+      "sizeHeight": 396
+    }
+  }
+]

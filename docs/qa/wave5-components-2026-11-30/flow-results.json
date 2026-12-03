@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "id": "error-page",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "onboarding",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "rich-text-editor",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "social-login",
+      "format": "React",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "error-page",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "onboarding",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "rich-text-editor",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "social-login",
+      "format": "React",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "error-page",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "onboarding",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "rich-text-editor",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "social-login",
+      "format": "HTML",
+      "width": 1024,
+      "result": "PASS"
+    },
+    {
+      "id": "error-page",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "onboarding",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "rich-text-editor",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    },
+    {
+      "id": "social-login",
+      "format": "HTML",
+      "width": 360,
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

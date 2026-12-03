@@ -1,0 +1,345 @@
+{
+  "results": [
+    {
+      "id": "fade-transition",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 140,
+        "width": 560,
+        "height": 480
+      },
+      "after": {
+        "x": 232,
+        "y": 140,
+        "width": 560,
+        "height": 480
+      }
+    },
+    {
+      "id": "fade-transition",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 140,
+        "width": 328,
+        "height": 480
+      },
+      "after": {
+        "x": 16,
+        "y": 140,
+        "width": 328,
+        "height": 480
+      }
+    },
+    {
+      "id": "fade-transition",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 140,
+        "width": 560,
+        "height": 480
+      },
+      "after": {
+        "x": 232,
+        "y": 140,
+        "width": 560,
+        "height": 480
+      }
+    },
+    {
+      "id": "fade-transition",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 140,
+        "width": 328,
+        "height": 480
+      },
+      "after": {
+        "x": 16,
+        "y": 140,
+        "width": 328,
+        "height": 480
+      }
+    },
+    {
+      "id": "typewriter",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      },
+      "after": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      }
+    },
+    {
+      "id": "typewriter",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 100,
+        "width": 560,
+        "height": 560
+      },
+      "after": {
+        "x": 232,
+        "y": 100,
+        "width": 560,
+        "height": 560
+      }
+    },
+    {
+      "id": "typewriter",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 100,
+        "width": 560,
+        "height": 560
+      },
+      "after": {
+        "x": 232,
+        "y": 100,
+        "width": 560,
+        "height": 560
+      }
+    },
+    {
+      "id": "typewriter",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      },
+      "after": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      }
+    },
+    {
+      "id": "count-up",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 140,
+        "width": 560,
+        "height": 480
+      },
+      "after": {
+        "x": 232,
+        "y": 140,
+        "width": 560,
+        "height": 480
+      }
+    },
+    {
+      "id": "count-up",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 140,
+        "width": 560,
+        "height": 480
+      },
+      "after": {
+        "x": 232,
+        "y": 140,
+        "width": 560,
+        "height": 480
+      }
+    },
+    {
+      "id": "count-up",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 140,
+        "width": 328,
+        "height": 480
+      },
+      "after": {
+        "x": 16,
+        "y": 140,
+        "width": 328,
+        "height": 480
+      }
+    },
+    {
+      "id": "count-up",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 140,
+        "width": 328,
+        "height": 480
+      },
+      "after": {
+        "x": 16,
+        "y": 140,
+        "width": 328,
+        "height": 480
+      }
+    },
+    {
+      "id": "lazy-loading",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 110,
+        "width": 560,
+        "height": 540
+      },
+      "after": {
+        "x": 232,
+        "y": 110,
+        "width": 560,
+        "height": 540
+      }
+    },
+    {
+      "id": "lazy-loading",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 110,
+        "width": 560,
+        "height": 540
+      },
+      "after": {
+        "x": 232,
+        "y": 110,
+        "width": 560,
+        "height": 540
+      }
+    },
+    {
+      "id": "lazy-loading",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      },
+      "after": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      }
+    },
+    {
+      "id": "lazy-loading",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      },
+      "after": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      }
+    },
+    {
+      "id": "smooth-scroll",
+      "format": "React",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      },
+      "after": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      }
+    },
+    {
+      "id": "smooth-scroll",
+      "format": "React",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 110,
+        "width": 560,
+        "height": 540
+      },
+      "after": {
+        "x": 232,
+        "y": 110,
+        "width": 560,
+        "height": 540
+      }
+    },
+    {
+      "id": "smooth-scroll",
+      "format": "HTML",
+      "width": 1024,
+      "before": {
+        "x": 232,
+        "y": 110,
+        "width": 560,
+        "height": 540
+      },
+      "after": {
+        "x": 232,
+        "y": 110,
+        "width": 560,
+        "height": 540
+      }
+    },
+    {
+      "id": "smooth-scroll",
+      "format": "HTML",
+      "width": 360,
+      "before": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      },
+      "after": {
+        "x": 16,
+        "y": 100,
+        "width": 328,
+        "height": 560
+      }
+    }
+  ],
+  "errors": []
+}

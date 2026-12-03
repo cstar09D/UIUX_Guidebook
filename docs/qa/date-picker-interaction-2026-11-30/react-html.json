@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "format": "React",
+      "width": 1024,
+      "state": "calendar",
+      "selected": "2026-12-17"
+    },
+    {
+      "format": "React",
+      "width": 1024,
+      "state": "unavailable",
+      "selected": "2026-11-27"
+    },
+    {
+      "format": "React",
+      "width": 1024,
+      "state": "applied",
+      "selected": "2026-11-19"
+    },
+    {
+      "format": "React",
+      "width": 1024,
+      "state": "calendar",
+      "selected": "2026-12-17"
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "state": "calendar",
+      "selected": "2026-12-17"
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "state": "unavailable",
+      "selected": "2026-11-27"
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "state": "applied",
+      "selected": "2026-11-19"
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "state": "calendar",
+      "selected": "2026-12-17"
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "state": "calendar",
+      "selected": "2026-12-17"
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "state": "unavailable",
+      "selected": "2026-11-27"
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "state": "applied",
+      "selected": "2026-11-19"
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "state": "calendar",
+      "selected": "2026-12-17"
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "state": "calendar",
+      "selected": "2026-12-17"
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "state": "unavailable",
+      "selected": "2026-11-27"
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "state": "applied",
+      "selected": "2026-11-19"
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "state": "calendar",
+      "selected": "2026-12-17"
+    }
+  ],
+  "errors": []
+}

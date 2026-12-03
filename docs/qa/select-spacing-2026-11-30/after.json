@@ -1,0 +1,1606 @@
+[
+  {
+    "id": "skeleton",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "결과 성공 빈 결과 오류 성공",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10,
+        "inside": true
+      },
+      {
+        "label": "대기 시간 0.8초 1.4초 3초 1.4초",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "skeleton",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "결과 성공 빈 결과 오류 성공",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10,
+        "inside": true
+      },
+      {
+        "label": "대기 시간 0.8초 1.4초 3초 1.4초",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "skeleton",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "결과성공빈 결과오류성공",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10,
+        "inside": true
+      },
+      {
+        "label": "대기 시간0.8초1.4초3초1.4초",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "skeleton",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "결과성공빈 결과오류성공",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10,
+        "inside": true
+      },
+      {
+        "label": "대기 시간0.8초1.4초3초1.4초",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "checkbox",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "예제 유형소식 복수 선택필수·선택 동의소식 복수 선택",
+        "class": "input-demo-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "checkbox",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "예제 유형소식 복수 선택필수·선택 동의소식 복수 선택",
+        "class": "input-demo-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "checkbox",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "예제 유형소식 복수 선택필수·선택 동의소식 복수 선택",
+        "class": "input-demo-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "checkbox",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "예제 유형소식 복수 선택필수·선택 동의소식 복수 선택",
+        "class": "input-demo-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "패널 형태 모달 탐색 드로어 고정 사이드바 아이콘 축약 보조 정보 패널 모달 탐색 드로어",
+        "class": "pattern-label",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "패널 형태 모달 탐색 드로어 고정 사이드바 아이콘 축약 보조 정보 패널 모달 탐색 드로어",
+        "class": "pattern-label",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "패널 형태모달 탐색 드로어고정 사이드바아이콘 축약보조 정보 패널모달 탐색 드로어",
+        "class": "pattern-label",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "navigation-drawer",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "패널 형태모달 탐색 드로어고정 사이드바아이콘 축약보조 정보 패널모달 탐색 드로어",
+        "class": "pattern-label",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "progress-bar",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "진행률 표현 선형 원형 나란히 비교 선형",
+        "class": "pattern-label",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "progress-bar",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "진행률 표현선형원형나란히 비교선형",
+        "class": "pattern-label",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "progress-bar",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "진행률 표현선형원형나란히 비교선형",
+        "class": "pattern-label",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "progress-bar",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "진행률 표현 선형 원형 나란히 비교 선형",
+        "class": "pattern-label",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "data-table",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "표 유형비용 읽기 표플랜 비교 표비용 읽기 표",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "조회 월전체11월12월10월 · 자료 없음전체",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "data-table",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "표 유형 비용 읽기 표 플랜 비교 표 비용 읽기 표",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "조회 월 전체 11월 12월 10월 · 자료 없음 전체",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "data-table",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "표 유형비용 읽기 표플랜 비교 표비용 읽기 표",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "조회 월전체11월12월10월 · 자료 없음전체",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "data-table",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "표 유형 비용 읽기 표 플랜 비교 표 비용 읽기 표",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "조회 월 전체 11월 12월 10월 · 자료 없음 전체",
+        "class": "",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "sorting",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "분류전체 분류기획디자인개발전체 분류",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "정렬 기준기본순금액 낮은순금액 높은순이름순기본순",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "sorting",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "분류전체 분류기획디자인개발전체 분류",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "정렬 기준기본순금액 낮은순금액 높은순이름순기본순",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "sorting",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "분류 전체 분류 기획 디자인 개발 전체 분류",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "정렬 기준 기본순 금액 낮은순 금액 높은순 이름순 기본순",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "sorting",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "분류 전체 분류 기획 디자인 개발 전체 분류",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "정렬 기준 기본순 금액 낮은순 금액 높은순 이름순 기본순",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "filtering",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "결과 정렬기본순금액 낮은순금액 높은순이름순기본순",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "filtering",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "결과 정렬기본순금액 낮은순금액 높은순이름순기본순",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "filtering",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "결과 정렬 기본순 금액 낮은순 금액 높은순 이름순 기본순",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "filtering",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "결과 정렬 기본순 금액 낮은순 금액 높은순 이름순 기본순",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "easing",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "속도 곡선 linear ease-in ease-out ease-in-out ease-in-out",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "easing",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "속도 곡선linearease-inease-outease-in-outease-in-out",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "easing",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "속도 곡선linearease-inease-outease-in-outease-in-out",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "easing",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "속도 곡선 linear ease-in ease-out ease-in-out ease-in-out",
+        "class": "advanced-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "particles",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "입자 용도지속 부유 배경한 번만 축하하기지속 부유 배경",
+        "class": "bg-option",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "particles",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "입자 용도지속 부유 배경한 번만 축하하기지속 부유 배경",
+        "class": "bg-option",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "particles",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "입자 용도 지속 부유 배경 한 번만 축하하기 지속 부유 배경",
+        "class": "bg-option",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "particles",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "입자 용도 지속 부유 배경 한 번만 축하하기 지속 부유 배경",
+        "class": "bg-option",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "chip-tag",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "사용 형태선택 칩삭제 가능한 칩최대 2개 선택읽기 전용 태그선택 칩",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "chip-tag",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "사용 형태 선택 칩 삭제 가능한 칩 최대 2개 선택 읽기 전용 태그 선택 칩",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "chip-tag",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "사용 형태 선택 칩 삭제 가능한 칩 최대 2개 선택 읽기 전용 태그 선택 칩",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "chip-tag",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "사용 형태선택 칩삭제 가능한 칩최대 2개 선택읽기 전용 태그선택 칩",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "password-field",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "입력 용도새 비밀번호 설정로그인새 비밀번호 설정",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "password-field",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "입력 용도 새 비밀번호 설정 로그인 새 비밀번호 설정",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "password-field",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "입력 용도 새 비밀번호 설정 로그인 새 비밀번호 설정",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "password-field",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "입력 용도새 비밀번호 설정로그인새 비밀번호 설정",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "rating",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "예제 유형별점 입력평균 평점 표시평가 변경 불가별점 입력",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "rating",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "예제 유형별점 입력평균 평점 표시평가 변경 불가별점 입력",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "rating",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "예제 유형 별점 입력 평균 평점 표시 평가 변경 불가 별점 입력",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "rating",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "예제 유형 별점 입력 평균 평점 표시 평가 변경 불가 별점 입력",
+        "class": "expansion-label",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "notification-center",
+    "format": "React",
+    "width": 1024,
+    "fields": [],
+    "overflow": false
+  },
+  {
+    "id": "notification-center",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [],
+    "overflow": false
+  },
+  {
+    "id": "notification-center",
+    "format": "React",
+    "width": 360,
+    "fields": [],
+    "overflow": false
+  },
+  {
+    "id": "notification-center",
+    "format": "HTML",
+    "width": 360,
+    "fields": [],
+    "overflow": false
+  },
+  {
+    "id": "scroll-reveal",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "실행 횟수한 번만재진입마다한 번만",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      },
+      {
+        "label": "진입 비율20%60%20%",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "scroll-reveal",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "실행 횟수한 번만재진입마다한 번만",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      },
+      {
+        "label": "진입 비율20%60%20%",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "scroll-reveal",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "실행 횟수 한 번만 재진입마다 한 번만",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      },
+      {
+        "label": "진입 비율 20% 60% 20%",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "scroll-reveal",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "실행 횟수 한 번만 재진입마다 한 번만",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      },
+      {
+        "label": "진입 비율 20% 60% 20%",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "stagger-animation",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "항목 간격0ms · 동시에80ms160ms80ms",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "stagger-animation",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "항목 간격0ms · 동시에80ms160ms80ms",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "stagger-animation",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "항목 간격 0ms · 동시에 80ms 160ms 80ms",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "stagger-animation",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "항목 간격 0ms · 동시에 80ms 160ms 80ms",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "scroll-snap",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "정착 강도자유 스크롤가까운 위치 정착항목에 정착항목에 정착",
+        "class": "layout-select layout-extra",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "scroll-snap",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "정착 강도자유 스크롤가까운 위치 정착항목에 정착항목에 정착",
+        "class": "layout-select layout-extra",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "scroll-snap",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "정착 강도 자유 스크롤 가까운 위치 정착 항목에 정착 항목에 정착",
+        "class": "layout-select layout-extra",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "scroll-snap",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "정착 강도 자유 스크롤 가까운 위치 정착 항목에 정착 항목에 정착",
+        "class": "layout-select layout-extra",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "parallax-scroll",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "배경 움직임정적약한 시차강한 시차약한 시차",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "parallax-scroll",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "배경 움직임정적약한 시차강한 시차약한 시차",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "parallax-scroll",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "배경 움직임 정적 약한 시차 강한 시차 약한 시차",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "parallax-scroll",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "배경 움직임 정적 약한 시차 강한 시차 약한 시차",
+        "class": "",
+        "display": "flex",
+        "direction": "row",
+        "vertical": false,
+        "gap": 12,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "kanban-board",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "다른 열로할 일진행 중완료할 일",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "다른 열로할 일진행 중완료할 일",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "다른 열로할 일진행 중완료진행 중",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "kanban-board",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "표시할 열할 일진행 중완료할 일",
+        "class": "w2-field w2-mobile-only",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "다른 열로할 일진행 중완료할 일",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "다른 열로할 일진행 중완료할 일",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "kanban-board",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "다른 열로 할 일 진행 중 완료 할 일",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "다른 열로 할 일 진행 중 완료 할 일",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "다른 열로 할 일 진행 중 완료 진행 중",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "kanban-board",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "표시할 열 할 일 진행 중 완료 할 일",
+        "class": "w2-field w2-mobile-only",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "다른 열로 할 일 진행 중 완료 할 일",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      },
+      {
+        "label": "다른 열로 할 일 진행 중 완료 할 일",
+        "class": "w2-task-move-label w2-extra",
+        "display": "grid",
+        "direction": "row",
+        "vertical": true,
+        "gap": 10.5,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "dashboard-layout",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "담당 범위팀 전체내 담당팀 전체",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "dashboard-layout",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "담당 범위팀 전체내 담당팀 전체",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "dashboard-layout",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "담당 범위 팀 전체 내 담당 팀 전체",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "dashboard-layout",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "담당 범위 팀 전체 내 담당 팀 전체",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "charts",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "집계 기간이번 주지난 주이번 주",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "charts",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "집계 기간이번 주지난 주이번 주",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "charts",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "집계 기간 이번 주 지난 주 이번 주",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "charts",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "집계 기간 이번 주 지난 주 이번 주",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "format": "React",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "옵션기본 · 12,000원선물 포장 · 15,000원기본 · 12,000원",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "format": "React",
+    "width": 360,
+    "fields": [
+      {
+        "label": "옵션기본 · 12,000원선물 포장 · 15,000원기본 · 12,000원",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "format": "HTML",
+    "width": 1024,
+    "fields": [
+      {
+        "label": "옵션 기본 · 12,000원 선물 포장 · 15,000원 기본 · 12,000원",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  },
+  {
+    "id": "sticky-bottom-bar",
+    "format": "HTML",
+    "width": 360,
+    "fields": [
+      {
+        "label": "옵션 기본 · 12,000원 선물 포장 · 15,000원 기본 · 12,000원",
+        "class": "w3-field",
+        "display": "flex",
+        "direction": "column",
+        "vertical": true,
+        "gap": 11.796875,
+        "inside": true
+      }
+    ],
+    "overflow": false
+  }
+]

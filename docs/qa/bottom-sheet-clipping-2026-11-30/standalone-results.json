@@ -1,0 +1,305 @@
+{
+  "results": [
+    {
+      "format": "React",
+      "width": 1024,
+      "state": "menu",
+      "dialog": {
+        "x": 232,
+        "y": 199.8125,
+        "width": 560,
+        "height": 360.1875,
+        "right": 792,
+        "bottom": 560
+      },
+      "app": {
+        "x": 232,
+        "y": 160,
+        "width": 560,
+        "height": 400,
+        "right": 792,
+        "bottom": 560
+      },
+      "scrollWidth": 558,
+      "clientWidth": 558,
+      "scrollHeight": 358,
+      "clientHeight": 358
+    },
+    {
+      "format": "React",
+      "width": 1024,
+      "state": "share",
+      "dialog": {
+        "x": 232,
+        "y": 170.625,
+        "width": 560,
+        "height": 389.375,
+        "right": 792,
+        "bottom": 560
+      },
+      "app": {
+        "x": 232,
+        "y": 160,
+        "width": 560,
+        "height": 400,
+        "right": 792,
+        "bottom": 560
+      },
+      "scrollWidth": 558,
+      "clientWidth": 558,
+      "scrollHeight": 387,
+      "clientHeight": 387
+    },
+    {
+      "format": "React",
+      "width": 1024,
+      "state": "rename",
+      "dialog": {
+        "x": 232,
+        "y": 275.3125,
+        "width": 560,
+        "height": 284.6875,
+        "right": 792,
+        "bottom": 560
+      },
+      "app": {
+        "x": 232,
+        "y": 160,
+        "width": 560,
+        "height": 400,
+        "right": 792,
+        "bottom": 560
+      },
+      "scrollWidth": 558,
+      "clientWidth": 558,
+      "scrollHeight": 283,
+      "clientHeight": 283
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "state": "menu",
+      "dialog": {
+        "x": 16,
+        "y": 393.109375,
+        "width": 328,
+        "height": 350.890625,
+        "right": 344,
+        "bottom": 744
+      },
+      "app": {
+        "x": 16,
+        "y": 16,
+        "width": 328,
+        "height": 728,
+        "right": 344,
+        "bottom": 744
+      },
+      "scrollWidth": 326,
+      "clientWidth": 326,
+      "scrollHeight": 349,
+      "clientHeight": 349
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "state": "share",
+      "dialog": {
+        "x": 16,
+        "y": 343.34375,
+        "width": 328,
+        "height": 400.65625,
+        "right": 344,
+        "bottom": 744
+      },
+      "app": {
+        "x": 16,
+        "y": 16,
+        "width": 328,
+        "height": 728,
+        "right": 344,
+        "bottom": 744
+      },
+      "scrollWidth": 326,
+      "clientWidth": 326,
+      "scrollHeight": 399,
+      "clientHeight": 399
+    },
+    {
+      "format": "React",
+      "width": 360,
+      "state": "rename",
+      "dialog": {
+        "x": 16,
+        "y": 468.609375,
+        "width": 328,
+        "height": 275.390625,
+        "right": 344,
+        "bottom": 744
+      },
+      "app": {
+        "x": 16,
+        "y": 16,
+        "width": 328,
+        "height": 728,
+        "right": 344,
+        "bottom": 744
+      },
+      "scrollWidth": 326,
+      "clientWidth": 326,
+      "scrollHeight": 273,
+      "clientHeight": 273
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "state": "menu",
+      "dialog": {
+        "x": 232,
+        "y": 199.8125,
+        "width": 560,
+        "height": 360.1875,
+        "right": 792,
+        "bottom": 560
+      },
+      "app": {
+        "x": 232,
+        "y": 160,
+        "width": 560,
+        "height": 400,
+        "right": 792,
+        "bottom": 560
+      },
+      "scrollWidth": 558,
+      "clientWidth": 558,
+      "scrollHeight": 358,
+      "clientHeight": 358
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "state": "share",
+      "dialog": {
+        "x": 232,
+        "y": 170.625,
+        "width": 560,
+        "height": 389.375,
+        "right": 792,
+        "bottom": 560
+      },
+      "app": {
+        "x": 232,
+        "y": 160,
+        "width": 560,
+        "height": 400,
+        "right": 792,
+        "bottom": 560
+      },
+      "scrollWidth": 558,
+      "clientWidth": 558,
+      "scrollHeight": 387,
+      "clientHeight": 387
+    },
+    {
+      "format": "HTML",
+      "width": 1024,
+      "state": "rename",
+      "dialog": {
+        "x": 232,
+        "y": 275.3125,
+        "width": 560,
+        "height": 284.6875,
+        "right": 792,
+        "bottom": 560
+      },
+      "app": {
+        "x": 232,
+        "y": 160,
+        "width": 560,
+        "height": 400,
+        "right": 792,
+        "bottom": 560
+      },
+      "scrollWidth": 558,
+      "clientWidth": 558,
+      "scrollHeight": 283,
+      "clientHeight": 283
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "state": "menu",
+      "dialog": {
+        "x": 16,
+        "y": 393.109375,
+        "width": 328,
+        "height": 350.890625,
+        "right": 344,
+        "bottom": 744
+      },
+      "app": {
+        "x": 16,
+        "y": 16,
+        "width": 328,
+        "height": 728,
+        "right": 344,
+        "bottom": 744
+      },
+      "scrollWidth": 326,
+      "clientWidth": 326,
+      "scrollHeight": 349,
+      "clientHeight": 349
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "state": "share",
+      "dialog": {
+        "x": 16,
+        "y": 343.34375,
+        "width": 328,
+        "height": 400.65625,
+        "right": 344,
+        "bottom": 744
+      },
+      "app": {
+        "x": 16,
+        "y": 16,
+        "width": 328,
+        "height": 728,
+        "right": 344,
+        "bottom": 744
+      },
+      "scrollWidth": 326,
+      "clientWidth": 326,
+      "scrollHeight": 399,
+      "clientHeight": 399
+    },
+    {
+      "format": "HTML",
+      "width": 360,
+      "state": "rename",
+      "dialog": {
+        "x": 16,
+        "y": 468.609375,
+        "width": 328,
+        "height": 275.390625,
+        "right": 344,
+        "bottom": 744
+      },
+      "app": {
+        "x": 16,
+        "y": 16,
+        "width": 328,
+        "height": 728,
+        "right": 344,
+        "bottom": 744
+      },
+      "scrollWidth": 326,
+      "clientWidth": 326,
+      "scrollHeight": 273,
+      "clientHeight": 273
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "accordion",
+    "format": "React",
+    "width": 1024,
+    "checks": [
+      "single",
+      "multiple",
+      "keyboard"
+    ]
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "React",
+    "width": 1024,
+    "checks": [
+      "rename input/save",
+      "copy failure/retry",
+      "archive/restore",
+      "escape/focus"
+    ]
+  },
+  {
+    "id": "accordion",
+    "format": "React",
+    "width": 360,
+    "checks": [
+      "single",
+      "multiple",
+      "keyboard"
+    ]
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "React",
+    "width": 360,
+    "checks": [
+      "rename input/save",
+      "copy failure/retry",
+      "archive/restore",
+      "escape/focus"
+    ]
+  },
+  {
+    "id": "accordion",
+    "format": "HTML",
+    "width": 1024,
+    "checks": [
+      "single",
+      "multiple",
+      "keyboard"
+    ]
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "HTML",
+    "width": 1024,
+    "checks": [
+      "rename input/save",
+      "copy failure/retry",
+      "archive/restore",
+      "escape/focus"
+    ]
+  },
+  {
+    "id": "accordion",
+    "format": "HTML",
+    "width": 360,
+    "checks": [
+      "single",
+      "multiple",
+      "keyboard"
+    ]
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "HTML",
+    "width": 360,
+    "checks": [
+      "rename input/save",
+      "copy failure/retry",
+      "archive/restore",
+      "escape/focus"
+    ]
+  }
+]

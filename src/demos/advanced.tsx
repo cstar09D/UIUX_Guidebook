@@ -788,6 +788,7 @@ export function EmptyStateScene({ preview = false, time = 1700 }: SceneProps) {
               onClick={() => {
                 setMode(value);
                 setPhase("empty");
+                if (value !== "error") setFail(false);
               }}
             >
               {label}
@@ -823,7 +824,7 @@ export function EmptyStateScene({ preview = false, time = 1700 }: SceneProps) {
           </>
         )}
       </div>
-      {!preview && mode === "error" && (
+      {!preview && mode === "error" && phase !== "data" && (
         <label className="advanced-check">
           <input
             type="checkbox"
@@ -1479,7 +1480,7 @@ export function LoadMoreScene({ preview = false, time = 1700 }: SceneProps) {
       )}
       {!preview && (
         <div className="advanced-load-settings">
-          <label className="advanced-check">
+          <label className="advanced-check" hidden={count >= loadItems.length}>
             <input
               type="checkbox"
               checked={fail}
@@ -1985,11 +1986,17 @@ export function StickyHeaderScene({
             <input
               type="checkbox"
               checked={pinned}
-              onChange={(e) => setPinned(e.target.checked)}
+              onChange={(e) => {
+                setPinned(e.target.checked);
+                if (!e.target.checked) {
+                  setDirectional(false);
+                  setHidden(false);
+                }
+              }}
             />
             헤더 고정
           </label>
-          <label className="advanced-check">
+          <label className="advanced-check" hidden={!pinned}>
             <input
               data-directional
               type="checkbox"

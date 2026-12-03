@@ -1,0 +1,941 @@
+{
+  "rows": [
+    {
+      "id": "bottom-sheet",
+      "width": 1440,
+      "format": "React",
+      "device": "PC",
+      "before": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 944,
+        "height": 500,
+        "docWidth": 944,
+        "docHeight": 500,
+        "sidebar": "block"
+      },
+      "box": {
+        "x": 0,
+        "y": 247.3125,
+        "w": 944,
+        "h": 252.6875,
+        "viewportWidth": 944,
+        "viewportHeight": 500,
+        "display": "grid",
+        "cols": "286.656px 286.672px 286.656px"
+      },
+      "after": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1440,
+      "format": "React",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": "none"
+      },
+      "box": {
+        "x": 0,
+        "y": 403.109375,
+        "w": 360,
+        "h": 356.890625,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1440,
+      "format": "HTML",
+      "device": "PC",
+      "before": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 944,
+        "height": 500,
+        "docWidth": 944,
+        "docHeight": 500,
+        "sidebar": "block"
+      },
+      "box": {
+        "x": 0,
+        "y": 247.3125,
+        "w": 944,
+        "h": 252.6875,
+        "viewportWidth": 944,
+        "viewportHeight": 500,
+        "display": "grid",
+        "cols": "286.656px 286.672px 286.656px"
+      },
+      "after": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1440,
+      "format": "HTML",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": "none"
+      },
+      "box": {
+        "x": 0,
+        "y": 403.109375,
+        "w": 360,
+        "h": 356.890625,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1800,
+      "format": "React",
+      "device": "PC",
+      "before": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 825,
+        "height": 567,
+        "docWidth": 825,
+        "docHeight": 567,
+        "sidebar": "block"
+      },
+      "box": {
+        "x": 0,
+        "y": 314.3125,
+        "w": 825,
+        "h": 252.6875,
+        "viewportWidth": 825,
+        "viewportHeight": 567,
+        "display": "grid",
+        "cols": "247px 247px 247px"
+      },
+      "after": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1800,
+      "format": "React",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 0.7017326732673267,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": "none"
+      },
+      "box": {
+        "x": 0,
+        "y": 403.109375,
+        "w": 360,
+        "h": 356.890625,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 0.7017326732673267,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1800,
+      "format": "HTML",
+      "device": "PC",
+      "before": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 825,
+        "height": 567,
+        "docWidth": 825,
+        "docHeight": 567,
+        "sidebar": "block"
+      },
+      "box": {
+        "x": 0,
+        "y": 314.3125,
+        "w": 825,
+        "h": 252.6875,
+        "viewportWidth": 825,
+        "viewportHeight": 567,
+        "display": "grid",
+        "cols": "247px 247px 247px"
+      },
+      "after": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1800,
+      "format": "HTML",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 0.7017326732673267,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": "none"
+      },
+      "box": {
+        "x": 0,
+        "y": 403.109375,
+        "w": 360,
+        "h": 356.890625,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 0.7017326732673267,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1000,
+      "format": "React",
+      "device": "PC",
+      "before": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 912,
+        "height": 500,
+        "docWidth": 912,
+        "docHeight": 500,
+        "sidebar": "block"
+      },
+      "box": {
+        "x": 0,
+        "y": 247.3125,
+        "w": 912,
+        "h": 252.6875,
+        "viewportWidth": 912,
+        "viewportHeight": 500,
+        "display": "grid",
+        "cols": "276px 276px 276px"
+      },
+      "after": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1000,
+      "format": "React",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": "none"
+      },
+      "box": {
+        "x": 0,
+        "y": 403.109375,
+        "w": 360,
+        "h": 356.890625,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1000,
+      "format": "HTML",
+      "device": "PC",
+      "before": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 912,
+        "height": 500,
+        "docWidth": 912,
+        "docHeight": 500,
+        "sidebar": "block"
+      },
+      "box": {
+        "x": 0,
+        "y": 247.3125,
+        "w": 912,
+        "h": 252.6875,
+        "viewportWidth": 912,
+        "viewportHeight": 500,
+        "display": "grid",
+        "cols": "276px 276px 276px"
+      },
+      "after": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "bottom-sheet",
+      "width": 1000,
+      "format": "HTML",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": "none"
+      },
+      "box": {
+        "x": 0,
+        "y": 403.109375,
+        "w": 360,
+        "h": 356.890625,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1440,
+      "format": "React",
+      "device": "PC",
+      "before": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 944,
+        "height": 500,
+        "docWidth": 944,
+        "docHeight": 500,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 500,
+        "viewportWidth": 944,
+        "viewportHeight": 500,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1440,
+      "format": "React",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 760,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1440,
+      "format": "HTML",
+      "device": "PC",
+      "before": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 944,
+        "height": 500,
+        "docWidth": 944,
+        "docHeight": 500,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 500,
+        "viewportWidth": 944,
+        "viewportHeight": 500,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1440,
+      "format": "HTML",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 760,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 964,
+        "scrollWidth": 964,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1800,
+      "format": "React",
+      "device": "PC",
+      "before": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 825,
+        "height": 567,
+        "docWidth": 825,
+        "docHeight": 567,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 567,
+        "viewportWidth": 825,
+        "viewportHeight": 567,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1800,
+      "format": "React",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 0.7017326732673267,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 760,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 0.7017326732673267,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1800,
+      "format": "HTML",
+      "device": "PC",
+      "before": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 825,
+        "height": 567,
+        "docWidth": 825,
+        "docHeight": 567,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 567,
+        "viewportWidth": 825,
+        "viewportHeight": 567,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1800,
+      "format": "HTML",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 0.7017326732673267,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 760,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 845,
+        "scrollWidth": 845,
+        "clientHeight": 587,
+        "scrollHeight": 587,
+        "scale": 0.7017326732673267,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1000,
+      "format": "React",
+      "device": "PC",
+      "before": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 912,
+        "height": 500,
+        "docWidth": 912,
+        "docHeight": 500,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 500,
+        "viewportWidth": 912,
+        "viewportHeight": 500,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1000,
+      "format": "React",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 760,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1000,
+      "format": "HTML",
+      "device": "PC",
+      "before": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 912,
+        "height": 500,
+        "docWidth": 912,
+        "docHeight": 500,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 500,
+        "viewportWidth": 912,
+        "viewportHeight": 500,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 1,
+        "fit": "viewport"
+      }
+    },
+    {
+      "id": "navigation-drawer",
+      "width": 1000,
+      "format": "HTML",
+      "device": "mobile",
+      "before": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      },
+      "frameBefore": {
+        "width": 360,
+        "height": 760,
+        "docWidth": 360,
+        "docHeight": 760,
+        "sidebar": null
+      },
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 230,
+        "h": 760,
+        "viewportWidth": 360,
+        "viewportHeight": 760,
+        "display": "block",
+        "cols": "none"
+      },
+      "after": {
+        "clientWidth": 932,
+        "scrollWidth": 932,
+        "clientHeight": 520,
+        "scrollHeight": 520,
+        "scale": 0.6188118811881188,
+        "fit": "viewport"
+      }
+    }
+  ],
+  "errors": []
+}

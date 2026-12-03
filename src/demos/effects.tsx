@@ -77,7 +77,7 @@ function useEffectPointer(preview: boolean, time: number) {
       }
     : position;
   const move = (e: PointerEvent<HTMLDivElement>) => {
-    if (preview) return;
+    if (preview || e.pointerType === "touch") return;
     const r = e.currentTarget.getBoundingClientRect();
     setPosition({
       x: Math.max(0, Math.min(100, ((e.clientX - r.left) / r.width) * 100)),
@@ -197,7 +197,7 @@ export function MagneticButtonScene({
           }}
           onClick={() => setSent(true)}
         >
-          프로젝트 살펴보기 <EffectArrow />
+          버튼 눌러보기 <EffectArrow />
         </button>
         {preview && <DemoPointer {...p.point} />}
       </div>
@@ -205,7 +205,7 @@ export function MagneticButtonScene({
         <>
           <p className="fx-status" role="status">
             {sent
-              ? "프로젝트 소개를 선택했어요. 버튼의 클릭 영역도 함께 이동합니다."
+              ? "버튼을 눌렀어요. 포인터를 따라 클릭 영역도 함께 이동합니다."
               : "버튼 중심을 기준으로 최대 28px만 이동해요."}
           </p>
           <PointerHelp sample={p.sample} />
@@ -464,7 +464,8 @@ export function TiltCardScene({ preview = false, time = 1700 }: SceneProps) {
 }
 export function CursorLabelScene({ preview = false, time = 1700 }: SceneProps) {
   const p = useEffectPointer(preview, time),
-    [opened, setOpened] = useState(false);
+    [opened, setOpened] = useState(false),
+    projectId = useId();
   return (
     <EffectFrame
       title="다음 행동을 설명하는 커서 라벨"
@@ -474,14 +475,18 @@ export function CursorLabelScene({ preview = false, time = 1700 }: SceneProps) {
       <div className="fx-surface fx-label-surface" {...p.handlers}>
         <button
           className="fx-label-link"
-          aria-label="해안의 기록 프로젝트 보기"
+          aria-label={
+            opened
+              ? "해안의 기록 프로젝트 소개 닫기"
+              : "해안의 기록 프로젝트 보기"
+          }
+          aria-expanded={opened}
+          aria-controls={projectId}
           onClick={() => setOpened((v) => !v)}
         >
           <Artwork index={0} />
           <span>
-            {opened
-              ? "프로젝트 소개를 열었어요"
-              : "해안의 기록 · 프로젝트 보기"}
+            {opened ? "해안의 기록 · 소개 닫기" : "해안의 기록 · 프로젝트 보기"}
           </span>
         </button>
         <span
@@ -495,6 +500,18 @@ export function CursorLabelScene({ preview = false, time = 1700 }: SceneProps) {
         >
           VIEW <EffectArrow />
         </span>
+        <section
+          id={projectId}
+          className="fx-project-preview"
+          hidden={!opened}
+          aria-label="해안의 기록 프로젝트 소개"
+        >
+          <strong>해안의 기록</strong>
+          <p>
+            바다와 산책로를 담은 여행 사진 프로젝트입니다. 느리게 걷는 해안의
+            풍경을 기록했어요.
+          </p>
+        </section>
         {preview && <DemoPointer {...p.point} />}
       </div>
       {!preview && (
@@ -535,7 +552,7 @@ export function RippleScene({ preview = false, time = 1700 }: SceneProps) {
     >
       <div className="fx-surface fx-ripple-stage">
         <button className="fx-ripple-button" onClick={click}>
-          <span>저장하기</span>
+          <span>물결 효과 보기</span>
           {shown.map((v) => (
             <i
               key={v.id}

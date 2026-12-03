@@ -1,0 +1,1387 @@
+[
+  {
+    "name": "Hero Section",
+    "id": "hero",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Responsive Layout",
+    "id": "responsive",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Card Layout",
+    "id": "card",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Bento Grid",
+    "id": "bento",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Sidebar Layout",
+    "id": "sidebar",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Sticky Header",
+    "id": "sticky",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Split Layout",
+    "id": "split",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Navbar / GNB",
+    "id": "navbar",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Footer",
+    "id": "footer",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Masonry Layout",
+    "id": "masonry",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Grid System (12-column)",
+    "id": "grid12",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Container / Max-width",
+    "id": "container",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Above the Fold",
+    "id": "fold",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Dashboard Layout",
+    "id": "dashboard",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "List-Detail Layout",
+    "id": "listdetail",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Mega Menu",
+    "id": "megamenu",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Table of Contents",
+    "id": "toc",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "F / Z Pattern",
+    "id": "fzpattern",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Zigzag Layout",
+    "id": "zigzag",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Sticky Sidebar",
+    "id": "stickysidebar",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Centered Layout",
+    "id": "centered",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Full-screen Section",
+    "id": "fullscreen",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Horizontal Scroll",
+    "id": "hscroll",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Collapsible Sidebar",
+    "id": "minisidebar",
+    "category": "레이아웃24"
+  },
+  {
+    "name": "Feature Section",
+    "id": "feature",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Pricing Table",
+    "id": "pricing",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Pricing Toggle",
+    "id": "pricetoggle",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Testimonial",
+    "id": "testimonial",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "FAQ Section",
+    "id": "faq",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Logo Cloud",
+    "id": "logocloud",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Stats Section",
+    "id": "stats",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "CTA Section",
+    "id": "ctasection",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Comparison Table",
+    "id": "comparison",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "How It Works",
+    "id": "howitworks",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Newsletter / Waitlist Form",
+    "id": "newsletter",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Contact Section",
+    "id": "contact",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Trust Badges",
+    "id": "trustbadge",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "App Store Badges",
+    "id": "appbadge",
+    "category": "랜딩 섹션14"
+  },
+  {
+    "name": "Tabs",
+    "id": "tabs",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Accordion",
+    "id": "accordion",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Modal / Dialog",
+    "id": "modal",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Drawer",
+    "id": "drawer",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Dropdown",
+    "id": "dropdown",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Tooltip",
+    "id": "tooltip",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Toast / Snackbar",
+    "id": "toast",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Carousel",
+    "id": "carousel",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Skeleton Loading",
+    "id": "skeleton",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Popover",
+    "id": "popover",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Bottom Sheet",
+    "id": "bottomsheet",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Hamburger Menu",
+    "id": "hamburger",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Breadcrumb",
+    "id": "breadcrumb",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Pagination",
+    "id": "pagination",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Badge",
+    "id": "badge",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Chip / Tag",
+    "id": "chip",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Avatar",
+    "id": "avatar",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Toggle Switch",
+    "id": "toggle",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Stepper",
+    "id": "stepper",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Progress Bar",
+    "id": "progress",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Spinner / Loader",
+    "id": "spinner",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Command Palette",
+    "id": "command",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Segmented Control",
+    "id": "segmented",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Data Table",
+    "id": "datatable",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Floating Action Button",
+    "id": "fab",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Empty State",
+    "id": "empty",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Alert / Banner",
+    "id": "banner",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Bottom Navigation",
+    "id": "bottomnav",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Kebab / Meatball Menu",
+    "id": "kebab",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Context Menu",
+    "id": "contextmenu",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Split Button",
+    "id": "splitbutton",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Lightbox",
+    "id": "lightbox",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Timeline",
+    "id": "timeline",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Kanban Board",
+    "id": "kanban",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Tree View",
+    "id": "treeview",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Stat / KPI Card",
+    "id": "statcard",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Coachmark / Product Tour",
+    "id": "coachmark",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Cookie Consent Bar",
+    "id": "cookie",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Back to Top Button",
+    "id": "backtotop",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Code Block + Copy Button",
+    "id": "codeblock",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Chat Bubble",
+    "id": "chatbubble",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Info Button / Toggletip",
+    "id": "infobutton",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Callout / Info Box",
+    "id": "callout",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Confirm Dialog",
+    "id": "confirm",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Action Sheet",
+    "id": "actionsheet",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Share Sheet",
+    "id": "sharesheet",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Notification Center",
+    "id": "notifcenter",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Profile Menu",
+    "id": "profilemenu",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Hover Card",
+    "id": "hovercard",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Promo Popup",
+    "id": "promopopup",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Chat Widget",
+    "id": "chatwidget",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Sticky Bottom Bar",
+    "id": "stickybar",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Top App Bar",
+    "id": "appbar",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Divider",
+    "id": "divider",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Status Indicator",
+    "id": "statusdot",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Countdown Timer",
+    "id": "countdown",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Chart (Bar / Line / Donut)",
+    "id": "chart",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Progress Ring",
+    "id": "progressring",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Video Player",
+    "id": "videoplayer",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Product Card",
+    "id": "productcard",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Image Gallery",
+    "id": "imggallery",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Comment Thread",
+    "id": "comment",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Filter & Sort",
+    "id": "filterbar",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Calendar View",
+    "id": "calendarview",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Show More / Read More",
+    "id": "readmore",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Icon Button",
+    "id": "iconbutton",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "404 / Error Page",
+    "id": "errorpage",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Onboarding Screens",
+    "id": "onboarding",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Before / After Slider",
+    "id": "beforeafter",
+    "category": "컴포넌트69"
+  },
+  {
+    "name": "Input / Text Field",
+    "id": "textfield",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Floating Label",
+    "id": "floating",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Checkbox",
+    "id": "checkbox",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Radio Button",
+    "id": "radio",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Autocomplete / Combobox",
+    "id": "combobox",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Range Slider",
+    "id": "slider",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Search Bar",
+    "id": "search",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Validation / Error State",
+    "id": "validation",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Disabled State",
+    "id": "disabled",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Focus State / Focus Ring",
+    "id": "focus",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Date Picker",
+    "id": "datepicker",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "File Upload / Dropzone",
+    "id": "dropzone",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Select",
+    "id": "select",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Textarea",
+    "id": "textarea",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Password Field",
+    "id": "password",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "OTP / PIN Input",
+    "id": "otp",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Tag Input / Multi-select",
+    "id": "taginput",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Number Stepper",
+    "id": "numberstepper",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Date Range Picker",
+    "id": "daterange",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Time Picker",
+    "id": "timepicker",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Input Mask",
+    "id": "inputmask",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Character Counter",
+    "id": "charcount",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Helper Text",
+    "id": "helpertext",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Required Indicator",
+    "id": "required",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Rich Text Editor",
+    "id": "richtext",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Social Login Button",
+    "id": "sociallogin",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Rating",
+    "id": "rating",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Agree to All",
+    "id": "agreeall",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Color Picker",
+    "id": "colorpicker",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Image Upload Preview",
+    "id": "imgupload",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Autosave Indicator",
+    "id": "autosave",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Inline Edit",
+    "id": "inlineedit",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Address Search",
+    "id": "address",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Login / Sign-up Form",
+    "id": "authform",
+    "category": "입력·폼34"
+  },
+  {
+    "name": "Hover Effect",
+    "id": "hover",
+    "category": "효과27"
+  },
+  {
+    "name": "Scroll Reveal",
+    "id": "reveal",
+    "category": "효과27"
+  },
+  {
+    "name": "Stagger Animation",
+    "id": "stagger",
+    "category": "효과27"
+  },
+  {
+    "name": "Smooth Transition",
+    "id": "smooth",
+    "category": "효과27"
+  },
+  {
+    "name": "Glassmorphism",
+    "id": "glass",
+    "category": "효과27"
+  },
+  {
+    "name": "Parallax Scrolling",
+    "id": "parallax",
+    "category": "효과27"
+  },
+  {
+    "name": "Scroll Snap",
+    "id": "snap",
+    "category": "효과27"
+  },
+  {
+    "name": "Micro-interaction",
+    "id": "micro",
+    "category": "효과27"
+  },
+  {
+    "name": "Fade In / Out",
+    "id": "fade",
+    "category": "효과27"
+  },
+  {
+    "name": "Ripple Effect",
+    "id": "ripple",
+    "category": "효과27"
+  },
+  {
+    "name": "Marquee / Logo Slider",
+    "id": "marquee",
+    "category": "효과27"
+  },
+  {
+    "name": "Typewriter Effect",
+    "id": "typewriter",
+    "category": "효과27"
+  },
+  {
+    "name": "Count-up / Number Ticker",
+    "id": "countup",
+    "category": "효과27"
+  },
+  {
+    "name": "Infinite Scroll",
+    "id": "infinite",
+    "category": "효과27"
+  },
+  {
+    "name": "Easing",
+    "id": "easing",
+    "category": "효과27"
+  },
+  {
+    "name": "Animated Gradient",
+    "id": "gradanim",
+    "category": "효과27"
+  },
+  {
+    "name": "Spotlight / Cursor Glow",
+    "id": "spotlight",
+    "category": "효과27"
+  },
+  {
+    "name": "Drag & Drop Reorder",
+    "id": "dragdrop",
+    "category": "효과27"
+  },
+  {
+    "name": "Swipe Action",
+    "id": "swipe",
+    "category": "효과27"
+  },
+  {
+    "name": "Pull to Refresh",
+    "id": "pullrefresh",
+    "category": "효과27"
+  },
+  {
+    "name": "Shake Animation",
+    "id": "shake",
+    "category": "효과27"
+  },
+  {
+    "name": "Lazy Loading",
+    "id": "lazyload",
+    "category": "효과27"
+  },
+  {
+    "name": "Optimistic UI",
+    "id": "optimistic",
+    "category": "효과27"
+  },
+  {
+    "name": "Hide-on-Scroll Header",
+    "id": "hideonscroll",
+    "category": "효과27"
+  },
+  {
+    "name": "Image Zoom",
+    "id": "imagezoom",
+    "category": "효과27"
+  },
+  {
+    "name": "Smooth Scroll",
+    "id": "smoothscroll",
+    "category": "효과27"
+  },
+  {
+    "name": "Ping / Pulse Dot",
+    "id": "ping",
+    "category": "효과27"
+  },
+  {
+    "name": "Neumorphism",
+    "id": "neumorphism",
+    "category": "스타일47"
+  },
+  {
+    "name": "Claymorphism",
+    "id": "claymorphism",
+    "category": "스타일47"
+  },
+  {
+    "name": "Flat Design",
+    "id": "flat",
+    "category": "스타일47"
+  },
+  {
+    "name": "Minimalism",
+    "id": "minimal",
+    "category": "스타일47"
+  },
+  {
+    "name": "Neo-brutalism",
+    "id": "brutalism",
+    "category": "스타일47"
+  },
+  {
+    "name": "Gradient",
+    "id": "gradient",
+    "category": "스타일47"
+  },
+  {
+    "name": "Mesh / Aurora Gradient",
+    "id": "aurora",
+    "category": "스타일47"
+  },
+  {
+    "name": "Dark Mode",
+    "id": "darkmode",
+    "category": "스타일47"
+  },
+  {
+    "name": "Glow / Neon",
+    "id": "neon",
+    "category": "스타일47"
+  },
+  {
+    "name": "Drop Shadow / Elevation",
+    "id": "shadow",
+    "category": "스타일47"
+  },
+  {
+    "name": "Border Radius",
+    "id": "radius",
+    "category": "스타일47"
+  },
+  {
+    "name": "Button Variants",
+    "id": "buttons",
+    "category": "스타일47"
+  },
+  {
+    "name": "Color Palette",
+    "id": "palette",
+    "category": "스타일47"
+  },
+  {
+    "name": "Liquid Glass",
+    "id": "liquidglass",
+    "category": "스타일47"
+  },
+  {
+    "name": "Grain / Noise Texture",
+    "id": "grain",
+    "category": "스타일47"
+  },
+  {
+    "name": "Y2K / Chrome",
+    "id": "y2k",
+    "category": "스타일47"
+  },
+  {
+    "name": "Frutiger Aero",
+    "id": "aero",
+    "category": "스타일47"
+  },
+  {
+    "name": "Synthwave / Retro Grid",
+    "id": "synthwave",
+    "category": "스타일47"
+  },
+  {
+    "name": "Cyberpunk",
+    "id": "cyberpunk",
+    "category": "스타일47"
+  },
+  {
+    "name": "Holographic / Iridescent",
+    "id": "holo",
+    "category": "스타일47"
+  },
+  {
+    "name": "Duotone",
+    "id": "duotone",
+    "category": "스타일47"
+  },
+  {
+    "name": "Halftone / Risograph",
+    "id": "halftone",
+    "category": "스타일47"
+  },
+  {
+    "name": "Pixel Art / 8-bit",
+    "id": "pixel",
+    "category": "스타일47"
+  },
+  {
+    "name": "Dithering",
+    "id": "dither",
+    "category": "스타일47"
+  },
+  {
+    "name": "ASCII / Terminal",
+    "id": "ascii",
+    "category": "스타일47"
+  },
+  {
+    "name": "Bauhaus / Geometric",
+    "id": "bauhaus",
+    "category": "스타일47"
+  },
+  {
+    "name": "Swiss Style",
+    "id": "swiss",
+    "category": "스타일47"
+  },
+  {
+    "name": "Memphis Design",
+    "id": "memphis",
+    "category": "스타일47"
+  },
+  {
+    "name": "Hand-drawn / Doodle",
+    "id": "handdrawn",
+    "category": "스타일47"
+  },
+  {
+    "name": "Torn Paper / Collage",
+    "id": "collage",
+    "category": "스타일47"
+  },
+  {
+    "name": "Isometric",
+    "id": "isometric",
+    "category": "스타일47"
+  },
+  {
+    "name": "Skeuomorphism",
+    "id": "skeuo",
+    "category": "스타일47"
+  },
+  {
+    "name": "Editorial / Magazine",
+    "id": "editorial",
+    "category": "스타일47"
+  },
+  {
+    "name": "Oversized Typography",
+    "id": "bigtype",
+    "category": "스타일47"
+  },
+  {
+    "name": "Inflated / Puffy 3D",
+    "id": "inflated",
+    "category": "스타일47"
+  },
+  {
+    "name": "Wireframe / Blueprint",
+    "id": "blueprint",
+    "category": "스타일47"
+  },
+  {
+    "name": "Dot / Grid Pattern",
+    "id": "pattern",
+    "category": "스타일47"
+  },
+  {
+    "name": "Progressive Blur",
+    "id": "progblur",
+    "category": "스타일47"
+  },
+  {
+    "name": "Light Rays / God Rays",
+    "id": "lightrays",
+    "category": "스타일47"
+  },
+  {
+    "name": "Sticker Style",
+    "id": "sticker",
+    "category": "스타일47"
+  },
+  {
+    "name": "Material Design",
+    "id": "material",
+    "category": "스타일47"
+  },
+  {
+    "name": "iOS Style",
+    "id": "cupertino",
+    "category": "스타일47"
+  },
+  {
+    "name": "Icon Style",
+    "id": "iconstyle",
+    "category": "스타일47"
+  },
+  {
+    "name": "Toss-like Clean UI",
+    "id": "tossstyle",
+    "category": "스타일47"
+  },
+  {
+    "name": "Section Divider (Wave / Slant)",
+    "id": "sectiondivider",
+    "category": "스타일47"
+  },
+  {
+    "name": "Text Highlight",
+    "id": "texthighlight",
+    "category": "스타일47"
+  },
+  {
+    "name": "Card Style",
+    "id": "cardstyle",
+    "category": "스타일47"
+  },
+  {
+    "name": "Kinetic Typography",
+    "id": "kinetic",
+    "category": "모션27"
+  },
+  {
+    "name": "Text Scramble / Decode",
+    "id": "scramble",
+    "category": "모션27"
+  },
+  {
+    "name": "Word Rotate",
+    "id": "wordrotate",
+    "category": "모션27"
+  },
+  {
+    "name": "Text Reveal / Mask Reveal",
+    "id": "textreveal",
+    "category": "모션27"
+  },
+  {
+    "name": "Shiny Text / Shimmer",
+    "id": "shinytext",
+    "category": "모션27"
+  },
+  {
+    "name": "Blur Fade / Blur-in",
+    "id": "blurfade",
+    "category": "모션27"
+  },
+  {
+    "name": "Shape Morphing / Blob",
+    "id": "morph",
+    "category": "모션27"
+  },
+  {
+    "name": "Gooey / Metaball",
+    "id": "gooey",
+    "category": "모션27"
+  },
+  {
+    "name": "Particles / Confetti",
+    "id": "confetti",
+    "category": "모션27"
+  },
+  {
+    "name": "Meteors / Shooting Stars",
+    "id": "meteors",
+    "category": "모션27"
+  },
+  {
+    "name": "Border Beam",
+    "id": "borderbeam",
+    "category": "모션27"
+  },
+  {
+    "name": "Animated Beam",
+    "id": "beam",
+    "category": "모션27"
+  },
+  {
+    "name": "Orbiting Circles",
+    "id": "orbit",
+    "category": "모션27"
+  },
+  {
+    "name": "3D Tilt Card",
+    "id": "tilt",
+    "category": "모션27"
+  },
+  {
+    "name": "Card Flip",
+    "id": "flip",
+    "category": "모션27"
+  },
+  {
+    "name": "Magnetic Button",
+    "id": "magnetic",
+    "category": "모션27"
+  },
+  {
+    "name": "Glitch Effect",
+    "id": "glitch",
+    "category": "모션27"
+  },
+  {
+    "name": "Dispersion / Pixel Dissolve",
+    "id": "dispersion",
+    "category": "모션27"
+  },
+  {
+    "name": "Scroll Progress",
+    "id": "scrollprogress",
+    "category": "모션27"
+  },
+  {
+    "name": "Scrollytelling / Sticky Scroll",
+    "id": "scrollytelling",
+    "category": "모션27"
+  },
+  {
+    "name": "Dock Magnification",
+    "id": "dock",
+    "category": "모션27"
+  },
+  {
+    "name": "Line Drawing (SVG Path)",
+    "id": "linedraw",
+    "category": "모션27"
+  },
+  {
+    "name": "Ken Burns Effect",
+    "id": "kenburns",
+    "category": "모션27"
+  },
+  {
+    "name": "Squash & Stretch",
+    "id": "squash",
+    "category": "모션27"
+  },
+  {
+    "name": "Page / View Transition",
+    "id": "viewtransition",
+    "category": "모션27"
+  },
+  {
+    "name": "Liquid Fill / Wave",
+    "id": "liquidfill",
+    "category": "모션27"
+  },
+  {
+    "name": "Lottie Animation",
+    "id": "lottie",
+    "category": "모션27"
+  },
+  {
+    "name": "Padding / Margin / Gap",
+    "id": "spacing",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Whitespace",
+    "id": "whitespace",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Typography",
+    "id": "typography",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Line Height / Letter Spacing",
+    "id": "lineheight",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Visual Hierarchy",
+    "id": "hierarchy",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Contrast",
+    "id": "contrast",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Alignment",
+    "id": "alignment",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "CTA (Call to Action)",
+    "id": "cta",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Viewport (vh / vw)",
+    "id": "viewport",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Breakpoint",
+    "id": "breakpoint",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Flexbox / CSS Grid",
+    "id": "flexgrid",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Z-index / Layer",
+    "id": "zindex",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Aspect Ratio",
+    "id": "ratio",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Favicon",
+    "id": "favicon",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "OG Image (Open Graph)",
+    "id": "og",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Design System / Tokens",
+    "id": "designsystem",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Spacing Scale (8pt Grid)",
+    "id": "spacingscale",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "UI States",
+    "id": "uistates",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Truncate / Line Clamp",
+    "id": "truncate",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Touch Target Size",
+    "id": "touchtarget",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Safe Area",
+    "id": "safearea",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Accessibility (a11y)",
+    "id": "a11y",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Wireframe → Mockup → Prototype",
+    "id": "wireframe",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Microcopy",
+    "id": "microcopy",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Overlay / Backdrop",
+    "id": "overlay",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Position (fixed / sticky / absolute)",
+    "id": "position",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Overflow",
+    "id": "overflow",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Units (px / rem / % / vh)",
+    "id": "units",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Semantic Colors",
+    "id": "semantic",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Font Weight",
+    "id": "fontweight",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Size Variants (sm / md / lg)",
+    "id": "sizes",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Mobile First",
+    "id": "mobilefirst",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Color Code (HEX / RGB)",
+    "id": "colorcode",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Layout Shift",
+    "id": "layoutshift",
+    "category": "디자인 기본35"
+  },
+  {
+    "name": "Word Break (keep-all)",
+    "id": "wordbreak",
+    "category": "디자인 기본35"
+  }
+]

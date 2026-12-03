@@ -888,7 +888,6 @@ export default function ContentEditor({
                 key={document.id}
                 id={document.demoId}
                 simulation={document.customSimulation}
-                examples={document.guide.examples}
               />
             </section>
             <SimulationStatesEditor

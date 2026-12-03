@@ -1,0 +1,12 @@
+[
+  {
+    "device": "PC",
+    "result": "PASS",
+    "warningOptionHidden": true
+  },
+  {
+    "device": "모바일",
+    "result": "PASS",
+    "warningOptionHidden": true
+  }
+]

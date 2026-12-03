@@ -1,0 +1,1924 @@
+{
+  "date": "2026-11-30",
+  "status": "specification; implementation not completed",
+  "baselineRegistered": 137,
+  "practicalRemaining": 20,
+  "practicalTarget": 173,
+  "learningRemaining": 83,
+  "learningTarget": 256,
+  "conditionalAdditional": 2,
+  "fullPlannedTarget": 258,
+  "countNote": "277개 원문 항목은 기존 통합 관계를 포함한다. 258개 독립 항목 계획과 원문 277개 항목 대응 완성은 다른 수치다.",
+  "stages": [
+    {
+      "stage": 9,
+      "name": "레이아웃·간격 기초",
+      "ids": [
+        "spacing",
+        "whitespace",
+        "alignment",
+        "grid-system",
+        "container-width",
+        "spacing-scale",
+        "flex-grid",
+        "positioning",
+        "overflow"
+      ],
+      "count": 9,
+      "totalAfter": 182
+    },
+    {
+      "stage": 10,
+      "name": "글과 정보의 위계",
+      "ids": [
+        "typography",
+        "type-spacing",
+        "font-weight",
+        "visual-hierarchy",
+        "text-truncation",
+        "word-break",
+        "oversized-type",
+        "text-highlight",
+        "editorial"
+      ],
+      "count": 9,
+      "totalAfter": 191
+    },
+    {
+      "stage": 11,
+      "name": "기기·폭·입력 범위",
+      "ids": [
+        "viewport-units",
+        "breakpoints",
+        "aspect-ratio",
+        "css-units",
+        "size-variants",
+        "mobile-first",
+        "target-size",
+        "safe-area"
+      ],
+      "count": 8,
+      "totalAfter": 199
+    },
+    {
+      "stage": 12,
+      "name": "색·명도·접근성",
+      "ids": [
+        "contrast",
+        "color-formats",
+        "semantic-colors",
+        "color-palette",
+        "gradient",
+        "dark-mode",
+        "accessibility"
+      ],
+      "count": 7,
+      "totalAfter": 206
+    },
+    {
+      "stage": 13,
+      "name": "읽기 흐름·신뢰·레이어",
+      "ids": [
+        "above-the-fold",
+        "reading-patterns",
+        "zigzag-layout",
+        "call-to-action",
+        "trust-signals",
+        "divider",
+        "section-divider",
+        "stacking",
+        "overlay-backdrop"
+      ],
+      "count": 9,
+      "totalAfter": 215
+    },
+    {
+      "stage": 14,
+      "name": "설계 체계·상태·피드백",
+      "ids": [
+        "design-tokens",
+        "ui-states",
+        "design-deliverables",
+        "blueprint",
+        "microcopy",
+        "micro-interaction",
+        "layout-shift"
+      ],
+      "count": 7,
+      "totalAfter": 222
+    },
+    {
+      "stage": 15,
+      "name": "브라우저·공유·아이콘 자산",
+      "ids": [
+        "favicon",
+        "open-graph",
+        "icon-style"
+      ],
+      "count": 3,
+      "totalAfter": 225
+    },
+    {
+      "stage": 16,
+      "name": "재질·깊이·표면",
+      "ids": [
+        "glassmorphism",
+        "liquid-glass",
+        "neumorphism",
+        "claymorphism",
+        "skeuomorphism",
+        "elevation",
+        "border-radius",
+        "progressive-blur"
+      ],
+      "count": 8,
+      "totalAfter": 233
+    },
+    {
+      "stage": 17,
+      "name": "그래픽 구성 스타일",
+      "ids": [
+        "flat-design",
+        "minimalism",
+        "neo-brutalism",
+        "bauhaus",
+        "swiss-style",
+        "memphis",
+        "hand-drawn",
+        "sticker-style"
+      ],
+      "count": 8,
+      "totalAfter": 241
+    },
+    {
+      "stage": 18,
+      "name": "레트로·색 표현 스타일",
+      "ids": [
+        "y2k-chrome",
+        "frutiger-aero",
+        "synthwave",
+        "cyberpunk",
+        "iridescence",
+        "duotone",
+        "pixel-art",
+        "dithering"
+      ],
+      "count": 8,
+      "totalAfter": 249
+    },
+    {
+      "stage": 19,
+      "name": "특수 표현·플랫폼 관례",
+      "ids": [
+        "terminal-style",
+        "collage",
+        "isometric",
+        "puffy-3d",
+        "glow-neon",
+        "material-design",
+        "ios-guidelines"
+      ],
+      "count": 7,
+      "totalAfter": 256
+    },
+    {
+      "stage": 20,
+      "name": "배포 배지·명료한 금융 UI",
+      "count": 2,
+      "ids": [
+        "app-store-badges",
+        "clean-financial-ui"
+      ],
+      "totalAfter": 258
+    }
+  ],
+  "items": [
+    {
+      "id": "spacing",
+      "name": "Padding / Margin / Gap",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#spacing",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 카드에서 내부 padding·바깥 margin·형제 gap 영역을 다른 가이드 색으로 표시한다.",
+      "controls": "세 속성을 각각 0/8/16/24px로 조절. 가이드와 계산값 표시를 켜고 끈다.",
+      "deviceAndAcceptance": "모바일에서 합산 너비가 넘치지 않음. margin과 gap을 같은 개념으로 설명하지 않음.",
+      "relatedIds": [
+        "card",
+        "responsive-layout"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "whitespace",
+      "name": "Whitespace",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#whitespace",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 설정 묶음에서 정보 사이의 빈 공간으로 그룹과 우선순위를 표현한다.",
+      "controls": "촘촘함/적정 여백/과한 여백 비교. 모든 텍스트와 기능 수는 같다.",
+      "deviceAndAcceptance": "모바일에서 불필요한 세로 낭비도 비교. 흰색 배경만을 여백으로 설명하지 않음.",
+      "relatedIds": [
+        "list",
+        "card"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "alignment",
+      "name": "Alignment",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#alignment",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 설정 행의 라벨·입력·버튼을 어긋남/정렬됨으로 비교한다.",
+      "controls": "중앙/기준선/아래 정렬과 긴 라벨 예시를 선택한다.",
+      "deviceAndAcceptance": "모바일 줄바꿈 후에도 조작 요소의 기준선과 간격 유지. 지금 사이트의 차트 Select 사례와 연결.",
+      "relatedIds": [
+        "charts",
+        "text-field"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "grid-system",
+      "name": "Grid System (12-column)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#grid12",
+      "sourceCategory": "레이아웃",
+      "screen": "같은 기사 카드 3개 뒤에 12열 가이드를 겹쳐 열·거터·바깥 여백을 구별한다.",
+      "controls": "12/6/4열 가이드와 카드 span 4/6/12를 비교하고 가이드 표시만 전환한다.",
+      "deviceAndAcceptance": "모바일은 4열 가이드·카드 한 열. 콘텐츠 순서·총폭 보존, 열+거터가 컨테이너를 넘지 않는지 확인.",
+      "relatedIds": [
+        "responsive-layout",
+        "bento-grid"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "레이아웃과 모션",
+      "presentation": "concept-comparison",
+      "newCategory": false
+    },
+    {
+      "id": "container-width",
+      "name": "Container / Max-width",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#container",
+      "sourceCategory": "레이아웃",
+      "screen": "같은 긴 본문과 사진을 전체 폭/제한된 중앙 컨테이너에 배치한다.",
+      "controls": "max-width 640/960/1200px, 좌우 여백 16/24/32px를 조절하고 읽는 줄 길이를 비교한다.",
+      "deviceAndAcceptance": "PC 창이 넓어져도 본문 최대폭을 유지, 모바일에서는 화면-여백으로 축소. 실제 폭과 CSS값을 함께 표시.",
+      "relatedIds": [
+        "hero-section",
+        "responsive-layout"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "레이아웃과 모션",
+      "presentation": "concept-comparison",
+      "newCategory": false
+    },
+    {
+      "id": "spacing-scale",
+      "name": "Spacing Scale (8pt Grid)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#spacingscale",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 화면의 간격을 임의 값/일관된 4·8 기반 스케일로 비교한다.",
+      "controls": "4/8 기반 스케일과 밀도 프리셋. 각 간격에 사용한 토큰을 표시한다.",
+      "deviceAndAcceptance": "모바일에서도 일관성을 유지하되 모든 치수를 8의 배수로 강제하지 않는다.",
+      "relatedIds": [
+        "spacing",
+        "design-tokens"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "flex-grid",
+      "name": "Flexbox / CSS Grid",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#flexgrid",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 카드로 일차원 정렬과 이차원 격자의 차이를 보여준다.",
+      "controls": "flex 행/열과 grid 열 수·정렬을 비교하고 자식 순서를 표시한다.",
+      "deviceAndAcceptance": "모바일 1열로 변경돼도 정보 순서 보존. CSS 코드와 실제 레이아웃 일치.",
+      "relatedIds": [
+        "responsive-layout",
+        "bento-grid"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "positioning",
+      "name": "Position (fixed / sticky / absolute)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#position",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 내부 문서의 배지·상단 제목·하단 버튼으로 absolute/sticky/fixed 차이를 보여준다.",
+      "controls": "내부 스크롤과 위치 방식 변경, 기준이 되는 부모를 표시한다.",
+      "deviceAndAcceptance": "모바일에서 안전 영역과 겹침 확인. fixed가 iframe 바깥 브라우저에도 고정된다고 설명하지 않음.",
+      "relatedIds": [
+        "sticky-header",
+        "sticky-bottom-bar"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "overflow",
+      "name": "Overflow",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#overflow",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 긴 텍스트·표·팝업의 넘침을 visible/hidden/auto로 비교한다.",
+      "controls": "overflow 방식과 콘텐츠 길이 전환. 팝업이 잘리는 경우에는 이동/포털 대안을 설명한다.",
+      "deviceAndAcceptance": "모바일 가로 넘침·내부 스크롤을 확인. 무조건 hidden으로 문제를 감추는 해결책을 제시하지 않음.",
+      "relatedIds": [
+        "data-table",
+        "popover"
+      ],
+      "status": "planned",
+      "stage": 9,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "typography",
+      "name": "Typography",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#typography",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 제목·리드·본문·캡션에 크기·굵기·서체 역할을 적용한다.",
+      "controls": "역할별 프리셋과 기본 크기 조절. 로컬 시스템 폰트 우선, 외부 폰트 의존 없음.",
+      "deviceAndAcceptance": "모바일 줄 길이·한글 혼합·숫자 정렬 확인. 글자 크기를 줄여 넘침만 감추지 않음.",
+      "relatedIds": [
+        "text-field",
+        "card"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "type-spacing",
+      "name": "Line Height / Letter Spacing",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#lineheight",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 한국어 문단에서 행간과 자간을 분리해 보여준다.",
+      "controls": "line-height 1.2/1.6/1.9와 letter-spacing -0.02/0/0.04em을 조절한다.",
+      "deviceAndAcceptance": "모바일 줄바꿈과 영문·숫자 혼합 확인. 폰트 크기와 행간을 한 값으로 묶지 않음.",
+      "relatedIds": [
+        "typography",
+        "word-break"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "font-weight",
+      "name": "Font Weight",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fontweight",
+      "sourceCategory": "디자인 기본",
+      "screen": "동일 제목·본문의 400/500/600/700 굵기를 비교한다.",
+      "controls": "굵기 선택과 시스템 폰트 대체를 확인한다.",
+      "deviceAndAcceptance": "모바일 작은 글자와 한글·숫자 혼합 확인. 폰트에 없는 굵기가 합성될 수 있음을 설명.",
+      "relatedIds": [
+        "typography",
+        "visual-hierarchy"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "visual-hierarchy",
+      "name": "Visual Hierarchy",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#hierarchy",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 정보 5개를 동일 비중/명확한 제목·보조·행동 계층으로 비교한다.",
+      "controls": "제목 크기·강조·순서를 프리셋으로 전환한다. 정보 자체를 삭제하지 않는다.",
+      "deviceAndAcceptance": "모바일에서도 제목→설명→행동 순서가 읽힘. 색만으로 중요도를 구분하지 않음.",
+      "relatedIds": [
+        "bento-grid",
+        "cta-section"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "text-truncation",
+      "name": "Truncate / Line Clamp",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#truncate",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 긴 제목/문단의 한 줄 말줄임과 여러 줄 제한을 보여준다.",
+      "controls": "한 줄/2줄/3줄·전체 펼치기 비교. 원문은 항상 제공한다.",
+      "deviceAndAcceptance": "모바일에서 긴 한글·URL도 확인. 숨긴 중요 정보의 대체 접근과 펼침 상태를 검증.",
+      "relatedIds": [
+        "card",
+        "tooltip"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "word-break",
+      "name": "Word Break (keep-all)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#wordbreak",
+      "sourceCategory": "디자인 기본",
+      "screen": "동일 한국어 문장·영문·긴 URL의 줄바꿈 규칙을 비교한다.",
+      "controls": "normal/keep-all/overflow-wrap:anywhere와 컨테이너 폭 조절.",
+      "deviceAndAcceptance": "모바일의 좁은 폭에서 가로 넘침 없이 의미 단위를 확인. keep-all만으로 모든 긴 문자열을 해결한다고 하지 않음.",
+      "relatedIds": [
+        "typography",
+        "text-truncation"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "oversized-type",
+      "name": "Oversized Typography",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#bigtype",
+      "sourceCategory": "스타일",
+      "screen": "동일 히어로 문구에서 제목의 크기가 만드는 위계를 비교한다.",
+      "controls": "제목 32/56/80px 프리셋과 긴 제목 테스트. 보조 설명·버튼 크기는 별도 유지한다.",
+      "deviceAndAcceptance": "모바일은 clamp로 범위를 낮추고 한글 줄바꿈 유지. 큰 제목 때문에 주 행동이 항상 사라지지 않음.",
+      "relatedIds": [
+        "hero-section",
+        "typography"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "text-highlight",
+      "name": "Text Highlight",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#texthighlight",
+      "sourceCategory": "스타일",
+      "screen": "같은 문장의 핵심 단어에 배경색·밑줄·마커 강조를 적용한다.",
+      "controls": "강조 없음/배경/밑줄/마커 비교. 선택 영역·링크와 혼동하지 않게 한다.",
+      "deviceAndAcceptance": "모바일 줄바꿈 때 강조 장식이 각 줄을 따르고 글자를 가리지 않음.",
+      "relatedIds": [
+        "typography",
+        "color-palette"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "editorial",
+      "name": "Editorial / Magazine",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#editorial",
+      "sourceCategory": "스타일",
+      "screen": "같은 긴 기사를 제목·리드·인용·다단 편집으로 구성한다.",
+      "controls": "일반 기사/잡지형 편집 비교. 내용과 문단 순서는 동일하게 유지한다.",
+      "deviceAndAcceptance": "모바일 단일 열과 자연스러운 읽기 순서. 다단 텍스트가 좌우 왕복 읽기를 요구하지 않음.",
+      "relatedIds": [
+        "typography",
+        "container-width"
+      ],
+      "status": "planned",
+      "stage": 10,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "viewport-units",
+      "name": "Viewport (vh / vw)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#viewport",
+      "sourceCategory": "디자인 기본",
+      "screen": "예제 내부 가로·세로 영역에서 vw/vh/dvh의 기준을 시각화한다.",
+      "controls": "예제 viewport 크기·vh/dvh 프리셋과 계산값을 표시한다.",
+      "deviceAndAcceptance": "모바일 주소창 모의/실제 기기 차이를 설명. 브라우저 전체 크기를 바꿨다고 주장하지 않음.",
+      "relatedIds": [
+        "responsive-layout",
+        "safe-area"
+      ],
+      "status": "planned",
+      "stage": 11,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "breakpoints",
+      "name": "Breakpoint",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#breakpoint",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 탐색·카드 목록이 기준 폭을 통과할 때 배치가 바뀌는 모습을 보여준다.",
+      "controls": "예제 폭 360/768/1024와 분기점 640/800px 비교.",
+      "deviceAndAcceptance": "실제 내부 폭을 조절하고 외부 모달 폭과 분리. 특정 px가 모든 기기의 경계라고 설명하지 않음.",
+      "relatedIds": [
+        "responsive-layout",
+        "navigation-bar"
+      ],
+      "status": "planned",
+      "stage": 11,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "aspect-ratio",
+      "name": "Aspect Ratio",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#ratio",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 이미지를 1:1/4:3/16:9 프레임에 배치해 원본·크롭을 구별한다.",
+      "controls": "비율·contain/cover를 선택하고 잘린 영역 가이드 표시.",
+      "deviceAndAcceptance": "모바일에서도 원본 비율을 왜곡하지 않음. 레터박스와 크롭을 다른 동작으로 설명.",
+      "relatedIds": [
+        "image-gallery",
+        "video-player"
+      ],
+      "status": "planned",
+      "stage": 11,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "css-units",
+      "name": "Units (px / rem / % / vh)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#units",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 부모 상자와 글자에 px/rem/%/vh를 적용해 기준 차이를 보여준다.",
+      "controls": "부모 폭·기본 폰트 크기·단위를 조절하고 계산된 픽셀을 표시한다.",
+      "deviceAndAcceptance": "모바일에서도 같은 단위 정의 유지. 예제 내부 기준과 브라우저 확대를 혼동하지 않음.",
+      "relatedIds": [
+        "responsive-layout",
+        "typography"
+      ],
+      "status": "planned",
+      "stage": 11,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "size-variants",
+      "name": "Size Variants (sm / md / lg)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sizes",
+      "sourceCategory": "디자인 기본",
+      "screen": "동일 버튼·입력·아이콘의 sm/md/lg 체계를 비교한다.",
+      "controls": "크기별 높이·padding·글자·아이콘 토큰을 같이 표시한다.",
+      "deviceAndAcceptance": "모바일은 터치 영역을 별도로 유지. 작은 변형을 읽을 수 없게 축소하지 않음.",
+      "relatedIds": [
+        "button",
+        "text-field",
+        "icon-button"
+      ],
+      "status": "planned",
+      "stage": 11,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "mobile-first",
+      "name": "Mobile First",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#mobilefirst",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 탐색·카드 화면을 기본 단일 열에서 넓은 화면으로 확장한다.",
+      "controls": "360→768→1024 폭과 기본/확장 CSS 규칙 비교.",
+      "deviceAndAcceptance": "모바일 내용 누락 없이 확장, PC 화면을 단순 축소하는 방식과 차이를 보여준다.",
+      "relatedIds": [
+        "responsive-layout",
+        "navigation-bar"
+      ],
+      "status": "planned",
+      "stage": 11,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "target-size",
+      "name": "Touch Target Size",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#touchtarget",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 아이콘 버튼의 보이는 아이콘과 실제 조작 영역을 겹쳐 표시한다.",
+      "controls": "작은/충분한 영역과 경계 가이드 비교. 아이콘 크기와 클릭 영역을 분리한다.",
+      "deviceAndAcceptance": "터치에서 인접 버튼 오입력과 간격 확인. 기준 수치는 구현 시 공식 접근성 문서와 권장/필수 구분.",
+      "relatedIds": [
+        "icon-button",
+        "button"
+      ],
+      "status": "planned",
+      "stage": 11,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "safe-area",
+      "name": "Safe Area",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#safearea",
+      "sourceCategory": "디자인 기본",
+      "screen": "휴대폰 노치·하단 홈 표시기 모의 프레임에서 고정 버튼 위치를 비교한다.",
+      "controls": "안전 여백 없음/있음과 기기 세로/가로 프리셋.",
+      "deviceAndAcceptance": "실제 env(safe-area-inset-*)와 모의 값을 구별. 본문 끝과 하단 행동이 가려지지 않음.",
+      "relatedIds": [
+        "sticky-bottom-bar",
+        "bottom-navigation"
+      ],
+      "status": "planned",
+      "stage": 11,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "contrast",
+      "name": "Contrast",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#contrast",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 텍스트/버튼에서 전경·배경 조합의 읽기 차이를 보여준다.",
+      "controls": "색상 쌍 선택과 대비 비율 계산. 작은 글자/큰 글자/초점 표시를 구분한다.",
+      "deviceAndAcceptance": "모바일에서도 실제 크기로 읽기 확인. 수치만으로 전체 접근성을 보장하지 않으며 판정 기준은 구현 때 공식 문서 확인.",
+      "relatedIds": [
+        "color-picker",
+        "accessibility"
+      ],
+      "status": "planned",
+      "stage": 12,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "color-formats",
+      "name": "Color Code (HEX / RGB)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#colorcode",
+      "sourceCategory": "디자인 기본",
+      "screen": "동일 색을 HEX/RGB/RGBA로 표현하고 투명도 합성을 보여준다.",
+      "controls": "형식·알파값 변경과 변환 결과, 잘못된 값 입력 오류 표시.",
+      "deviceAndAcceptance": "모바일 색 입력/텍스트 대체 제공. HEX를 RGB와 다른 색 공간으로 설명하지 않음.",
+      "relatedIds": [
+        "color-picker"
+      ],
+      "status": "planned",
+      "stage": 12,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "semantic-colors",
+      "name": "Semantic Colors",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#semantic",
+      "sourceCategory": "디자인 기본",
+      "screen": "동일 성공·주의·오류 안내의 의미 색·아이콘·문구를 보여준다.",
+      "controls": "의미 없는 색/의미 일치 비교와 밝은/어두운 표면 선택.",
+      "deviceAndAcceptance": "모바일에서도 색 외 정보 제공. 오류에 브랜드 강조색만 쓰지 않으며 모양·문구로 구분.",
+      "relatedIds": [
+        "inline-alert",
+        "status-indicator"
+      ],
+      "status": "planned",
+      "stage": 12,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "color-palette",
+      "name": "Color Palette",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#palette",
+      "sourceCategory": "스타일",
+      "screen": "같은 화면에 기본·표면·강조·상태 팔레트를 배치한다.",
+      "controls": "미리 정의한 팔레트 3종을 전환하고 역할별 색상을 표시한다.",
+      "deviceAndAcceptance": "모바일은 팔레트 표를 세로로 배치. 장식 색과 오류/성공 의미 색이 섞이지 않음.",
+      "relatedIds": [
+        "color-picker",
+        "semantic-colors"
+      ],
+      "status": "planned",
+      "stage": 12,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "gradient",
+      "name": "Gradient",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#gradient",
+      "sourceCategory": "스타일",
+      "screen": "단색/선형/방사형 색면을 같은 히어로 배경에 적용한다.",
+      "controls": "각도·두 색·중간 지점을 조절하고 항상 같은 제목을 유지한다.",
+      "deviceAndAcceptance": "기기별 배경 크기만 조정. 제목이 지나가는 모든 영역에서 대비를 확인하고 그라디언트 코드 표시.",
+      "relatedIds": [
+        "hero-section",
+        "mesh-gradient"
+      ],
+      "status": "planned",
+      "stage": 12,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "dark-mode",
+      "name": "Dark Mode",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#darkmode",
+      "sourceCategory": "스타일",
+      "screen": "같은 노트 화면의 밝은/어두운 테마를 시맨틱 토큰으로 바꾼다.",
+      "controls": "라이트/다크/시스템 프리셋. 배경·표면·텍스트·경계·상태 색을 묶어 전환한다.",
+      "deviceAndAcceptance": "모바일에서도 선택·오류·초점 표시 유지. 단순 색상 반전으로 구현하지 않고 시스템 추종과 수동 선택 구분.",
+      "relatedIds": [
+        "design-tokens",
+        "semantic-colors"
+      ],
+      "status": "planned",
+      "stage": 12,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility (a11y)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#a11y",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 폼에서 라벨·초점·오류 연결·키보드 순서의 차이를 보여준다.",
+      "controls": "문제/개선 프리셋, Tab 탐색과 오류 제출을 직접 체험.",
+      "deviceAndAcceptance": "모바일·스크린리더 점검 항목을 따로 제공. 토글 하나로 완전한 접근성이 확보됐다고 주장하지 않음.",
+      "relatedIds": [
+        "text-field",
+        "checkbox",
+        "inline-alert"
+      ],
+      "status": "planned",
+      "stage": 12,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "above-the-fold",
+      "name": "Above the Fold",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fold",
+      "sourceCategory": "레이아웃",
+      "screen": "헤더·히어로·다음 섹션이 있는 동일 페이지에서 첫 화면 경계를 표시한다.",
+      "controls": "예제 높이 600/760/900px와 헤더 높이를 바꿔 처음 보이는 내용이 어디까지인지 확인한다.",
+      "deviceAndAcceptance": "PC/모바일 기기 경계 안에서만 높이를 바꾼다. 특정 높이가 모든 사용자의 첫 화면이라고 단정하지 않는다.",
+      "relatedIds": [
+        "hero-section",
+        "sticky-header"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "레이아웃과 모션",
+      "presentation": "concept-comparison",
+      "newCategory": false
+    },
+    {
+      "id": "reading-patterns",
+      "name": "F / Z Pattern",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#fzpattern",
+      "sourceCategory": "레이아웃",
+      "screen": "기사형 F 탐색과 짧은 랜딩형 Z 흐름을 같은 정보로 비교한다.",
+      "controls": "기사/랜딩 프리셋과 읽는 순서 선을 켜고 끈다. 시선 추적 실측처럼 움직이는 포인터는 넣지 않는다.",
+      "deviceAndAcceptance": "모바일은 위→아래 읽기 순서로 연결. F/Z가 모든 사람의 시선을 보장하는 법칙이라는 설명을 금지한다.",
+      "relatedIds": [
+        "hero-section",
+        "list"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "레이아웃과 모션",
+      "presentation": "concept-comparison",
+      "newCategory": false
+    },
+    {
+      "id": "zigzag-layout",
+      "name": "Zigzag Layout",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#zigzag",
+      "sourceCategory": "레이아웃",
+      "screen": "기능 설명 3개와 대응 사진을 행마다 번갈아 배치한다.",
+      "controls": "같은 방향/좌우 교차를 비교하고 이미지-제목의 연결과 문서 순서를 강조한다.",
+      "deviceAndAcceptance": "모바일은 모두 이미지→해당 설명 순서. CSS 시각 재배치 때문에 스크린리더 순서가 역전되지 않아야 한다.",
+      "relatedIds": [
+        "feature-section"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "레이아웃과 모션",
+      "presentation": "concept-comparison",
+      "newCategory": false
+    },
+    {
+      "id": "call-to-action",
+      "name": "CTA (Call to Action)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#cta",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 화면에서 주 행동·보조 행동·모호한 문구의 차이를 보여준다.",
+      "controls": "주 행동 없음/명확한 행동/경쟁하는 여러 강조 비교. 버튼은 실제 예제 안의 다음 내용으로만 연결한다.",
+      "deviceAndAcceptance": "모바일에서도 행동 우선순위·라벨 유지. CTA 원칙과 CTA Section이라는 페이지 영역을 구별한다.",
+      "relatedIds": [
+        "button",
+        "cta-section"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "trust-signals",
+      "name": "Trust Badges",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#trustbadge",
+      "sourceCategory": "랜딩 섹션",
+      "screen": "후기·데이터 출처·보안 안내 등 주장을 뒷받침하는 요소를 행동 가까이 배치한다.",
+      "controls": "근거 없음/근거와 출처 있음 비교. 존재하지 않는 인증 마크·수상·고객 실적을 생성하지 않는다.",
+      "deviceAndAcceptance": "모바일에서도 근거와 관련 행동이 멀어지지 않게 한다. 자작 예시라는 표시와 출처 영역을 확인한다.",
+      "relatedIds": [
+        "testimonial",
+        "logo-cloud",
+        "cta-section"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "페이지 구성과 랜딩",
+      "presentation": "concept-comparison",
+      "newCategory": false
+    },
+    {
+      "id": "divider",
+      "name": "Divider",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#divider",
+      "sourceCategory": "컴포넌트",
+      "screen": "설정 목록의 서로 다른 묶음을 선·여백·제목으로 구분한다.",
+      "controls": "선 없음/선/여백/소제목 프리셋으로 같은 목록의 그룹 차이를 비교한다.",
+      "deviceAndAcceptance": "모바일에도 내용과 구분 단위를 유지. 장식 선에 불필요한 접근성 이름을 붙이지 않는다.",
+      "relatedIds": [
+        "list",
+        "accordion"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "정보 구조와 콘텐츠",
+      "presentation": "concept-comparison",
+      "newCategory": false
+    },
+    {
+      "id": "section-divider",
+      "name": "Section Divider (Wave / Slant)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sectiondivider",
+      "sourceCategory": "스타일",
+      "screen": "같은 두 섹션 사이에 직선·사선·물결 경계를 배치한다.",
+      "controls": "경계 종류·높이 16/40/80px 조절. 섹션 내용은 고정한다.",
+      "deviceAndAcceptance": "모바일에서 SVG viewBox 비율과 여백 유지. 파형이 다음 섹션 제목을 침범하지 않음.",
+      "relatedIds": [
+        "divider",
+        "hero-section"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "stacking",
+      "name": "Z-index / Layer",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#zindex",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 버튼·팝오버·배경에서 겹침 순서와 stacking context를 보여준다.",
+      "controls": "부모 transform/자식 z-index 프리셋을 비교하고 레이어 경계를 표시한다.",
+      "deviceAndAcceptance": "모바일에서도 겹친 조작이 잘리지 않음. z-index 숫자만 크게 하면 항상 위에 나온다는 오해를 바로잡음.",
+      "relatedIds": [
+        "popover",
+        "modal"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "overlay-backdrop",
+      "name": "Overlay / Backdrop",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#overlay",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 페이지 위 팝오버/모달의 배경 덮개와 입력 차단 차이를 보여준다.",
+      "controls": "투명/어두운 backdrop과 모달/비모달 프리셋. 실제 초점·배경 조작을 연결한다.",
+      "deviceAndAcceptance": "모바일에서도 닫기 행동 제공. 배경을 어둡게 했다는 이유만으로 모달이라고 설명하지 않음.",
+      "relatedIds": [
+        "modal",
+        "popover"
+      ],
+      "status": "planned",
+      "stage": 13,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "design-tokens",
+      "name": "Design System / Tokens",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#designsystem",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 버튼·카드·입력에 공통 색·간격·모서리 토큰을 적용한다.",
+      "controls": "토큰 세트 한 개를 바꾸면 모든 예제가 함께 갱신되고 변수 이름/값을 보여준다.",
+      "deviceAndAcceptance": "모바일·다크 테마도 역할 토큰을 공유. 전역 사이트 스타일은 바꾸지 않고 iframe 안에 한정.",
+      "relatedIds": [
+        "button",
+        "card",
+        "text-field"
+      ],
+      "status": "planned",
+      "stage": 14,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "ui-states",
+      "name": "UI States",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#uistates",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 입력·결과 영역의 기본·초점·입력 오류·처리 중·성공을 비교한다.",
+      "controls": "상태 선택과 실제 입력 흐름을 함께 제공, 오류 시 입력을 보존한다.",
+      "deviceAndAcceptance": "모바일에서도 문구/아이콘/초점 확인. 모든 UI에 성공·실패가 필요하다는 인상을 주지 않음.",
+      "relatedIds": [
+        "text-field",
+        "button",
+        "inline-alert"
+      ],
+      "status": "planned",
+      "stage": 14,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "design-deliverables",
+      "name": "Wireframe → Mockup → Prototype",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#wireframe",
+      "sourceCategory": "디자인 기본",
+      "screen": "동일한 예약 화면의 와이어프레임→목업→작동 프로토타입을 비교한다.",
+      "controls": "세 단계 전환. 목업은 시각 표현, 프로토타입만 날짜·버튼 조작을 제공한다.",
+      "deviceAndAcceptance": "PC/모바일에서 같은 요구사항을 유지. 제작 단계가 무조건 한 방향의 확정 과정이라고 단정하지 않음.",
+      "relatedIds": [
+        "date-picker",
+        "blueprint"
+      ],
+      "status": "planned",
+      "stage": 14,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "blueprint",
+      "name": "Wireframe / Blueprint",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#blueprint",
+      "sourceCategory": "스타일",
+      "screen": "같은 화면의 레이아웃을 청사진 선·치수·격자 스타일로 보여준다.",
+      "controls": "일반 와이어 도해/청사진 스타일 비교. 실제 콘텐츠와 도해는 표시 목적을 구분한다.",
+      "deviceAndAcceptance": "모바일은 도해 전체와 설명 목록을 제공. 설계 산출물 단계 비교와 장식 스타일을 구별한다.",
+      "relatedIds": [
+        "design-deliverables",
+        "grid-system"
+      ],
+      "status": "planned",
+      "stage": 14,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "microcopy",
+      "name": "Microcopy",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#microcopy",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 폼의 라벨·도움말·오류·버튼 문구를 모호함/구체적 안내로 비교한다.",
+      "controls": "오류 원인·수정 행동을 담은 프리셋, 실제 빈 입력과 잘못된 형식 제출.",
+      "deviceAndAcceptance": "모바일에서도 긴 오류가 입력과 버튼을 덮지 않음. 실패를 성공처럼 표현하거나 사용자를 탓하지 않음.",
+      "relatedIds": [
+        "text-field",
+        "inline-alert"
+      ],
+      "status": "planned",
+      "stage": 14,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "micro-interaction",
+      "name": "Micro-interaction",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#micro",
+      "sourceCategory": "효과",
+      "screen": "좋아요 버튼 한 개의 입력→대기→결과 피드백을 같은 자리에서 보여준다.",
+      "controls": "피드백 없음/눌림/결과 알림 비교. 입력 확인과 저장 완료를 다른 단계로 표시한다.",
+      "deviceAndAcceptance": "키보드·터치도 같은 상태를 제공. 모션 축소 시에도 상태 변화는 남고 물결을 저장 성공으로 설명하지 않는다.",
+      "relatedIds": [
+        "button",
+        "ripple",
+        "optimistic-ui"
+      ],
+      "status": "planned",
+      "stage": 14,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "레이아웃과 모션",
+      "presentation": "concept-comparison",
+      "newCategory": false
+    },
+    {
+      "id": "layout-shift",
+      "name": "Layout Shift",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#layoutshift",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 목록에서 이미지 크기 선점 전후의 위치 변화를 비교한다.",
+      "controls": "자리 없음/비율 선점·로딩 완료 버튼으로 같은 자산을 로드하고 요소 좌표 변화를 표시한다.",
+      "deviceAndAcceptance": "모바일에서도 카드 위치 이동을 확인. 데모 좌표 변화량을 실제 페이지 CLS 점수로 부르지 않음.",
+      "relatedIds": [
+        "skeleton",
+        "lazy-loading"
+      ],
+      "status": "planned",
+      "stage": 14,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "favicon",
+      "name": "Favicon",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#favicon",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 사이트 로고가 브라우저 탭의 작은 식별자로 쓰이는 모습을 보여준다.",
+      "controls": "16/32/48px와 밝은/어두운 탭 모의 화면 비교. 실제 탭처럼 사이트 브라우저 UI를 조작하지 않는다.",
+      "deviceAndAcceptance": "모바일은 북마크/사이트 식별 맥락을 별도 설명. 작은 크기 가독성·투명 배경 확인.",
+      "relatedIds": [
+        "icon-style",
+        "logo-cloud"
+      ],
+      "status": "planned",
+      "stage": 15,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "open-graph",
+      "name": "OG Image (Open Graph)",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#og",
+      "sourceCategory": "디자인 기본",
+      "screen": "같은 문서의 공유 카드 제목·설명·이미지 구성을 보여준다.",
+      "controls": "메타 정보 누락/완성 비교와 긴 제목·이미지 실패 프리셋.",
+      "deviceAndAcceptance": "모바일 공유 카드 줄바꿈 확인. 모의 카드가 외부 SNS에서 실제 수집됐다고 주장하지 않음.",
+      "relatedIds": [
+        "card",
+        "hero-section"
+      ],
+      "status": "planned",
+      "stage": 15,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "디자인 기본",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "icon-style",
+      "name": "Icon Style",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#iconstyle",
+      "sourceCategory": "스타일",
+      "screen": "같은 아이콘 세트의 선형·채움·두 가지 색 스타일을 비교한다.",
+      "controls": "같은 viewBox·선 두께·광학 크기로 3종 비교. 아이콘 이름과 버튼 라벨을 함께 표시한다.",
+      "deviceAndAcceptance": "모바일은 같은 조작 공간 유지. 스타일이 바뀌어도 의미·접근 가능한 이름이 같음.",
+      "relatedIds": [
+        "icon-button",
+        "button"
+      ],
+      "status": "planned",
+      "stage": 15,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "glassmorphism",
+      "name": "Glassmorphism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#glass",
+      "sourceCategory": "효과",
+      "screen": "사진 배경 위 반투명 정보 카드의 배경 흐림·투명도·경계선을 보여준다.",
+      "controls": "배경 blur 0/8/16px와 불투명도 0.3/0.7/1을 비교하며 본문 대비를 표시한다.",
+      "deviceAndAcceptance": "지원하지 않거나 투명도 감소가 필요하면 단색 카드. 배경과 카드 글자에 blur를 같이 적용하지 않는다.",
+      "relatedIds": [
+        "card",
+        "mesh-gradient"
+      ],
+      "status": "planned",
+      "stage": 16,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "liquid-glass",
+      "name": "Liquid Glass",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#liquidglass",
+      "sourceCategory": "스타일",
+      "screen": "배경이 굴절되는 듯한 반투명 표면의 시각적 특성을 비교한다.",
+      "controls": "단색/흐림 유리/굴절 장식 3개. 실제 OS 시스템 재질 구현이라는 표현을 쓰지 않는다.",
+      "deviceAndAcceptance": "모바일에서는 복잡한 필터를 낮추고 단색 대체 제공. 필터 밖에 텍스트/초점을 유지.",
+      "relatedIds": [
+        "glassmorphism",
+        "card"
+      ],
+      "status": "planned",
+      "stage": 16,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "neumorphism",
+      "name": "Neumorphism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#neumorphism",
+      "sourceCategory": "스타일",
+      "screen": "같은 밝은 표면 위 볼륨 조절 카드의 양각·음각 그림자를 비교한다.",
+      "controls": "그림자 거리·흐림·강도와 경계선 보완을 조절한다. 버튼과 비활성 요소 구별을 확인한다.",
+      "deviceAndAcceptance": "작은 화면에서도 조작 경계와 초점 표시 유지. 낮은 대비를 스타일의 필수 조건으로 만들지 않는다.",
+      "relatedIds": [
+        "slider",
+        "card"
+      ],
+      "status": "planned",
+      "stage": 16,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "claymorphism",
+      "name": "Claymorphism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#claymorphism",
+      "sourceCategory": "스타일",
+      "screen": "부드러운 두께·내부 그림자를 가진 같은 소개 카드를 보여준다.",
+      "controls": "둥글기·내부/외부 그림자를 바꾸며 평면 카드와 비교한다.",
+      "deviceAndAcceptance": "모바일에도 같은 내용·아이콘·행동 유지. 부피 장식이 텍스트/클릭 영역을 덮지 않아야 한다.",
+      "relatedIds": [
+        "card",
+        "border-radius"
+      ],
+      "status": "planned",
+      "stage": 16,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "skeuomorphism",
+      "name": "Skeuomorphism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#skeuo",
+      "sourceCategory": "스타일",
+      "screen": "같은 볼륨 조절기에 물리 노브·재질·눈금을 적용한다.",
+      "controls": "평면/물리 사물 비유 비교. 값과 조작은 동일한 range input에 연결한다.",
+      "deviceAndAcceptance": "키보드/터치 모두 범위 조절 가능. 실제 회전 손잡이 드래그만 요구하지 않음.",
+      "relatedIds": [
+        "slider",
+        "neumorphism"
+      ],
+      "status": "planned",
+      "stage": 16,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "elevation",
+      "name": "Drop Shadow / Elevation",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#shadow",
+      "sourceCategory": "스타일",
+      "screen": "겹친 카드·팝오버·대화상자로 표면 높이와 그림자를 연결한다.",
+      "controls": "높이 단계 0/1/2/3을 바꾸고 레이어 순서와 실제 DOM 순서를 같이 표시한다.",
+      "deviceAndAcceptance": "모바일에도 그림자만으로 위계를 구별하지 않음. 높은 z-index와 큰 그림자를 같은 속성으로 설명하지 않는다.",
+      "relatedIds": [
+        "card",
+        "popover",
+        "modal"
+      ],
+      "status": "planned",
+      "stage": 16,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "border-radius",
+      "name": "Border Radius",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#radius",
+      "sourceCategory": "스타일",
+      "screen": "같은 카드와 버튼의 각진/작은/큰/캡슐 모서리를 비교한다.",
+      "controls": "radius 0/8/16/999px. 안쪽 이미지와 바깥 카드의 모서리·클리핑을 같이 본다.",
+      "deviceAndAcceptance": "모바일에서 버튼 높이에 맞는 캡슐 형태 유지. 텍스트가 모서리와 겹치지 않음.",
+      "relatedIds": [
+        "card",
+        "button"
+      ],
+      "status": "planned",
+      "stage": 16,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "progressive-blur",
+      "name": "Progressive Blur",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#progblur",
+      "sourceCategory": "스타일",
+      "screen": "같은 사진에서 가장자리로 갈수록 강해지는 흐림을 보여준다.",
+      "controls": "흐림 없음/일정 흐림/점진 흐림과 범위 20/40% 비교.",
+      "deviceAndAcceptance": "모바일은 필터 레이어 수 제한. 본문·버튼은 흐림 밖에 두고 미지원 시 그라디언트 덮개로 대체.",
+      "relatedIds": [
+        "image-gallery",
+        "blur-fade"
+      ],
+      "status": "planned",
+      "stage": 16,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "flat-design",
+      "name": "Flat Design",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#flat",
+      "sourceCategory": "스타일",
+      "screen": "같은 설정 화면을 평면 색면과 명확한 선·타이포그래피로 구성한다.",
+      "controls": "깊이 효과 유무를 비교하되 활성·선택·비활성 표시를 모두 남긴다.",
+      "deviceAndAcceptance": "모바일 재배치 후에도 같은 기능. 평면 스타일을 클릭 가능 표시 제거와 혼동하지 않는다.",
+      "relatedIds": [
+        "switch",
+        "card"
+      ],
+      "status": "planned",
+      "stage": 17,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "minimalism",
+      "name": "Minimalism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#minimal",
+      "sourceCategory": "스타일",
+      "screen": "같은 노트 목록에서 불필요한 장식만 줄이고 필수 정보는 유지한다.",
+      "controls": "장식 많음/핵심 정리 비교. 제목·날짜·상태·주 행동 정보는 동일하게 고정한다.",
+      "deviceAndAcceptance": "모바일에서도 필수 라벨을 삭제하지 않는다. 적은 정보가 무조건 더 좋은 디자인이라는 설명을 피한다.",
+      "relatedIds": [
+        "list",
+        "card"
+      ],
+      "status": "planned",
+      "stage": 17,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "neo-brutalism",
+      "name": "Neo-brutalism",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#brutalism",
+      "sourceCategory": "스타일",
+      "screen": "높은 대비·두꺼운 테두리·어긋난 그림자의 같은 이벤트 카드를 보여준다.",
+      "controls": "선 두께 1/3/5px와 그림자 거리·강조색을 조절한다.",
+      "deviceAndAcceptance": "모바일에서 긴 제목과 버튼이 테두리를 넘지 않음. 강한 스타일에도 계층·초점·대비 유지.",
+      "relatedIds": [
+        "card",
+        "button"
+      ],
+      "status": "planned",
+      "stage": 17,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "bauhaus",
+      "name": "Bauhaus / Geometric",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#bauhaus",
+      "sourceCategory": "스타일",
+      "screen": "동일 전시 안내에 원·삼각·직사각과 제한 팔레트를 배치한다.",
+      "controls": "중립/기하학 구성 비교. 의미 있는 제목·기간·행동은 같은 데이터다.",
+      "deviceAndAcceptance": "모바일은 도형 위치를 재배치하되 콘텐츠 순서 유지. 장식 도형에 버튼 역할을 부여하지 않음.",
+      "relatedIds": [
+        "card",
+        "color-palette"
+      ],
+      "status": "planned",
+      "stage": 17,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "swiss-style",
+      "name": "Swiss Style",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#swiss",
+      "sourceCategory": "스타일",
+      "screen": "동일 포스터를 격자·왼쪽 정렬·타이포그래피 위계 중심으로 구성한다.",
+      "controls": "격자 가이드와 중립/스타일 프리셋. 제목·보조 정보·크레딧 기준선을 강조한다.",
+      "deviceAndAcceptance": "모바일에서 열을 줄여 읽는 순서 유지. 특정 서체가 있어야만 성립하는 스타일로 설명하지 않음.",
+      "relatedIds": [
+        "grid-system",
+        "typography"
+      ],
+      "status": "planned",
+      "stage": 17,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "memphis",
+      "name": "Memphis Design",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#memphis",
+      "sourceCategory": "스타일",
+      "screen": "동일 행사 카드에 선·점·기하학 패턴을 장식으로 적용한다.",
+      "controls": "중립/패턴 밀도 낮음/높음 비교. 패턴을 콘텐츠 배경과 분리한다.",
+      "deviceAndAcceptance": "모바일은 패턴 수 감소. 필수 텍스트와 행동에 패턴이 겹치지 않음.",
+      "relatedIds": [
+        "card",
+        "dot-grid"
+      ],
+      "status": "planned",
+      "stage": 17,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "hand-drawn",
+      "name": "Hand-drawn / Doodle",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#handdrawn",
+      "sourceCategory": "스타일",
+      "screen": "동일 메모 카드에 손그림 선·낙서 아이콘·불규칙 경계를 적용한다.",
+      "controls": "정형/손그림 비교, 반복 가능한 SVG 경로 사용.",
+      "deviceAndAcceptance": "모바일에서도 필기체를 긴 본문에 강제하지 않음. 경계 장식과 실제 버튼 클릭 영역 일치.",
+      "relatedIds": [
+        "card",
+        "icon-style"
+      ],
+      "status": "planned",
+      "stage": 17,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "sticker-style",
+      "name": "Sticker Style",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#sticker",
+      "sourceCategory": "스타일",
+      "screen": "같은 아이콘·짧은 문구를 흰 테두리·잘린 윤곽의 스티커 형태로 보여준다.",
+      "controls": "중립/스티커 비교, 테두리와 그림자 강도 조절.",
+      "deviceAndAcceptance": "모바일에서 스티커 겹침 제한. 장식 스티커와 선택 칩을 시맨틱하게 구별한다.",
+      "relatedIds": [
+        "chip-tag",
+        "icon-style"
+      ],
+      "status": "planned",
+      "stage": 17,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "y2k-chrome",
+      "name": "Y2K / Chrome",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#y2k",
+      "sourceCategory": "스타일",
+      "screen": "동일 음악 행사 카드에 금속 광택·곡선 장식·Y2K 타이포그래피를 적용한다.",
+      "controls": "중립/금속 표현 비교. 광택은 자작 SVG 그라디언트로 만들고 실제 금속 렌더링으로 주장하지 않는다.",
+      "deviceAndAcceptance": "모바일에서도 제목·시간·행동이 읽힘. 장식 글자와 본문 폰트를 구분하고 자산 출처 기록.",
+      "relatedIds": [
+        "card",
+        "gradient"
+      ],
+      "status": "planned",
+      "stage": 18,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "frutiger-aero",
+      "name": "Frutiger Aero",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#aero",
+      "sourceCategory": "스타일",
+      "screen": "동일 날씨/환경 정보 카드에 맑은 하늘·물방울·유광 표면을 적용한다.",
+      "controls": "중립/스타일 비교. 자작 배경과 유광 도형을 사용한다.",
+      "deviceAndAcceptance": "모바일에서 광택과 배경이 숫자/단위 대비를 해치지 않음. 특정 OS 복제/공식 디자인으로 표현하지 않음.",
+      "relatedIds": [
+        "card",
+        "glow-orb"
+      ],
+      "status": "planned",
+      "stage": 18,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "synthwave",
+      "name": "Synthwave / Retro Grid",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#synthwave",
+      "sourceCategory": "스타일",
+      "screen": "동일 행사 안내에 보라·분홍 네온과 원근 격자를 배치한다.",
+      "controls": "중립/레트로 격자 비교, 격자는 정적으로 제공한다.",
+      "deviceAndAcceptance": "모바일에서 격자 간격·수평선 높이 조정. 행사 정보 위에 선이 지나가지 않음.",
+      "relatedIds": [
+        "dot-grid",
+        "gradient"
+      ],
+      "status": "planned",
+      "stage": 18,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "cyberpunk",
+      "name": "Cyberpunk",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#cyberpunk",
+      "sourceCategory": "스타일",
+      "screen": "동일 시스템 정보 카드에 강한 네온·산업적 테두리·기술적 글꼴을 적용한다.",
+      "controls": "중립/스타일 비교, 필수 상태 문구는 같은 내용으로 유지한다.",
+      "deviceAndAcceptance": "모바일에서도 작은 기술 장식 문자보다 본문을 우선. 깜박임·가짜 위험 경고는 넣지 않음.",
+      "relatedIds": [
+        "status-indicator",
+        "glow-neon"
+      ],
+      "status": "planned",
+      "stage": 18,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "iridescence",
+      "name": "Holographic / Iridescent",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#holo",
+      "sourceCategory": "스타일",
+      "screen": "같은 멤버십 카드에 보는 각도에 따라 달라 보이는 색 띠를 표현한다.",
+      "controls": "정적 각도 0/45/90도 비교와 선택적 포인터 이동. 색 변화는 장식임을 구분한다.",
+      "deviceAndAcceptance": "터치/키보드는 각도 프리셋 사용. 단색 fallback과 카드 본문 대비 유지.",
+      "relatedIds": [
+        "tilt-card",
+        "gradient"
+      ],
+      "status": "planned",
+      "stage": 18,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "duotone",
+      "name": "Duotone",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#duotone",
+      "sourceCategory": "스타일",
+      "screen": "같은 사진의 명암을 두 색으로 매핑해 일반 사진과 비교한다.",
+      "controls": "밝은/어두운 두 색 조절, 원본 보기. 사진 출처는 로컬 자작 자산으로 고정한다.",
+      "deviceAndAcceptance": "기기별 같은 사진·크롭. 단순 색 막을 얹는 것과 명암 매핑 차이를 설명.",
+      "relatedIds": [
+        "image-gallery",
+        "halftone"
+      ],
+      "status": "planned",
+      "stage": 18,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "pixel-art",
+      "name": "Pixel Art / 8-bit",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#pixel",
+      "sourceCategory": "스타일",
+      "screen": "같은 자작 아이콘을 원본과 픽셀 격자 형태로 보여준다.",
+      "controls": "픽셀 간격과 정수 배율 1/2/4배 비교. image-rendering 차이 표시.",
+      "deviceAndAcceptance": "모바일에서도 정수 확대와 부드러운 보간을 구분. 픽셀 스타일을 작은 클릭 영역으로 구현하지 않는다.",
+      "relatedIds": [
+        "icon-style",
+        "aspect-ratio"
+      ],
+      "status": "planned",
+      "stage": 18,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "dithering",
+      "name": "Dithering",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#dither",
+      "sourceCategory": "스타일",
+      "screen": "같은 명암 이미지의 색상 제한·점 패턴 보정을 비교한다.",
+      "controls": "원본/단색 임계값/ordered dithering과 단계 수 2/4를 선택한다.",
+      "deviceAndAcceptance": "모바일은 작은 캔버스를 사용. 같은 원본·명암을 유지하고 점 간격만 키운 Halftone과 구별한다.",
+      "relatedIds": [
+        "halftone",
+        "duotone"
+      ],
+      "status": "planned",
+      "stage": 18,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "terminal-style",
+      "name": "ASCII / Terminal",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#ascii",
+      "sourceCategory": "스타일",
+      "screen": "같은 상태 요약을 텍스트 터미널/ASCII 장식 스타일로 보여준다.",
+      "controls": "일반 카드/터미널 비교. 명령 입력은 읽기 전용 예시이며 실제 셸처럼 실행하지 않는다.",
+      "deviceAndAcceptance": "모바일에서는 긴 줄을 줄바꿈하고 장식 ASCII는 별도 대체 설명 제공. 에러·경로를 실제 정보로 오인시키지 않음.",
+      "relatedIds": [
+        "code-block",
+        "status-indicator"
+      ],
+      "status": "planned",
+      "stage": 19,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "collage",
+      "name": "Torn Paper / Collage",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#collage",
+      "sourceCategory": "스타일",
+      "screen": "동일 행사 포스터에 찢어진 종이 경계·사진 조각·겹침을 적용한다.",
+      "controls": "평면/콜라주 비교, 자작 사진·종이 질감과 크레딧 사용.",
+      "deviceAndAcceptance": "모바일에서 겹친 조각을 재배치하고 제목·날짜를 가리지 않음. 장식의 스크린리더 노출 제외.",
+      "relatedIds": [
+        "image-gallery",
+        "stacking"
+      ],
+      "status": "planned",
+      "stage": 19,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "isometric",
+      "name": "Isometric",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#isometric",
+      "sourceCategory": "스타일",
+      "screen": "동일 작업 보드의 구조를 평면과 등각 투영 도해로 비교한다.",
+      "controls": "평면/등각 도해 전환. 도해는 설명용 그림이며 실제 보드 조작으로 오인시키지 않는다.",
+      "deviceAndAcceptance": "모바일은 그림 전체를 비율 유지하고 같은 내용을 텍스트로 제공. 그림 안 작은 글자를 읽게 강제하지 않음.",
+      "relatedIds": [
+        "kanban-board",
+        "design-deliverables"
+      ],
+      "status": "planned",
+      "stage": 19,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "puffy-3d",
+      "name": "Inflated / Puffy 3D",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#inflated",
+      "sourceCategory": "스타일",
+      "screen": "같은 소개 카드의 장식 아이콘에 부풀린 3D 느낌을 적용한다.",
+      "controls": "평면/부푼 아이콘 비교. 자작 SVG/그림 자산이며 실제 3D 조작 장면이라고 하지 않는다.",
+      "deviceAndAcceptance": "모바일은 정적 이미지와 텍스트 대체. 무거운 3D 라이브러리를 장식 하나 때문에 추가하지 않음.",
+      "relatedIds": [
+        "card",
+        "claymorphism"
+      ],
+      "status": "planned",
+      "stage": 19,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "glow-neon",
+      "name": "Glow / Neon",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#neon",
+      "sourceCategory": "스타일",
+      "screen": "어두운 배경의 강조 제목/버튼에 빛 번짐을 적용한다.",
+      "controls": "빛 없음/약함/강함과 색상 비교. 텍스트 원문은 선명한 레이어에 둔다.",
+      "deviceAndAcceptance": "모바일에서 효과 반경 제한. 밝기 점멸 없이 정적 비교하며 그림자가 가독성을 대신하지 않음.",
+      "relatedIds": [
+        "glow-orb",
+        "button"
+      ],
+      "status": "planned",
+      "stage": 19,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "material-design",
+      "name": "Material Design",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#material",
+      "sourceCategory": "스타일",
+      "screen": "동일 설정 화면에서 표면·타이포그래피·상태·모션 원칙의 조합을 설명한다.",
+      "controls": "일반/원칙 적용 비교. 특정 라이브러리 설치나 공식 인증을 의미하지 않으며 구현 단계에 공식 가이드 버전 확인.",
+      "deviceAndAcceptance": "모바일은 터치와 상태 레이어 중심. Material과 iOS를 색상 테마 차이로만 설명하지 않음.",
+      "relatedIds": [
+        "design-tokens",
+        "elevation",
+        "ui-states"
+      ],
+      "status": "planned",
+      "stage": 19,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    },
+    {
+      "id": "ios-guidelines",
+      "name": "iOS Style",
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#cupertino",
+      "sourceCategory": "스타일",
+      "screen": "같은 설정/탐색 화면에서 플랫폼 관례의 제목·행·뒤로 가기·안전 영역을 보여준다.",
+      "controls": "일반 웹/플랫폼 관례 참고 비교. 자작 웹 예시이며 실제 UIKit/SwiftUI 구현이라 주장하지 않는다.",
+      "deviceAndAcceptance": "모바일에서 safe area·뒤로 가기 맥락을 실제로 적용. 최신 공식 가이드 확인 후 플랫폼 수치 확정.",
+      "relatedIds": [
+        "navigation-drawer",
+        "safe-area",
+        "top-app-bar"
+      ],
+      "status": "planned",
+      "stage": 19,
+      "preview": "같은 기본 화면의 대표 비교 상태를 표시. 정적 스타일은 불필요하게 자동 재생하지 않으며, 조절 동작은 동일 Scene에 값만 전달한다.",
+      "implementation": "기존 Scene의 콘텐츠 부품과 공유 토큰을 추출해 사용하고, 비교/조절은 예제 iframe 내부 CSS 변수·검증된 프리셋으로 한정한다.",
+      "category": "시각 스타일",
+      "presentation": "concept-comparison",
+      "newCategory": true
+    }
+  ],
+  "previouslyHeld": [
+    {
+      "id": "app-store-badges",
+      "name": "App Store Badges",
+      "stage": 20,
+      "status": "planned-with-asset-gate",
+      "screen": "앱 소개 하단에서 App Store/Google Play 배지·앱명·이동 목적지의 관계를 보여주는 정적 예시. 실제 서비스의 배지 자산과 혼동하지 않게 예시 표시.",
+      "controls": "설치 전/후 가짜 상태를 만들지 않는다. 동작 가능한 링크는 실제 등록 앱 URL이 있을 때만 연결한다. 예제는 배치/크기/스토어별 선택 원칙을 설명한다.",
+      "deviceAndAcceptance": "공식 브랜드 가이드·배포 자산·사용 조건 확인이 선행 조건. 승인된 자산 확보 전 임의 로고를 만들거나 가짜 다운로드 버튼을 게시하지 않는다.",
+      "relatedIds": [
+        "cta-section",
+        "logo-cloud"
+      ],
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#appbadge"
+    },
+    {
+      "id": "clean-financial-ui",
+      "name": "Clear Financial UI / 명료한 금융 UI",
+      "stage": 20,
+      "status": "planned-renamed",
+      "screen": "잔액·거래 내역·송금 행동의 위계를 보여주는 자작 금융 화면. 특정 회사 화면·로고·색 조합을 복제하지 않는다.",
+      "controls": "일반/명료한 계층 비교. 자작 가상 데이터만 표시하며 실제 송금·계좌 연결 동작은 만들지 않는다. 원래 참고 명칭은 검색 별칭과 출처에만 남기고 공식 제휴로 오인시키지 않는다.",
+      "deviceAndAcceptance": "모바일은 잔액→주 행동→거래 순서, PC는 같은 정보의 넓은 배치. 금액·부호·단위·개인 정보 노출·대비·긴 거래명 확인.",
+      "relatedIds": [
+        "dashboard-layout",
+        "visual-hierarchy",
+        "microcopy"
+      ],
+      "sourceUrl": "https://ui-terms-cheatsheet.pages.dev/#tossstyle"
+    }
+  ],
+  "taxonomyPlan": {
+    "newCategories": [
+      "디자인 기본",
+      "시각 스타일"
+    ],
+    "policy": "해당 제작 단계에서만 추가하고 기존 분류명/정렬/원고는 보존한다. 레이아웃·랜딩·구분선은 기존 분류에 연결한다."
+  },
+  "progress": {
+    "registered": 148,
+    "published": 137,
+    "newDrafts": [
+      "testimonial",
+      "logo-cloud",
+      "stats-section",
+      "chat-widget",
+      "top-app-bar",
+      "countdown",
+      "video-player",
+      "error-page",
+      "onboarding",
+      "rich-text-editor",
+      "social-login"
+    ],
+    "practicalNotImplemented": 25,
+    "learningNotImplemented": 83,
+    "conditionalNotImplemented": 2,
+    "totalNotImplemented": 110
+  },
+  "relatedLinkPolicy": "기획 relatedIds에는 후속 대상도 포함한다. 게시된 ID만 클릭 가능한 대안으로 제공하고 미게시 대상은 설명 텍스트로 유지한다."
+}

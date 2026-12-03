@@ -1,0 +1,62 @@
+[
+  {
+    "width": 1800,
+    "device": "PC",
+    "outerScroll": {
+      "top": 0,
+      "left": 0,
+      "overflow": "clip"
+    },
+    "result": "keyboard open/share/copy failure/retry/reopen PASS"
+  },
+  {
+    "width": 1800,
+    "device": "모바일",
+    "outerScroll": {
+      "top": 0,
+      "left": 0,
+      "overflow": "clip"
+    },
+    "result": "keyboard open/share/copy failure/retry/reopen PASS"
+  },
+  {
+    "width": 1500,
+    "device": "PC",
+    "outerScroll": {
+      "top": 0,
+      "left": 0,
+      "overflow": "clip"
+    },
+    "result": "keyboard open/share/copy failure/retry/reopen PASS"
+  },
+  {
+    "width": 1500,
+    "device": "모바일",
+    "outerScroll": {
+      "top": 0,
+      "left": 0,
+      "overflow": "clip"
+    },
+    "result": "keyboard open/share/copy failure/retry/reopen PASS"
+  },
+  {
+    "width": 1100,
+    "device": "PC",
+    "outerScroll": {
+      "top": 0,
+      "left": 0,
+      "overflow": "clip"
+    },
+    "result": "keyboard open/share/copy failure/retry/reopen PASS"
+  },
+  {
+    "width": 1100,
+    "device": "모바일",
+    "outerScroll": {
+      "top": 0,
+      "left": 0,
+      "overflow": "clip"
+    },
+    "result": "keyboard open/share/copy failure/retry/reopen PASS"
+  }
+]

@@ -20,6 +20,14 @@ runInNewContext(compiled.outputFiles[0].text, {
   exports: module.exports,
   require,
 });
+const scenarioRuntime = buildSync({
+  entryPoints: ["src/demos/scenario-core.ts"],
+  bundle: true,
+  platform: "browser",
+  format: "iife",
+  globalName: "DateScenario",
+  write: false,
+}).outputFiles[0].text;
 const components = {
   "floating-action-button": "FabScene",
   "date-picker": "DatePickerScene",
@@ -183,6 +191,72 @@ function setupDate() {
     next = dialog.querySelector('[aria-label="다음 달"]'),
     calendarError = dialog.querySelector(".pattern-error"),
     prompt = dialog.querySelector(".pattern-range-prompt");
+  let appliedDate = "",
+    chosenTime = "",
+    confirmed = false;
+  const times = root.querySelector(".booking-times"),
+    timeHint = root.querySelector("[data-booking-time-hint]"),
+    summary = root.querySelector("[data-booking-summary]"),
+    confirm = root.querySelector("[data-booking-confirm]"),
+    result = root.querySelector("[data-booking-result]");
+  const topic = () => root.querySelector("[data-booking-topic]:checked").value;
+  function renderBooking() {
+    times.disabled = !appliedDate;
+    timeHint.textContent = appliedDate
+      ? "KST · 30분 상담"
+      : "먼저 날짜를 적용하세요";
+    for (const item of appointmentSlots(appliedDate)) {
+      const button = root.querySelector(`[data-booking-slot="${item.time}"]`);
+      button.disabled = item.unavailable;
+      button.setAttribute("aria-pressed", String(chosenTime === item.time));
+      button.replaceChildren(document.createTextNode(item.time));
+      if (item.unavailable) {
+        const hint = document.createElement("small");
+        hint.textContent = "예약 마감";
+        button.append(hint);
+      }
+    }
+    summary.replaceChildren(
+      document.createTextNode(topic()),
+      document.createElement("br"),
+      document.createTextNode(
+        `${appliedDate || "날짜 미선택"} · ${chosenTime || "시간 미선택"}`,
+      ),
+    );
+    confirm.disabled = !appliedDate || !chosenTime || confirmed;
+    confirm.textContent = confirmed ? "예약 확인 완료" : "상담 예약 확인";
+    result.textContent = confirmed
+      ? `${appliedDate} ${chosenTime} 상담 예약이 완료됐어요. (예시)`
+      : "예약 과정을 체험하는 예시이며 실제 접수되지 않습니다.";
+  }
+  function resetBooking() {
+    appliedDate = "";
+    chosenTime = "";
+    confirmed = false;
+    renderBooking();
+  }
+  root.querySelectorAll("[data-booking-topic]").forEach(
+    (radio) =>
+      (radio.onchange = () => {
+        confirmed = false;
+        renderBooking();
+      }),
+  );
+  root.querySelectorAll("[data-booking-slot]").forEach(
+    (button) =>
+      (button.onclick = () => {
+        if (!appliedDate || button.disabled) return;
+        chosenTime = button.dataset.bookingSlot;
+        confirmed = false;
+        renderBooking();
+      }),
+  );
+  confirm.onclick = () => {
+    if (!appliedDate || !chosenTime) return;
+    confirmed = true;
+    renderBooking();
+  };
+  let opener = calendarButton;
   let month = 10,
     active = "2026-11-16",
     draft = { start: "", end: "" };
@@ -264,8 +338,14 @@ function setupDate() {
     render();
     dialog.querySelector(`[data-date="${active}"]`)?.focus();
   }
-  calendarButton.onclick = () => {
-    active = !issue(input.value) ? input.value : "2026-11-16";
+  function openCalendar(source) {
+    opener = source;
+    active =
+      /^2026-(11|12)-\d{2}$/.test(input.value) &&
+      Number.isFinite(date(input.value).getTime()) &&
+      iso(date(input.value)) === input.value
+        ? input.value
+        : "2026-11-16";
     month = date(active).getUTCMonth();
     draft =
       isRange &&
@@ -276,10 +356,24 @@ function setupDate() {
         : { start: "", end: "" };
     calendarError.textContent = "";
     render();
-    dialog.showModal();
+    if (!dialog.open) dialog.showModal();
+    input.setAttribute("aria-expanded", "true");
+    calendarButton.setAttribute("aria-expanded", "true");
     dialog.querySelector(`[data-date="${active}"]`).focus();
+  }
+  calendarButton.onclick = () => openCalendar(calendarButton);
+  input.onclick = () => openCalendar(input);
+  input.onkeydown = (event) => {
+    if (event.altKey && event.key === "ArrowDown") {
+      event.preventDefault();
+      openCalendar(input);
+    }
   };
-  dialog.onclose = () => calendarButton.focus();
+  dialog.onclose = () => {
+    input.setAttribute("aria-expanded", "false");
+    calendarButton.setAttribute("aria-expanded", "false");
+    opener.focus({ preventScroll: true });
+  };
   dialog.querySelector(":scope > button").onclick = () => dialog.close();
   prev.onclick = () => {
     if (month > 10) move("2026-11-16");
@@ -306,6 +400,7 @@ function setupDate() {
       inputs[0].value = draft.start;
       inputs[1].value = value;
     } else input.value = value;
+    resetBooking();
     error.textContent = "";
     inputs.forEach((i) => i.setAttribute("aria-invalid", "false"));
     status.textContent = isRange
@@ -351,6 +446,7 @@ function setupDate() {
   inputs.forEach(
     (field) =>
       (field.oninput = () => {
+        resetBooking();
         error.textContent = "";
         inputs.forEach((i) => i.setAttribute("aria-invalid", "false"));
         status.textContent = isRange
@@ -375,10 +471,47 @@ function setupDate() {
       ? "날짜를 확인하고 다시 적용하세요."
       : isRange
         ? `${input.value} ~ ${inputs[1].value} · ${(date(inputs[1].value) - date(input.value)) / 86400000}박 여행을 선택했어요.`
-        : `${input.value} 예약을 선택했어요.`;
+        : `${input.value} 날짜를 적용했어요. 아래에서 상담 시간을 선택하세요.`;
     if (invalid) (issue(input.value) ? input : inputs.at(-1)).focus();
+    else {
+      appliedDate = input.value;
+      chosenTime = "";
+      confirmed = false;
+      renderBooking();
+    }
   };
   render();
+  const scene = root.closest(".scene");
+  scene.dataset.expansion = "date-picker";
+  const preset = (key) => {
+    const unavailable = key === "unavailable",
+      applied = key === "applied";
+    input.value = unavailable ? "2026-11-26" : applied ? "2026-11-18" : "";
+    error.textContent = unavailable ? issue(input.value) : "";
+    input.setAttribute("aria-invalid", String(unavailable));
+    appliedDate = applied ? input.value : "";
+    chosenTime = "";
+    confirmed = false;
+    renderBooking();
+    status.textContent = applied
+      ? `${input.value} 예약을 선택했어요.`
+      : "직접 입력하거나 달력에서 선택하세요.";
+    if (["calendar", "unavailable"].includes(key)) {
+      openCalendar(calendarButton);
+      if (unavailable) calendarError.textContent = issue(input.value);
+    } else if (dialog.open) dialog.close();
+  };
+  const controller = DateScenario.createScenarioController(
+    scene,
+    Object.fromEntries(
+      ["default", "calendar", "unavailable", "applied"].map((key) => [
+        key,
+        () => preset(key),
+      ]),
+    ),
+  );
+  controller.set("default");
+  controller.ready();
 }
 function setupDateRange() {
   const root = document.querySelector(".pattern-card"),
@@ -695,6 +828,11 @@ function setupDrawer() {
   const render = () => {
     const compact = layout.clientWidth < 380,
       mode = compact ? "modal" : select.value;
+    const documents = root.querySelector('.drawer-document-list');
+    documents.replaceChildren(...drawerSections[current].map(([title, body], i) => {
+      const article=document.createElement('article'), number=document.createElement('span'), heading=document.createElement('h4'), description=document.createElement('p');
+      number.textContent=String(i+1).padStart(2,'0');heading.textContent=title;description.textContent=body;article.append(number,heading,description);return article;
+    }));
     layout.className = "pattern-drawer-layout mode-" + mode;
     helper.hidden = mode !== "helper";
     inline.hidden = mode === "modal";
@@ -755,7 +893,8 @@ function setupBottomNav() {
     heading = content.querySelector("h3"),
     input = content.querySelector("input"),
     label = content.querySelector("label"),
-    body = content.querySelector("p"),
+    body = content.querySelector(".pattern-help"),
+    metrics = content.querySelector(".input-metrics"),
     links = [...root.querySelectorAll("nav a")];
   links.forEach(
     (link, index) =>
@@ -767,12 +906,13 @@ function setupBottomNav() {
         });
         heading.textContent = ["홈", "저장한 노트", "내 정보"][index];
         input.hidden = label.hidden = index !== 0;
+        if(metrics)metrics.hidden = index !== 0;
         body.textContent = [
           "다른 화면에 다녀와도 입력을 유지해요.",
           "저장한 노트 3개",
           "내 작업 공간 · 로컬 예제",
         ][index];
-        heading.focus();
+        heading.focus({preventScroll:true});
       }),
   );
 }
@@ -1142,6 +1282,7 @@ function setupAlert() {
         cancel.focus();
       } else {
         trigger.hidden = true;
+        failure.closest("label").hidden = true;
         restore.hidden = false;
         name.textContent = "삭제된 문서";
         status.textContent = "문서를 삭제했어요. 복원할 수 있어요.";
@@ -1152,6 +1293,8 @@ function setupAlert() {
   };
   restore.onclick = () => {
     restore.hidden = true;
+    failure.closest("label").hidden = false;
+    failure.checked = false;
     trigger.hidden = false;
     name.textContent = "회의 기록";
     error.textContent = "";
@@ -1343,5 +1486,10 @@ export const patternScript = Object.fromEntries(
     "alert-dialog": setupAlert,
     "progress-bar": setupProgress,
     "loading-spinner": setupSpinner,
-  }).map(([id, setup]) => [id, `(${setup.toString()})();`]),
+  }).map(([id, setup]) => [
+    id,
+    `${id === "navigation-drawer" ? "const drawerSections=" + JSON.stringify(module.exports.drawerSections) + ";" : ""}
+${id === "date-picker" ? scenarioRuntime + "\n" + module.exports.appointmentSlots.toString() : ""}
+(${setup.toString()})();`,
+  ]),
 );

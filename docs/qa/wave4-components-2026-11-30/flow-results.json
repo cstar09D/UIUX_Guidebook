@@ -1,0 +1,98 @@
+[
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 1024,
+    "checks": "open/minimize/unread/preserve/failure/retry/escape/stable geometry PASS"
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 1024,
+    "checks": "long title/menu/search/internal back/stable geometry PASS"
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 1024,
+    "checks": "real ticks/pause/resume/deadline jump/expire/reset/stable geometry PASS"
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 1024,
+    "checks": "6s actual MP4/play/pause/seek/3 captions/end/decode error/retry/stable geometry PASS"
+  },
+  {
+    "id": "chat-widget",
+    "format": "React",
+    "width": 360,
+    "checks": "open/minimize/unread/preserve/failure/retry/escape/stable geometry PASS"
+  },
+  {
+    "id": "top-app-bar",
+    "format": "React",
+    "width": 360,
+    "checks": "long title/menu/search/internal back/stable geometry PASS"
+  },
+  {
+    "id": "countdown",
+    "format": "React",
+    "width": 360,
+    "checks": "real ticks/pause/resume/deadline jump/expire/reset/stable geometry PASS"
+  },
+  {
+    "id": "video-player",
+    "format": "React",
+    "width": 360,
+    "checks": "6s actual MP4/play/pause/seek/3 captions/end/decode error/retry/stable geometry PASS"
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 1024,
+    "checks": "open/minimize/unread/preserve/failure/retry/escape/stable geometry PASS"
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 1024,
+    "checks": "long title/menu/search/internal back/stable geometry PASS"
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 1024,
+    "checks": "real ticks/pause/resume/deadline jump/expire/reset/stable geometry PASS"
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 1024,
+    "checks": "6s actual MP4/play/pause/seek/3 captions/end/decode error/retry/stable geometry PASS"
+  },
+  {
+    "id": "chat-widget",
+    "format": "HTML",
+    "width": 360,
+    "checks": "open/minimize/unread/preserve/failure/retry/escape/stable geometry PASS"
+  },
+  {
+    "id": "top-app-bar",
+    "format": "HTML",
+    "width": 360,
+    "checks": "long title/menu/search/internal back/stable geometry PASS"
+  },
+  {
+    "id": "countdown",
+    "format": "HTML",
+    "width": 360,
+    "checks": "real ticks/pause/resume/deadline jump/expire/reset/stable geometry PASS"
+  },
+  {
+    "id": "video-player",
+    "format": "HTML",
+    "width": 360,
+    "checks": "6s actual MP4/play/pause/seek/3 captions/end/decode error/retry/stable geometry PASS"
+  }
+]

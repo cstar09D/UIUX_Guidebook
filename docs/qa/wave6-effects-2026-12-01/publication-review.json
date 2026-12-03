@@ -1,0 +1,40 @@
+{
+  "applied": false,
+  "digest": "3d60709f0113a20d04016a69063ea6cec269c46a33fd6043604e4c474a38fee2",
+  "candidates": [
+    {
+      "id": "fade-transition",
+      "demoId": "fade-transition",
+      "english": "Fade In / Out",
+      "revision": 1
+    },
+    {
+      "id": "typewriter",
+      "demoId": "typewriter",
+      "english": "Typewriter Effect",
+      "revision": 1
+    },
+    {
+      "id": "count-up",
+      "demoId": "count-up",
+      "english": "Count-up / Number Ticker",
+      "revision": 2
+    },
+    {
+      "id": "lazy-loading",
+      "demoId": "lazy-loading",
+      "english": "Lazy Loading",
+      "revision": 1
+    },
+    {
+      "id": "smooth-scroll",
+      "demoId": "smooth-scroll",
+      "english": "Smooth Scroll",
+      "revision": 1
+    }
+  ],
+  "skipped": [],
+  "publicBefore": 137,
+  "publicAfter": 137,
+  "checkpoint": null
+}

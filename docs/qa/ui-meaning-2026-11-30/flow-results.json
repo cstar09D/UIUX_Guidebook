@@ -1,0 +1,98 @@
+[
+  {
+    "id": "consent-banner",
+    "format": "React",
+    "width": 1024,
+    "result": "reject/allow/custom/reopen/focus/same-page/same-geometry PASS"
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "React",
+    "width": 1024,
+    "result": "rename/archive/restore/open-close PASS"
+  },
+  {
+    "id": "cursor-label",
+    "format": "React",
+    "width": 1024,
+    "result": "actual content/open-close PASS"
+  },
+  {
+    "id": "magnetic-button/ripple",
+    "format": "React",
+    "width": 1024,
+    "result": "honest effect labels/input feedback PASS"
+  },
+  {
+    "id": "consent-banner",
+    "format": "React",
+    "width": 360,
+    "result": "reject/allow/custom/reopen/focus/same-page/same-geometry PASS"
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "React",
+    "width": 360,
+    "result": "rename/archive/restore/open-close PASS"
+  },
+  {
+    "id": "cursor-label",
+    "format": "React",
+    "width": 360,
+    "result": "actual content/open-close PASS"
+  },
+  {
+    "id": "magnetic-button/ripple",
+    "format": "React",
+    "width": 360,
+    "result": "honest effect labels/input feedback PASS"
+  },
+  {
+    "id": "consent-banner",
+    "format": "HTML",
+    "width": 1024,
+    "result": "reject/allow/custom/reopen/focus/same-page/same-geometry PASS"
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "HTML",
+    "width": 1024,
+    "result": "rename/archive/restore/open-close PASS"
+  },
+  {
+    "id": "cursor-label",
+    "format": "HTML",
+    "width": 1024,
+    "result": "actual content/open-close PASS"
+  },
+  {
+    "id": "magnetic-button/ripple",
+    "format": "HTML",
+    "width": 1024,
+    "result": "honest effect labels/input feedback PASS"
+  },
+  {
+    "id": "consent-banner",
+    "format": "HTML",
+    "width": 360,
+    "result": "reject/allow/custom/reopen/focus/same-page/same-geometry PASS"
+  },
+  {
+    "id": "bottom-sheet",
+    "format": "HTML",
+    "width": 360,
+    "result": "rename/archive/restore/open-close PASS"
+  },
+  {
+    "id": "cursor-label",
+    "format": "HTML",
+    "width": 360,
+    "result": "actual content/open-close PASS"
+  },
+  {
+    "id": "magnetic-button/ripple",
+    "format": "HTML",
+    "width": 360,
+    "result": "honest effect labels/input feedback PASS"
+  }
+]

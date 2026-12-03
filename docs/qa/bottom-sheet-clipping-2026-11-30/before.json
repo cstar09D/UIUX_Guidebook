@@ -1,0 +1,89 @@
+{
+  "dialog": {
+    "x": 0,
+    "y": 267.234375,
+    "width": 1024,
+    "height": 452.765625,
+    "right": 1024,
+    "bottom": 720,
+    "scrollWidth": 1022,
+    "clientWidth": 1022
+  },
+  "app": {
+    "x": 232,
+    "y": 160,
+    "width": 560,
+    "height": 400,
+    "right": 792,
+    "bottom": 560,
+    "scrollWidth": 558,
+    "clientWidth": 558
+  },
+  "share": {
+    "x": 27,
+    "y": 381.921875,
+    "width": 970,
+    "height": 313.078125,
+    "right": 997,
+    "bottom": 695,
+    "scrollWidth": 970,
+    "clientWidth": 970
+  },
+  "buttons": [
+    {
+      "label": "톡카카오톡",
+      "x": 27,
+      "y": 432.3125,
+      "width": 318.65625,
+      "height": 79.796875,
+      "right": 345.65625,
+      "bottom": 512.109375,
+      "scrollWidth": 317,
+      "clientWidth": 317
+    },
+    {
+      "label": "f페이스북",
+      "x": 352.65625,
+      "y": 432.3125,
+      "width": 318.671875,
+      "height": 79.796875,
+      "right": 671.328125,
+      "bottom": 512.109375,
+      "scrollWidth": 317,
+      "clientWidth": 317
+    },
+    {
+      "label": "𝕏X",
+      "x": 678.328125,
+      "y": 432.3125,
+      "width": 318.65625,
+      "height": 79.796875,
+      "right": 996.984375,
+      "bottom": 512.109375,
+      "scrollWidth": 317,
+      "clientWidth": 317
+    },
+    {
+      "label": "B밴드",
+      "x": 27,
+      "y": 519.109375,
+      "width": 318.65625,
+      "height": 79.796875,
+      "right": 345.65625,
+      "bottom": 598.90625,
+      "scrollWidth": 317,
+      "clientWidth": 317
+    },
+    {
+      "label": "↗링크 복사",
+      "x": 352.65625,
+      "y": 519.109375,
+      "width": 318.671875,
+      "height": 79.796875,
+      "right": 671.328125,
+      "bottom": 598.90625,
+      "scrollWidth": 317,
+      "clientWidth": 317
+    }
+  ]
+}

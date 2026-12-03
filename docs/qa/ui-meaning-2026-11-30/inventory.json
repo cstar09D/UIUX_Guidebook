@@ -1,0 +1,3441 @@
+{
+  "date": "2026-11-30",
+  "registeredCount": 137,
+  "sourceReviewCount": 137,
+  "renderChecks": 274,
+  "renderFailures": [],
+  "fixedIds": [
+    "consent-banner",
+    "bottom-sheet",
+    "cursor-label",
+    "magnetic-button",
+    "ripple"
+  ],
+  "items": [
+    {
+      "id": "modal",
+      "name": "Modal Dialog",
+      "file": "src/demos/components.tsx",
+      "component": "ModalScene",
+      "purpose": "네이티브 모달·입력·저장·포커스 복귀",
+      "visibleText": "\"모달 닫기\" / ✦ / 작업 공간 설정 / 함께 일하는 공간에 이름을 지어주세요. / 공간 이름 / 취소 / 변경 저장 / 작업 공간 설정",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "modal",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "modal",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "bottom-sheet",
+      "name": "Bottom Sheet",
+      "file": "src/demos/components.tsx",
+      "component": "SheetScene",
+      "purpose": "하단 패널·행동 선택·드래그 닫기",
+      "visibleText": "▤ / 노트 메뉴 열기 / 보관 취소 / 노트 관리 / \"바텀시트 닫기\" / 원하는 작업을 선택하세요. / 노트 이름 / 취소 / 이름 저장 / 서비스를 선택하세요. 외부 게시·전송은 하지 않습니다. / 링크 복사 실패 모의 / 노트 메뉴로 돌아가기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이름 변경·보관을 선택 완료 문구 대신 실제 제목·보관 상태·복원에 연결. 배경 앱을 목록/React/HTML에서 유지.",
+      "runtimeChecks": [
+        {
+          "id": "bottom-sheet",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "bottom-sheet",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "PC1024/모바일360의 React/HTML 자연 흐름 검증"
+    },
+    {
+      "id": "accordion",
+      "name": "Accordion",
+      "file": "src/demos/components.tsx",
+      "component": "AccordionScene",
+      "purpose": "단일·복수 펼침과 키보드 조작",
+      "visibleText": "FREQUENT QUESTIONS / 자주 묻는 질문 / 여러 항목 동시에 열기 / 제목에 포커스를 두고 Enter 또는 Space로 펼쳐보세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "accordion",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "accordion",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "skeleton",
+      "name": "Skeleton Screen",
+      "file": "src/demos/components.tsx",
+      "component": "SkeletonScene",
+      "purpose": "로딩·성공·빈 결과·실패",
+      "visibleText": "결과 / \"로딩 결과\" / 성공 / 빈 결과 / 오류 / 대기 시간 / \"대기 시간\" / 0.8초 / 1.4초 / 3초 / 다시 불러오기 / J / 지수의 디자인 기록 / 새로운 아이디어를 기록해요 / Small ideas, / better interfaces. / 매일 조금씩, 더 나은 화면 / 방금 업데이트됨",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "skeleton",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "skeleton",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "combobox",
+      "name": "Combobox",
+      "file": "src/demos/components.tsx",
+      "component": "ComboScene",
+      "purpose": "한글 입력·후보 탐색·선택 확정",
+      "visibleText": "NEXT DESTINATION / 다음 여행은 어디로? / 도시를 입력하거나 목록에서 선택해 보세요. / 여행할 도시 / \"도시 이름을 입력하세요\" / \"도시 목록 열기\" / \"추천 도시\" / 일치하는 도시가 없어요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "combobox",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "combobox",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "data-grid",
+      "name": "Data Grid",
+      "file": "src/demos/components.tsx",
+      "component": "GridScene",
+      "purpose": "셀 탐색·수량 검증·편집·취소",
+      "visibleText": "INVENTORY / 작은 문구점 / 4개 품목 / \"문구 재고 편집\" / {`${row[0]} 수량`} / 방향키 이동 · Enter/F2 편집 · Enter 확정 · Esc 취소",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "data-grid",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "data-grid",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "tooltip",
+      "name": "Tooltip",
+      "file": "src/demos/essentials.tsx",
+      "component": "TooltipScene",
+      "purpose": "호버·포커스·Esc와 터치 도움말",
+      "visibleText": "QUICK HELP / 나중에 다시 볼 노트 / 보관 버튼에 마우스를 올리거나 / 키보드로 포커스를 옮겨보세요. / 보관하기 / 도움말 / 보관한 노트는 삭제되지 않아요. 같은 버튼을 다시 누르면 보관을 취소할 수 있어요. / 노트를 보관했어요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "tooltip",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "tooltip",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "popover",
+      "name": "Popover",
+      "file": "src/demos/essentials.tsx",
+      "component": "PopoverScene",
+      "purpose": "비모달 보기 설정·외부 클릭·Esc",
+      "visibleText": "보기 설정 / 목록의 간격을 선택하세요. / 표시 밀도 / 닫기 / 적용 / MY NOTES / 프로젝트 노트 / 보기 설정 / ▤",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "popover",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "popover",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "toast",
+      "name": "Toast",
+      "file": "src/demos/essentials.tsx",
+      "component": "ToastScene",
+      "purpose": "완료 알림·닫기·시간 정지·알림 기록",
+      "visibleText": "SAVE & FEEDBACK / 디자인 노트 / 새로운 아이디어를 기록했어요. / 저장 완료 알림 / 저장 실패 보기 / 알림은 5초 뒤 사라져요. 마우스·포커스가 알림 안에 있으면 시간을 멈춥니다. / 노트를 저장하지 못했어요. / 작성한 내용은 남아 있어요. 다시 저장해 주세요. / 다시 저장 / 최근 알림 / 아직 알림이 없어요. / ✓ / \"알림 닫기\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "toast",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "toast",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "tabs",
+      "name": "Tabs",
+      "file": "src/demos/essentials.tsx",
+      "component": "TabsScene",
+      "purpose": "자동·수동 활성화와 방향키 탐색",
+      "visibleText": "PROJECT SPACE / 우리 팀 프로젝트 / 수동 활성화 (Enter로 전환) / \"프로젝트 정보\" / 좌우 방향키로 탐색 ·",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "tabs",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "tabs",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "select",
+      "name": "Select",
+      "file": "src/demos/essentials.tsx",
+      "component": "SelectScene",
+      "purpose": "목록과 같은 선택 패널·키보드·필수값 오류·적용",
+      "visibleText": "DIGEST / 요약 주기 설정 / 정해진 목록에서 한 값을 선택해요. / 요약 주기 / 초기화 / 설정 적용",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "select",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "select",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "switch",
+      "name": "Switch",
+      "file": "src/demos/essentials.tsx",
+      "component": "SwitchScene",
+      "purpose": "설정 전환·저장 대기·실패 원복",
+      "visibleText": "PREFERENCES / 이메일 알림 설정 / 설정은 전환한 뒤 모의 저장됩니다. / 이메일 알림 / 새 댓글과 프로젝트 소식을 받아요. / 저장 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "switch",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "switch",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "checkbox",
+      "name": "Checkbox",
+      "file": "src/demos/essentials.tsx",
+      "component": "CheckboxScene",
+      "purpose": "다중 선택·전체 선택·부분 선택",
+      "visibleText": "예제 유형 / 소식 복수 선택 / 필수·선택 동의 / 동의하고 계속",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "checkbox",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "checkbox",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "radio-group",
+      "name": "Radio Group",
+      "file": "src/demos/essentials.tsx",
+      "component": "RadioScene",
+      "purpose": "배타적 선택·필수 오류·선택 초기화",
+      "visibleText": "DELIVERY / 배송 방법 선택 / 두 방법 중 한 가지만 선택하세요. / 배송 방법 / 선택 초기화 / 선택 확인",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "radio-group",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "radio-group",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "button",
+      "name": "Button",
+      "file": "src/demos/foundations.tsx",
+      "component": "ButtonScene",
+      "purpose": "실행·중복 차단·저장 성공과 실패",
+      "visibleText": "\"디자인 노트 저장\" / 새로운 아이디어를 기록했어요. / 저장 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "button",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "button",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "icon-button",
+      "name": "Icon Button",
+      "file": "src/demos/foundations.tsx",
+      "component": "IconButtonScene",
+      "purpose": "아이콘 이름·도구 실행·보관 취소",
+      "visibleText": "\"노트 도구 모음\" / \"링크 복사\" / \"보관하기\" / {isArchived ? \"보관 완료\" : \"보관하기\"} / \"공유하기\" / 공유하기 / \"공유 목록 닫기\" / × / 공유할 서비스를 선택하세요. / 링크 복사 실패 모의 / 체험용 목록 · 실제 게시 없음 / 보관 취소",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "icon-button",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "icon-button",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "toggle-button",
+      "name": "Toggle Button",
+      "file": "src/demos/foundations.tsx",
+      "component": "ToggleButtonScene",
+      "purpose": "고정 이름·눌림 상태·독립 서식 전환",
+      "visibleText": "\"텍스트 서식\" / \"문자 서식\" / 굵게 / 기울임 / 좋은 화면은 작은 선택에서 시작됩니다. / ·",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "toggle-button",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "toggle-button",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "segmented-control",
+      "name": "Segmented Control",
+      "file": "src/demos/foundations.tsx",
+      "component": "SegmentedScene",
+      "purpose": "분할 선택·라디오 키보드·요금 비교",
+      "visibleText": "\"결제 주기 선택\" / 청구 주기 / / / 예시 요금 · 실제 결제는 진행하지 않아요. / 을 선택했어요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "segmented-control",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "segmented-control",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "text-field",
+      "name": "Text Field",
+      "file": "src/demos/foundations.tsx",
+      "component": "TextFieldScene",
+      "purpose": "라벨·한 줄 입력·길이 오류·저장",
+      "visibleText": "\"프로젝트 이름\" / 플로팅 라벨 / 필수 입력 / {floating ? \" \" : \"예: 디자인 팀\"} / 이름 ( / ) / · 어떤 프로젝트인지 알아볼 수 있게 적으세요. / 이름 저장",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "text-field",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "text-field",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "textarea",
+      "name": "Textarea",
+      "file": "src/demos/foundations.tsx",
+      "component": "TextareaScene",
+      "purpose": "여러 줄 입력·문자 수·범위 오류",
+      "visibleText": "\"검토 의견 남기기\" / 검토 의견 (필수) / 10~200자 · Enter는 줄바꿈입니다. / 의견 저장",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "textarea",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "textarea",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "search-field",
+      "name": "Search Field",
+      "file": "src/demos/foundations.tsx",
+      "component": "SearchFieldScene",
+      "purpose": "한글 조합·검색 중·무결과·조회 실패",
+      "visibleText": "\"UI 노트 검색\" / \"예시 노트 검색\" / 검색어 / \"예: 모달\" / 검색 / 검색 예시: / 모달 · 하단 · 접이식 · 검색형 / 이 체험은 샘플 노트 4개에서 검색합니다. 예시 단어를 입력하고 Enter 또는 검색 버튼을 누르세요. / 검색 초기화 / 조회 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "search-field",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "search-field",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "slider",
+      "name": "Slider",
+      "file": "src/demos/foundations.tsx",
+      "component": "SliderScene",
+      "purpose": "범위·단계·방향키·정확한 숫자 입력",
+      "visibleText": "\"음량 조절\" / 음량 / % / 0% / 100% / 정확한 값 입력 / 값 적용 / 방향키·Home·End 또는 숫자 입력으로 조절해요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "slider",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "slider",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "breadcrumb",
+      "name": "Breadcrumb",
+      "file": "src/demos/foundations.tsx",
+      "component": "BreadcrumbScene",
+      "purpose": "계층 경로·상위 이동·현재 위치",
+      "visibleText": "\"현재 위치 경로\" / \"현재 위치\" / ▤ / 상위 경로를 누르면 해당 위치로 이동해요. / 예시 경로 복원",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "breadcrumb",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "breadcrumb",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "pagination",
+      "name": "Pagination",
+      "file": "src/demos/foundations.tsx",
+      "component": "PaginationScene",
+      "purpose": "페이지 이동·현재 페이지·처음과 끝",
+      "visibleText": "\"프로젝트 노트 목록\" / 페이지 · 전체 9개 / \"결과 페이지\" / 이전 / 이전 / {`${n}페이지`} / 다음 / 다음 / / 3페이지",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "pagination",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "pagination",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "disclosure",
+      "name": "Disclosure",
+      "file": "src/demos/foundations.tsx",
+      "component": "DisclosureScene",
+      "purpose": "네이티브 details·Enter·Space·접기",
+      "visibleText": "\"배송 안내\" / 기본 배송은 2~3일이 걸려요. / 추가 배송 조건 / 도서·산간 지역은 1~2일 더 걸릴 수 있어요. / 추가 배송비는 결제 전에 표시합니다. / 일정이 바뀌면 주문 내역에서 안내합니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "disclosure",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "disclosure",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "inline-alert",
+      "name": "Inline Alert",
+      "file": "src/demos/foundations.tsx",
+      "component": "InlineAlertScene",
+      "purpose": "지속 안내·성공·주의·실패·재시도",
+      "visibleText": "\"작업 영역의 안내\" / \"알림 상태 선택\" / 다시 시도 / 재시도도 실패 / 관련 작업 가까이에 남아 있는 메시지예요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "inline-alert",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "inline-alert",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "floating-action-button",
+      "name": "Floating Action Button",
+      "file": "src/demos/patterns.tsx",
+      "component": "FabScene",
+      "purpose": "화면의 주요 행동을 떠 있는 버튼으로 빠르게 실행해요.",
+      "visibleText": "새 / 만들기 / 이름 / 취소 / 만들기 / \"나의 아이디어\" / \"액션 버튼 형태\" / 단일 버튼 / 펼침 버튼 / {`${note.name} 삭제`} / 아직 항목이 없어요. 아래 버튼으로 추가하세요. / {\n            speed\n              ? showActions\n                ? \"추가 메뉴 닫기\"\n                : \"추가 메뉴 열기\"\n              : \"새 노트 만들기\"\n          } / \"추가할 항목\" / 새 노트 / 새 체크리스트 / 삭제 되돌리기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "floating-action-button",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "floating-action-button",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "date-picker",
+      "name": "Date Picker (Single)",
+      "file": "src/demos/patterns.tsx",
+      "component": "DatePickerScene",
+      "purpose": "달력과 직접 입력으로 조건에 맞는 날짜를 골라요.",
+      "visibleText": "",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "date-picker",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "date-picker",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "date-range-picker",
+      "name": "Date Picker (Range)",
+      "file": "src/demos/patterns.tsx",
+      "component": "DateRangePickerScene",
+      "purpose": "한 달력에서 시작일과 마감일을 골라 기간을 선택해요.",
+      "visibleText": "\"여행 기간 선택\" / 2026년 11~12월 · 최소 1박 · 주말 선택 가능 / 시작일 / 마감일 / 여행 기간 / \"이전 달\" / 이전 달 / 2026년 / 월 / \"다음 달\" / 다음 달 / 방향키 이동 · PageUp/Down 월 이동 / 선택 취소 / 기간 적용",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "date-range-picker",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "date-range-picker",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "file-upload",
+      "name": "File Upload",
+      "file": "src/demos/patterns.tsx",
+      "component": "FileUploadScene",
+      "purpose": "자료를 선택하고 형식·용량·전송 상태를 확인해요.",
+      "visibleText": "\"자료 파일 첨부\" / ⇧ / 첨부 파일 선택 / PDF·PNG·JPG · 2MB 이하 · 로컬 전송 모의 / 이미지를 표시할 수 없어요. 다른 이미지로 교체하거나 삭제하세요. / 파일 교체 / \"첨부 진행률\" / 전송 실패 모의 / 전송 시작 / 전송 취소 / 파일 지우기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "file-upload",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "file-upload",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "navigation-drawer",
+      "name": "Navigation Drawer",
+      "file": "src/demos/patterns.tsx",
+      "component": "DrawerScene",
+      "purpose": "화면 옆에서 탐색 메뉴를 열고 목적지로 이동해요.",
+      "visibleText": "{modal ? \"작업 공간 메뉴\" : \"고정 작업 공간 메뉴\"} / {effective === \"rail\" && !modal ? label : undefined} / {label} / 현재 문서의 관련 자료를 확인합니다. 배경 조작을 막지 않는 보조 패널입니다. / 탐색 메뉴 닫기 / \"디자인 작업 공간\" / 패널 형태 / 모달 탐색 드로어 / 고정 사이드바 / 아이콘 축약 / 보조 정보 패널 / 탐색 메뉴 열기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "navigation-drawer",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "navigation-drawer",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "bottom-navigation",
+      "name": "Bottom Navigation",
+      "file": "src/demos/patterns.tsx",
+      "component": "BottomNavScene",
+      "purpose": "화면 아래에서 주요 목적지를 오가며 맥락을 유지해요.",
+      "visibleText": "\"나의 노트 앱\" / 이어 쓰는 메모 / 다른 화면에 다녀와도 입력을 유지해요. / \"주요 화면\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "bottom-navigation",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "bottom-navigation",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "menu-button",
+      "name": "Menu Button",
+      "file": "src/demos/patterns.tsx",
+      "component": "MenuButtonScene",
+      "purpose": "버튼 하나로 관련 동작 메뉴를 펼치고 실행해요.",
+      "visibleText": "\"노트 동작 메뉴\" / 동작 메뉴 / \"노트 동작\" / 사본 / 개 / 보관 취소 / 노트 열기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "menu-button",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "menu-button",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "stepper",
+      "name": "Stepper",
+      "file": "src/demos/patterns.tsx",
+      "component": "StepperScene",
+      "purpose": "여러 단계의 현재 위치와 완료 여부를 확인해요.",
+      "visibleText": "\"프로젝트 만들기\" / \"작성 단계\" / 다시 편집 / 프로젝트를 만들었어요. / · / 새로 작성 / 프로젝트 이름 / 공개 범위 / 프로젝트 이름 / 공개 범위 / 이전 단계",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "stepper",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "stepper",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "card",
+      "name": "Card",
+      "file": "src/demos/patterns.tsx",
+      "component": "CardScene",
+      "purpose": "관련 정보와 행동을 하나의 묶음으로 읽고 열어요.",
+      "visibleText": "\"추천 디자인 노트\" / 접근성 점검 노트 / 키보드로 모든 행동에 접근하고 오류를 문장으로 설명하는지 확인하세요. / 카드로 돌아가기 / UI NOTES / 디자인 · 5분 읽기 / 접근성 점검 노트 / 작은 개선으로 더 많은 사용자가 편하게 이용하게 만들어요. / \"노트 저장\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "card",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "card",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "list",
+      "name": "List",
+      "file": "src/demos/patterns.tsx",
+      "component": "ListScene",
+      "purpose": "반복되는 정보를 행으로 정리하고 개별 항목을 다뤄요.",
+      "visibleText": "\"검토할 문서\" / 완료 항목 숨기기 / ▤ / {`${note} 완료 표시`} / 남은 검토 문서가 없어요. / 완료 문서를 다시 보려면 숨기기를 해제하세요. / 전체 문서 보기 / 선택한 문서의 상세 내용입니다. 목록의 완료 표시는 별도로 변경하세요. / 전체 3개 · 완료 / 개 · 표시 / 개",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "list",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "list",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "alert-dialog",
+      "name": "Alert Dialog",
+      "file": "src/demos/patterns.tsx",
+      "component": "AlertDialogScene",
+      "purpose": "중요한 행동의 결과를 설명하고 확실한 응답을 받아요.",
+      "visibleText": "! / 문서를 삭제할까요? / ‘회의 기록’ 한 개를 삭제합니다. 이 예제는 로컬 상태이며 아래에서 되돌릴 수 있어요. / 취소 / \"중요한 삭제 확인\" / 삭제 실패 모의 / 문서 복원 / 문서 삭제 요청",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "alert-dialog",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "alert-dialog",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "progress-bar",
+      "name": "Progress Bar",
+      "file": "src/demos/patterns.tsx",
+      "component": "ProgressScene",
+      "purpose": "전체 작업 중 완료된 비율을 막대와 숫자로 보여줘요.",
+      "visibleText": "\"보고서 생성\" / ▤ / 진행률 표현 / 선형 / 원형 / 나란히 비교 / 보고서 생성 진행률 / \"보고서 생성 진행률\" / \"원형 보고서 진행률\" / % / % / 60%에서 실패 모의 / 보고서 생성 시작 / 생성 취소",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "progress-bar",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "progress-bar",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "loading-spinner",
+      "name": "Loading Spinner",
+      "file": "src/demos/patterns.tsx",
+      "component": "SpinnerScene",
+      "purpose": "완료 비율을 모를 때 작업 중임을 움직임으로 알려줘요.",
+      "visibleText": "\"최근 노트 불러오기\" / 오늘의 디자인 기록 / 예시 조회 결과 / 노트 불러오기 / 조회 취소 / 첫 노트 만들기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "loading-spinner",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "loading-spinner",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "tree-view",
+      "name": "Tree View",
+      "file": "src/demos/advanced.tsx",
+      "component": "TreeScene",
+      "purpose": "폴더를 펼쳐 계층을 탐색하고 문서를 선택해요.",
+      "visibleText": "\"프로젝트 문서\" / \"문서 계층\" / 방향키로 탐색 · Enter로 선택 · 펼침과 선택은 구분해요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "tree-view",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "tree-view",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "carousel",
+      "name": "Carousel",
+      "file": "src/demos/advanced.tsx",
+      "component": "CarouselScene",
+      "purpose": "이전·다음으로 콘텐츠를 넘겨 순서대로 살펴봐요.",
+      "visibleText": "\"디자인 읽을거리\" / \"추천 읽을거리\" / {`${current + 1} / 3`} / 이전 / \"슬라이드 위치\" / {`슬라이드 ${i + 1} 보기`} / 다음 / / 3 ·",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "carousel",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "carousel",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "data-table",
+      "name": "Data Table",
+      "file": "src/demos/advanced.tsx",
+      "component": "DataTableScene",
+      "purpose": "행과 열의 관계로 자료를 읽고 조건별 결과를 확인해요.",
+      "visibleText": "\"프로젝트 비용 현황\" / 표 유형 / 비용 읽기 표 / 플랜 비교 표 / 조회 월 / 전체 / 11월 / 12월 / 10월 · 자료 없음 / 조회 적용 / 조회 실패 모의 / 프로젝트 비용 · 읽기용 표 / \"프로젝트 이름 정렬\" / 프로젝트 / 담당 / \"비용 정렬\" / 비용 / 보기 / 원 / {`${r.name} 상세`} / 상세 / 이 기간의 자료가 없어요. 다른 월을 선택하세요. / 합계 / 건 / 원 / 예제 플랜 비교 · 기능별 제공 여부 / 항목 / 개인 / 팀 / 비즈니스 / 미제공: 지원하지 않음 · 확인 필요: 아직 제공 여부를 확인하지 못함. 빈칸이나 같은 대시로 묶지 않습니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "data-table",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "data-table",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "snackbar",
+      "name": "Snackbar",
+      "file": "src/demos/advanced.tsx",
+      "component": "SnackbarScene",
+      "purpose": "짧은 작업 결과를 알리고 되돌리기 행동을 제공해요.",
+      "visibleText": "\"노트 보관\" / 노트 보관 / 보관함에서 복원 / 노트를 보관했어요. / 실행 취소 / \"알림 닫기\" / 6초 후 닫힘 · 알림에 마우스나 초점이 있으면 잠시 유지해요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "snackbar",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "snackbar",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "empty-state",
+      "name": "Empty State",
+      "file": "src/demos/advanced.tsx",
+      "component": "EmptyStateScene",
+      "purpose": "첫 사용·필터 무결과·조회 실패에 맞는 다음 행동을 안내해요.",
+      "visibleText": "\"나의 노트\" / \"빈 상태 상황\" / 첫 번째 아이디어 / 다음 작업 메모 / 노트를 다시 불러오는 중이에요. / 재시도 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "empty-state",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "empty-state",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "sorting",
+      "name": "Sorting",
+      "file": "src/demos/advanced.tsx",
+      "component": "SortingScene",
+      "purpose": "이름·금액 순으로 같은 항목의 표시 순서를 바꿔요.",
+      "visibleText": "\"프로젝트 정렬\" / 분류 / 내 담당만 / 정렬 기준 / 해제 / 내 담당 해제 / 원 / 조건에 맞는 항목이 없어요. 조건 칩을 제거하거나 초기화하세요. / 조건·정렬 초기화 / · / 개 · 같은 금액은 원래 순서를 유지해요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "sorting",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "sorting",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "filtering",
+      "name": "Filtering",
+      "file": "src/demos/advanced.tsx",
+      "component": "FilteringScene",
+      "purpose": "분류와 담당 조건을 조합해 필요한 항목만 확인해요.",
+      "visibleText": "\"조건으로 노트 찾기\" / 분류 / 내 담당만 / 결과 정렬 / 기본순 / 금액 낮은순 / 금액 높은순 / 이름순 / 조회 실패 모의 / 조건·정렬 초기화 / 해제 / 내 담당 해제 / · / · / 원 / 조건에 맞는 항목이 없어요. / 필터 초기화 / 개 결과 · 적용한 조건을 함께 표시해요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "filtering",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "filtering",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "load-more",
+      "name": "Load More",
+      "file": "src/demos/advanced.tsx",
+      "component": "LoadMoreScene",
+      "purpose": "기존 목록을 유지한 채 다음 항목을 추가로 불러와요.",
+      "visibleText": "\"읽을거리 더 보기\" / 추가 조회 실패 모의 / 불러오기 취소 / 처음으로 / / 6개 / 읽을거리 본문 / 설명 닫기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "load-more",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "load-more",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "drag-and-drop",
+      "name": "Drag and Drop",
+      "file": "src/demos/advanced.tsx",
+      "component": "DragDropScene",
+      "purpose": "항목을 끌거나 이동 버튼으로 원하는 순서를 만들어요.",
+      "visibleText": "\"작업 우선순위\" / {`${task.name} 위로 이동`} / 위로 / {`${task.name} 아래로 이동`} / 아래로 / 순서 초기화",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "drag-and-drop",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "drag-and-drop",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "responsive-layout",
+      "name": "Responsive Layout",
+      "file": "src/demos/advanced.tsx",
+      "component": "ResponsiveScene",
+      "purpose": "같은 콘텐츠를 실제 사용 가능한 너비에 맞게 재배치해요.",
+      "visibleText": "\"폭에 따라 달라지는 배치\" / \"컨테이너 폭\" / 넓게 / 좁게 / 나의 작업 공간 / 필요한 정보를 같은 순서로 보여줘요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "responsive-layout",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "responsive-layout",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "sticky-header",
+      "name": "Sticky Header",
+      "file": "src/demos/advanced.tsx",
+      "component": "StickyHeaderScene",
+      "purpose": "문서를 스크롤해도 제목이 영역 상단에 남아 있어요.",
+      "visibleText": "\"스크롤에 남는 제목\" / 헤더 고정 / 아래로 읽을 때 헤더 숨기기 / 중간으로 이동 / 맨 위로 / \"문서 스크롤 영역\" / UI 가이드 / 문서 목차 / . / 문서를 읽는 동안 제목과 현재 맥락을 확인합니다. 고정 요소는 이 스크롤 영역 안에서만 유지됩니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "sticky-header",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "sticky-header",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "easing",
+      "name": "Easing",
+      "file": "src/demos/advanced.tsx",
+      "component": "EasingScene",
+      "purpose": "같은 거리와 시간에서 움직임의 중간 속도를 비교해요.",
+      "visibleText": "\"같은 시간, 다른 속도\" / 속도 곡선 / % / 이동 시작 / 초기화",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "easing",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "easing",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "magnetic-button",
+      "name": "Magnetic Button",
+      "file": "src/demos/effects.tsx",
+      "component": "MagneticButtonScene",
+      "purpose": "버튼이 커서 쪽으로 조금 이동해 주요 행동을 강조해요.",
+      "visibleText": "\"가까이 오면 끌리는 버튼\" / 버튼 눌러보기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "실제 프로젝트를 열지 않는 효과 버튼을 버튼 눌러보기로 변경.",
+      "runtimeChecks": [
+        {
+          "id": "magnetic-button",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "magnetic-button",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "PC1024/모바일360의 React/HTML 자연 흐름 검증"
+    },
+    {
+      "id": "image-trail",
+      "name": "Image Trail",
+      "file": "src/demos/effects.tsx",
+      "component": "ImageTrailScene",
+      "purpose": "커서가 지나간 자리에 이미지가 잠시 남았다 사라져요.",
+      "visibleText": "\"움직임을 따라 남는 장면\" / COLLECT / MOMENTS. / 포인터가 충분히 이동할 때만 장면을 남기며 0.85초 뒤 지워요. 최대 8개만 유지합니다. / 트레일 체험",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "image-trail",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "image-trail",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "hover-reveal",
+      "name": "Hover Reveal",
+      "file": "src/demos/effects.tsx",
+      "component": "HoverRevealScene",
+      "purpose": "제목에 마우스나 초점을 두면 연결된 이미지가 나타나요.",
+      "visibleText": "\"제목 옆으로 드러나는 이미지\" / {`${n} 미리보기`} / 0 / 제목에 마우스·Tab 초점을 두거나 터치하면 해당 이미지가 나타나요. 제목은 항상 읽을 수 있어요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "hover-reveal",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "hover-reveal",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "blend-cursor",
+      "name": "Blend Mode Cursor",
+      "file": "src/demos/effects.tsx",
+      "component": "BlendCursorScene",
+      "purpose": "커서 장식이 겹치는 부분의 배경과 글자 색을 반전해요.",
+      "visibleText": "\"겹치는 색을 반전하는 커서\" / DESIGN / IN CONTRAST. / 흰 원이 글자·배경과 겹치는 곳만 difference 혼합으로 반전돼요. 실제 시스템 커서는 유지합니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "blend-cursor",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "blend-cursor",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "spotlight",
+      "name": "Spotlight",
+      "file": "src/demos/effects.tsx",
+      "component": "SpotlightScene",
+      "purpose": "어두운 이미지 위에서 포인터 주변을 밝게 비춰요.",
+      "visibleText": "\"포인터를 따라 비추는 빛\" / FIND YOUR / QUIET PLACE. / 가려진 사진 위에서 빛을 움직여 보세요. 제목과 조작 안내는 어두운 마스크 위에 항상 표시합니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "spotlight",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "spotlight",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "tilt-card",
+      "name": "Tilt Card",
+      "file": "src/demos/effects.tsx",
+      "component": "TiltCardScene",
+      "purpose": "커서 위치에 맞춰 카드가 입체적으로 기울어져요.",
+      "visibleText": "\"포인터 방향으로 기우는 카드\" / {saved ? \"여행 기록 저장 해제\" : \"여행 기록 저장\"} / 느리게 걷는 여행",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "tilt-card",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "tilt-card",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "cursor-label",
+      "name": "Cursor Label",
+      "file": "src/demos/effects.tsx",
+      "component": "CursorLabelScene",
+      "purpose": "커서 옆 라벨로 클릭하면 할 수 있는 행동을 알려줘요.",
+      "visibleText": "\"다음 행동을 설명하는 커서 라벨\" / {\n            opened\n              ? \"해안의 기록 프로젝트 소개 닫기\"\n              : \"해안의 기록 프로젝트 보기\"\n          } / VIEW / \"해안의 기록 프로젝트 소개\" / 해안의 기록 / 바다와 산책로를 담은 여행 사진 프로젝트입니다. 느리게 걷는 해안의 풍경을 기록했어요. / 커서 라벨은 보충 설명입니다. 키보드·모바일에서도 카드에 적힌 ‘프로젝트 보기’ 버튼으로 같은 행동을 실행할 수 있어요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "프로젝트 소개를 열었다는 문구만 바꾸던 동작을 실제 소개 내용의 열기/닫기로 변경.",
+      "runtimeChecks": [
+        {
+          "id": "cursor-label",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "cursor-label",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "PC1024/모바일360의 React/HTML 자연 흐름 검증"
+    },
+    {
+      "id": "ripple",
+      "name": "Ripple",
+      "file": "src/demos/effects.tsx",
+      "component": "RippleScene",
+      "purpose": "버튼을 누른 자리에서 물결이 퍼져 입력을 확인시켜요.",
+      "visibleText": "\"누른 자리에서 퍼지는 물결\" / 물결 효과 보기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "실제 저장하지 않는 효과 버튼을 물결 효과 보기로 변경.",
+      "runtimeChecks": [
+        {
+          "id": "ripple",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "ripple",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "PC1024/모바일360의 React/HTML 자연 흐름 검증"
+    },
+    {
+      "id": "cursor-trail",
+      "name": "Cursor Trail",
+      "file": "src/demos/effects.tsx",
+      "component": "CursorTrailScene",
+      "purpose": "포인터 뒤를 작은 점들이 지연되어 따라와요.",
+      "visibleText": "\"포인터 뒤를 따라오는 꼬리\" / FOLLOW / THE FLOW. / 큰 점이 포인터 위치를 따라오고 작은 점은 지연되어 이어져요. 영역을 벗어나면 꼬리를 지웁니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "cursor-trail",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "cursor-trail",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "masonry",
+      "name": "Masonry",
+      "file": "src/demos/effects.tsx",
+      "component": "MasonryScene",
+      "purpose": "서로 다른 비율의 이미지를 열마다 쌓아 보여줘요.",
+      "visibleText": "\"서로 다른 비율의 갤러리\" / 열 수 전환 / ·",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "masonry",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "masonry",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "lightbox",
+      "name": "Lightbox",
+      "file": "src/demos/effects.tsx",
+      "component": "LightboxScene",
+      "purpose": "썸네일을 누르면 배경을 어둡게 하고 크게 보여줘요.",
+      "visibleText": "\"사진을 크게 살펴보기\" / {`${artNames[i]} 크게 보기`} / / 3 · 크게 보기 / 사진 선택 → 좌우 이동 → 닫기·Esc로 원래 사진에 돌아와요. / \"확대 사진 닫기\" / 닫기 / \"이전 사진\" / 이전 / / 3 / \"다음 사진\" / 다음",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "lightbox",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "lightbox",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "before-after-slider",
+      "name": "Before/After Slider",
+      "file": "src/demos/effects.tsx",
+      "component": "BeforeAfterScene",
+      "purpose": "한 장면 위에서 경계를 움직여 전후 차이를 비교해요.",
+      "visibleText": "\"한 장면의 보정 전·후 비교\" / 보정 전 / 보정 후 / \"보정 전 이미지 표시 비율\" / 보정 전 / % · 보정 후 / % — 핸들을 끌거나 방향키로 1%, Home·End로 양 끝을 비교하세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "before-after-slider",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "before-after-slider",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "ken-burns",
+      "name": "Ken Burns Effect",
+      "file": "src/demos/effects.tsx",
+      "component": "KenBurnsScene",
+      "purpose": "정지 사진을 천천히 확대·이동해 장면에 흐름을 더해요.",
+      "visibleText": "\"사진 안에서 천천히 이동\" / A SLOW JOURNEY / 머물러 보는 풍경 / 같은 사진을 최대 1.22배 확대하고 시점을 천천히 이동해요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "ken-burns",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "ken-burns",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "image-magnifier",
+      "name": "Image Magnifier",
+      "file": "src/demos/effects.tsx",
+      "component": "MagnifierScene",
+      "purpose": "사진 전체를 유지하면서 포인터 주변을 확대해 보여줘요.",
+      "visibleText": "\"원하는 부분을 확대하는 돋보기\" / 확대 배율 / 배 / 중앙 돋보기 / 터치는 이미지 위를 움직이고, 키보드는 중앙 돋보기와 배율을 사용하세요. 작은 화면에서 렌즈가 잘리는 부분은 사진 경계입니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "image-magnifier",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "image-magnifier",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "image-accordion",
+      "name": "Image Accordion",
+      "file": "src/demos/effects.tsx",
+      "component": "ImageAccordionScene",
+      "purpose": "선택한 사진을 넓히고 다른 사진은 좁게 남겨요.",
+      "visibleText": "\"선택한 장면에 공간을 더하기\" / 0 / 선택됨 — 마우스·Tab·터치 모두 같은 장면을 펼칠 수 있어요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "image-accordion",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "image-accordion",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "image-hotspot",
+      "name": "Image Hotspot",
+      "file": "src/demos/effects.tsx",
+      "component": "ImageHotspotScene",
+      "purpose": "사진 위 번호를 눌러 해당 요소의 설명을 확인해요.",
+      "visibleText": "\"사진 속 요소에 설명 붙이기\" / \"설명 표시 방식\" / {[\"의자 설명\", \"테이블 설명\", \"창 설명\"][i]} / \"지점 설명\" / \"말풍선 닫기\" / 설명 닫기 / 지점 위에 마우스·Tab 초점을 두면 말풍선이 나타나요. 클릭·터치로 고정하고 다시 누르기·닫기·Esc·바깥 클릭으로 닫아요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "image-hotspot",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "image-hotspot",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "halftone",
+      "name": "Halftone",
+      "file": "src/demos/effects.tsx",
+      "component": "HalftoneScene",
+      "purpose": "이미지의 명암을 크고 작은 점으로 바꿔 표현해요.",
+      "visibleText": "\"명암을 크고 작은 점으로\" / \"밝기에 따라 점 크기가 달라지는 공간 이미지\" / 점 간격 / \"하프톤 점 간격\" / px / 원본 밝기를 읽어 어두운 부분은 큰 점, 밝은 부분은 작은 점으로 그립니다. 이미지 속 필수 정보는 설명 텍스트로도 제공하세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "halftone",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "halftone",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "mesh-gradient",
+      "name": "Mesh Gradient",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "MeshGradientScene",
+      "purpose": "여러 위치의 색이 부드럽게 섞이며 배경의 분위기를 만들어요.",
+      "visibleText": "\"부드럽게 섞이는 색면\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "mesh-gradient",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "mesh-gradient",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "AuroraScene",
+      "purpose": "넓은 빛의 띠가 천천히 휘고 겹치며 움직여요.",
+      "visibleText": "\"커튼처럼 일렁이는 빛\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "aurora",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "aurora",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "grain",
+      "name": "Grain",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "GrainScene",
+      "purpose": "배경 위에 고운 노이즈를 얹어 종이 같은 질감을 더해요.",
+      "visibleText": "\"표면에 더하는 미세한 질감\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "grain",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "grain",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "dot-grid",
+      "name": "Dot Grid",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "DotGridScene",
+      "purpose": "작은 점을 규칙적으로 배치해 화면의 기준감을 만들어요.",
+      "visibleText": "\"일정한 간격으로 놓인 점\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "dot-grid",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "dot-grid",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "beams",
+      "name": "Beams",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "BeamsScene",
+      "purpose": "가느다란 선 위로 짧은 빛줄기가 지나가요.",
+      "visibleText": "\"선을 따라 흐르는 빛줄기\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "beams",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "beams",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "blob",
+      "name": "Blob",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "BlobScene",
+      "purpose": "또렷한 덩어리가 모양을 바꾸며 천천히 움직여요.",
+      "visibleText": "\"윤곽을 바꾸는 유기적인 덩어리\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "blob",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "blob",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "glow-orb",
+      "name": "Glow Orb",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "GlowOrbScene",
+      "purpose": "흐릿한 빛 덩어리가 경계 없이 섞이며 움직여요.",
+      "visibleText": "\"경계 없이 번지는 빛의 구\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "glow-orb",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "glow-orb",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "particles",
+      "name": "Particles",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "ParticlesScene",
+      "purpose": "작은 입자들이 서로 다른 위치에서 가볍게 떠다녀요.",
+      "visibleText": "\"가볍게 떠다니는 작은 입자\" / 입자 용도 / 지속 부유 배경 / 한 번만 축하하기 / 작업 완료 · 축하",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "particles",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "particles",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "starfield",
+      "name": "Starfield",
+      "file": "src/demos/backgrounds.tsx",
+      "component": "StarfieldScene",
+      "purpose": "별이 중심에서 바깥으로 커지며 다가와 깊이감을 만들어요.",
+      "visibleText": "\"앞으로 다가오는 별의 깊이\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "starfield",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "starfield",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "badge",
+      "name": "Badge",
+      "file": "src/demos/expansion.tsx",
+      "component": "BadgeScene",
+      "purpose": "숫자·상태 표시",
+      "visibleText": "\"숫자로 알려주는 알림\" / \"알림 3개 확인\" / 3 / 내 알림 / 알림 버튼 옆에서 미확인 개수를 확인해요. / 승인 대기 / 알림 추가 / 1개 읽기 / 모두 읽기 / 0개도 표시 / 미확인 알림 3개",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "badge",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "badge",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "chip-tag",
+      "name": "Chip / Tag",
+      "file": "src/demos/expansion.tsx",
+      "component": "ChipScene",
+      "purpose": "선택·제거 가능한 작은 항목",
+      "visibleText": "\"작은 항목의 세 가지 역할\" / 사용 형태 / 선택 칩 / 삭제 가능한 칩 / 최대 2개 선택 / 읽기 전용 태그 / 기획 / 디자인 / 개발 / 선택 0개 / 선택·삭제 초기화",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "chip-tag",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "chip-tag",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "avatar",
+      "name": "Avatar",
+      "file": "src/demos/expansion.tsx",
+      "component": "AvatarScene",
+      "purpose": "사용자 식별 이미지",
+      "visibleText": "\"함께 만드는 사람들\" / \"민지 프로필\" / 민지 / 민지 / 프로덕트 디자이너 / 민지 / 서준 / 지우 / \"나머지 참여자 3명 보기\" / +3 / 전체 참여자 6명 / \"참여자 목록 닫기\" / 사진 / 사진 실패 / 정보 없음 / 참여자 그룹 / 이미지와 이름으로 사용자를 구분해요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "avatar",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "avatar",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "command-palette",
+      "name": "Command Palette",
+      "file": "src/demos/expansion.tsx",
+      "component": "CommandScene",
+      "purpose": "검색으로 실행하는 명령창",
+      "visibleText": "\"찾아서 바로 실행하기\" / 명령이나 페이지 검색 / ⌘K / 예: 디자인, 설정, 새 문서 · Ctrl+K / ⌘K / 명령 팔레트 / \"명령 팔레트 닫기\" / 검색어 / \"예: 디자인, 설정, 새 문서\" / 0자 · 0 byte (UTF-8) / \"실행할 명령\" / 일치하는 명령이 없어요. 검색어를 바꿔보세요. / 방향키로 고르고 Enter로 실행하세요. / 다시 실행 / 다음 실행 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "command-palette",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "command-palette",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "context-menu",
+      "name": "Context Menu",
+      "file": "src/demos/expansion.tsx",
+      "component": "ContextScene",
+      "purpose": "대상에 맞춰 여는 작업 메뉴",
+      "visibleText": "\"대상에 맞는 작업 메뉴\" / \"디자인 노트 작업 대상\" / 이번 주 디자인 노트 / 우클릭 · Shift+F10 · 더보기 / \"노트 작업 메뉴\" / \"노트 작업\" / 사본 복사 / 이름 변경 / 보관하기 / 보관 권한 없음 모의 / 노트 이름 / 0 / 30자 · 0 byte (UTF-8) / 이름 저장 / 취소 / 보관 취소 / 행을 우클릭하거나 더보기 버튼을 누르세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "context-menu",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "context-menu",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "split-button",
+      "name": "Split Button",
+      "file": "src/demos/expansion.tsx",
+      "component": "SplitButtonScene",
+      "purpose": "기본 실행과 추가 옵션을 나눈 버튼",
+      "visibleText": "\"바로 저장하거나 옵션 고르기\" / 새로운 서비스 아이디어 / 기본 동작과 추가 작업을 구분해 보세요. / 저장 / \"추가 저장 옵션\" / \"저장 옵션\" / 다른 이름으로 저장 / 사본 저장 / 다음 저장 실패 모의 / 저장은 바로 실행하고, 화살표는 추가 옵션만 열어요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "split-button",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "split-button",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "password-field",
+      "name": "Password Field",
+      "file": "src/demos/expansion.tsx",
+      "component": "PasswordScene",
+      "purpose": "비밀번호 표시·숨김 입력",
+      "visibleText": "\"새 비밀번호 설정\" / 입력 용도 / 새 비밀번호 설정 / 로그인 / 비밀번호 / (필수) / 연습용 값 Travel2026!을 입력해 보세요. / \"비밀번호 표시\" / 표시 / ○ 8자 이상 / ○ 영문 포함 / ○ 숫자 포함 / 0자 · 0 byte (UTF-8) / 조건 확인",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "password-field",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "password-field",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "otp-input",
+      "name": "OTP / PIN Input",
+      "file": "src/demos/expansion.tsx",
+      "component": "OtpScene",
+      "purpose": "한 번 받은 인증번호 입력",
+      "visibleText": "\"인증번호 확인\" / 6자리 인증번호 / 예제 코드: 123456 · 실제 문자 발송 없음 / · / \"6자리 인증번호\" / 0 / 6자 · 0 byte (UTF-8) / 유효 시간 2:00 / 인증 확인 / 인증번호 재전송",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "otp-input",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "otp-input",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "multi-select",
+      "name": "Multi-select / Tag Input",
+      "file": "src/demos/expansion.tsx",
+      "component": "MultiSelectScene",
+      "purpose": "검색으로 여러 값을 선택",
+      "visibleText": "\"함께할 분야 선택\" / 참여 분야 / (최대 3개) / \"예: 디자인, 프론트엔드\" / \"분야 후보\" / 0자 · 0 byte (UTF-8) / 0 / 3개 선택 / 새 태그 허용 / 검색 예시: “디” → 디자인만 표시 · “서울” → 결과 없음",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "multi-select",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "multi-select",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "number-stepper",
+      "name": "Number Stepper",
+      "file": "src/demos/expansion.tsx",
+      "component": "NumberScene",
+      "purpose": "수량 증감과 직접 입력",
+      "visibleText": "\"주문 수량\" / 디자인 노트 · 권당 12,000원 / 1~10개 · 1개씩 증감 · 길게 누르기는 지원하지 않아요. / \"수량 1개 줄이기\" / − / \"수량 1개 늘리기\" / + / 예상 금액 12,000원 / 수량 확인",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "number-stepper",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "number-stepper",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "time-picker",
+      "name": "Time Picker",
+      "file": "src/demos/expansion.tsx",
+      "component": "TimeScene",
+      "purpose": "예약 가능한 시각 선택",
+      "visibleText": "\"상담 시간 예약\" / 예약 시각 / 09:00~18:00 · 30분 간격 · 12시~13시 예약 불가 / \"예: 09:30\" / \"예약 시간 목록\" / 0자 · 0 byte (UTF-8) / \"예약 시간 후보\" / 오전·오후로 표시 / 시간 적용",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "time-picker",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "time-picker",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "rating",
+      "name": "Rating",
+      "file": "src/demos/expansion.tsx",
+      "component": "RatingScene",
+      "purpose": "별점 입력과 평균 평점 표시",
+      "visibleText": "\"이용 경험을 평가해 주세요\" / 예제 유형 / 별점 입력 / 평균 평점 표시 / 평가 변경 불가 / 만족도 (1~5점) / {`${n}점`} / ★ / \"평균 5점 만점에 4.5점, 리뷰 120개\" / ★★★★ / ★ / 아직 평가하지 않았어요. / 평가 지우기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "rating",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "rating",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "notification-center",
+      "name": "Notification Center",
+      "file": "src/demos/expansion.tsx",
+      "component": "NotificationScene",
+      "purpose": "알림 목록 패널",
+      "visibleText": "\"팀의 새로운 소식\" / 알림함 / 3 / \"알림 목록\" / 알림함 / \"알림함 닫기\" / 목록 / 전체 / 미확인만 / 모두 읽음 / 새 알림 조회 / 목록 비우기 / 예제 복원 / 조회 실패 모의 / 알림 5개 · 미확인 3개로 시작합니다. 상세 열기와 읽음 변경을 비교하세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "notification-center",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "notification-center",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "hover-card",
+      "name": "Hover Card",
+      "file": "src/demos/expansion.tsx",
+      "component": "HoverCardScene",
+      "purpose": "대상의 상세 미리보기 카드",
+      "visibleText": "\"누가 만든 문서일까요?\" / 작성자를 떠나기 전에 간단한 프로필을 확인하세요. / 김민지 프로필 미리보기 / \"작성자 프로필 미리보기\" / 민 / 김민지 / \"프로필 미리보기 닫기\" / 프로덕트 디자이너 · 입력 오류와 회복 흐름을 함께 설계해요. / 고정해서 보기 / 프로필 내용 보기 / 마우스를 올리거나 Tab으로 이동하세요. 모바일은 탭, Esc는 닫기입니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "hover-card",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "hover-card",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "inline-edit",
+      "name": "Inline Edit",
+      "file": "src/demos/expansion.tsx",
+      "component": "InlineEditScene",
+      "purpose": "화면 안에서 바로 수정",
+      "visibleText": "\"문서 제목 바로 수정\" / 이번 주 디자인 노트 / \"문서 제목 수정\" / 수정 / 문서 제목 (2~40자) / 0 / 40자 · 0 byte (UTF-8) / 변경 저장 / 취소 / 저장 실패 모의 / Enter로 저장 · Esc로 취소 · 다른 곳을 눌러도 자동 저장하지 않아요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "inline-edit",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "inline-edit",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "infinite-scroll",
+      "name": "Infinite Scroll",
+      "file": "src/demos/expansion.tsx",
+      "component": "InfiniteScrollScene",
+      "purpose": "스크롤로 이어서 불러오기",
+      "visibleText": "\"계속 이어지는 디자인 기록\" / 6 / 18개 / 자동 불러오기 / \"기록 내부 스크롤\" / 다음 6개 불러오기 / 처음부터 / 추가 조회 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "infinite-scroll",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "infinite-scroll",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "swipe-actions",
+      "name": "Swipe Actions",
+      "file": "src/demos/expansion.tsx",
+      "component": "SwipeActionsScene",
+      "purpose": "행을 밀어 실행 버튼 드러내기",
+      "visibleText": "\"노트를 밀어 작업하기\" / 행의 제목을 잡고 왼쪽으로 끌어보세요. 더보기 버튼으로도 같은 작업을 열 수 있어요. / 모든 예제 노트를 처리했어요. 실행 취소 또는 처음부터를 누르세요. / 마지막 작업 실행 취소 / 처음부터 / 보관·삭제 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "swipe-actions",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "swipe-actions",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "pull-to-refresh",
+      "name": "Pull to Refresh",
+      "file": "src/demos/expansion.tsx",
+      "component": "PullRefreshScene",
+      "purpose": "당겨서 새로고침",
+      "visibleText": "\"새로운 소식 다시 가져오기\" / 8개 소식 · 0회 갱신 / 새로고침 / 이 목록의 맨 위에서 아래로 당긴 후 놓으세요. 버튼으로도 같은 동작을 할 수 있어요. / \"당겨서 새로고침하는 소식 목록\" / 새로고침 실패 모의 / 처음부터",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "pull-to-refresh",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "pull-to-refresh",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "split-view",
+      "name": "Split View / Resizable Panels",
+      "file": "src/demos/expansion.tsx",
+      "component": "PanelsScene",
+      "purpose": "폭을 조절하는 분할 화면",
+      "visibleText": "\"편집과 결과 나란히 보기\" / \"분할 화면 대체\" / 편집 / 결과 / 편집 / \"미리볼 문구\" / \"편집 패널 너비\" / ⋮ / 결과 / 오늘의 UI 노트 / 25% / 50% · 초기화 / 75%",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "split-view",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "split-view",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "mega-menu",
+      "name": "Mega Menu",
+      "file": "src/demos/expansion.tsx",
+      "component": "MegaMenuScene",
+      "purpose": "여러 그룹으로 펼치는 탐색 메뉴",
+      "visibleText": "\"필요한 자료 빠르게 찾기\" / \"예제 사이트 탐색\" / ⌄ / 현재 예제 문서 / 첫 화면 설계 / 메뉴에서 주제를 바꾸어 보세요. / 마우스 올려 열기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "mega-menu",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "mega-menu",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "scroll-reveal",
+      "name": "Scroll Reveal",
+      "file": "src/demos/expansion.tsx",
+      "component": "RevealScene",
+      "purpose": "스크롤 진입 시 콘텐츠 등장",
+      "visibleText": "\"스크롤하며 읽는 제작 과정\" / 실행 횟수 / 한 번만 / 재진입마다 / 진입 비율 / 20% / 60% / 처음부터 / \"등장 효과 내부 스크롤\" / 0 / 예제 확인",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "scroll-reveal",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "scroll-reveal",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "stagger-animation",
+      "name": "Stagger Animation",
+      "file": "src/demos/expansion.tsx",
+      "component": "StaggerScene",
+      "purpose": "항목별 순차 등장",
+      "visibleText": "\"읽는 순서대로 등장하는 카드\" / 항목 간격 / 0ms · 동시에 / 80ms / 160ms / 다시 재생 / 순서 뒤집기 / 0",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "stagger-animation",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "stagger-animation",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "scroll-snap",
+      "name": "Scroll Snap",
+      "file": "src/demos/expansion.tsx",
+      "component": "SnapScene",
+      "purpose": "항목 단위 스크롤 정착",
+      "visibleText": "\"한 장씩 정착하는 여행 노트\" / 정착 강도 / 자유 스크롤 / 가까운 위치 정착 / 항목에 정착 / \"여행 노트 가로 스크롤\" / JOURNEY 0 / 노트 확인 / 이전 / 다음",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "scroll-snap",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "scroll-snap",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "parallax-scroll",
+      "name": "Parallax Scrolling",
+      "file": "src/demos/expansion.tsx",
+      "component": "ParallaxScene",
+      "purpose": "스크롤 속도 차이로 깊이감",
+      "visibleText": "\"속도 차이로 만드는 풍경\" / 배경 움직임 / 정적 / 약한 시차 / 강한 시차 / 맨 위로 / \"풍경 내부 스크롤\" / WEEKEND WALK / 도시에서 잠깐 벗어나기 / 배경과 전경은 다른 속도로 움직이고, 이 문장은 문서의 자연스러운 속도로 흐릅니다. / 아래로 내려 장면의 깊이를 비교해 보세요. / 중요한 정보와 버튼은 장식 효과가 없어도 읽을 수 있어요. / 풍경 노트 확인",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "parallax-scroll",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "parallax-scroll",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "navigation-bar",
+      "name": "Navbar / GNB",
+      "file": "src/demos/wave2.tsx",
+      "component": "NavBarScene",
+      "purpose": "상단 주 탐색",
+      "visibleText": "\"팀 노트 둘러보기\" / \"예제 서비스 주 탐색\" / NOTE / \"탐색 메뉴 펼치기\" / WORK TOGETHER / 팀의 작업을 한곳에서 / 메뉴를 바꾸면 현재 위치와 내용이 함께 바뀌어요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "navigation-bar",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "navigation-bar",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "hero-section",
+      "name": "Hero Section",
+      "file": "src/demos/wave2.tsx",
+      "component": "HeroScene",
+      "purpose": "첫 화면의 대표 영역",
+      "visibleText": "morrow / travel / \"페이지 헤더 배치 예시\" / 여행지 / 숙소 / 여행 이야기 / ☰ / \"히어로 섹션\" / FIND YOUR NEXT ESCAPE / 일상에서 잠시, / 더 멀리 떠나보세요. / 낯선 풍경과 새로운 순간을 만나는 여행. / 여행 둘러보기 / → / \"히어로 다음 본문 예시\" / 이번 주 추천 여행 / 나에게 맞는 여행을 찾아보세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "hero-section",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "hero-section",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "bento-grid",
+      "name": "Bento Grid",
+      "file": "src/demos/wave2.tsx",
+      "component": "BentoScene",
+      "purpose": "크기가 다른 카드 격자",
+      "visibleText": "\"크기로 만드는 정보의 위계\" / 가장 중요한 정보 / 이번 주 프로젝트 / 완료한 일과 남은 일을 한눈에 파악하세요. / 전체 16개 중 12개 완료 / 요약 지표 / 75% / 작업 완료율 / 참여자 / 5명 / 함께 작업하는 팀원 / 보조 정보 / 다음 검토 · 금요일 오후 2시 / 큰 카드 / 핵심 내용을 넓게 배치합니다. / 작은 카드 / 보조 지표를 짧게 전달합니다. / 같은 격자 / 간격·모서리·읽는 순서를 통일합니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "bento-grid",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "bento-grid",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "list-detail",
+      "name": "List–Detail Layout",
+      "file": "src/demos/wave2.tsx",
+      "component": "ListDetailScene",
+      "purpose": "목록과 상세를 함께 탐색",
+      "visibleText": "\"노트 찾아 읽기\" / \"노트 목록\" / 노트가 없어요. / 예제 복원 / 목록으로 / 노트를 선택하세요 / 목록에서 노트를 선택해 보세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "list-detail",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "list-detail",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "table-of-contents",
+      "name": "Table of Contents",
+      "file": "src/demos/wave2.tsx",
+      "component": "ContentsScene",
+      "purpose": "본문 위치를 알려주는 목차",
+      "visibleText": "\"UI 설계 시작 가이드\" / \"예제 문서 목차\" / . / \"목차와 연결된 본문\" / .",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "table-of-contents",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "table-of-contents",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "sticky-sidebar",
+      "name": "Sticky Sidebar",
+      "file": "src/demos/wave2.tsx",
+      "component": "StickySideScene",
+      "purpose": "스크롤을 따라오는 보조 영역",
+      "visibleText": "\"과정 설명과 신청 요약\" / 중간으로 / 영역 끝으로 / 일반 배치 비교 / \"과정 설명 스크롤\" / UI 설계 기초 / 4주 과정 · 49,000원 / 과정 선택",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "sticky-sidebar",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "sticky-sidebar",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "horizontal-scroll",
+      "name": "Horizontal Scroll",
+      "file": "src/demos/wave2.tsx",
+      "component": "HorizontalScene",
+      "purpose": "옆으로 넘기는 콘텐츠 줄",
+      "visibleText": "\"이번 주 추천 노트\" / 전체 5개 / \"이전 추천\" / \"다음 추천\" / \"가로 추천 목록\" / 0 / UI 패턴을 실제 흐름으로 비교해 보세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "horizontal-scroll",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "horizontal-scroll",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "pricing-table",
+      "name": "Pricing Table",
+      "file": "src/demos/wave2.tsx",
+      "component": "PricingScene",
+      "purpose": "요금제 비교와 선택",
+      "visibleText": "\"팀에 맞는 플랜\" / \"결제 주기\" / 월 결제 / 연 결제 · 20% 절약 / \"플랜 선택\" / 0원 / /월 / 선택 / 비즈니스 플랜은 신규 가입을 잠시 중단했어요. / 선택한 조건 확인",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "pricing-table",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "pricing-table",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "feature-section",
+      "name": "Feature Section",
+      "file": "src/demos/wave2.tsx",
+      "component": "FeatureScene",
+      "purpose": "특징과 근거를 설명하는 영역",
+      "visibleText": "\"특징과 근거를 함께 설명하기\" / \"회의 기록 제품 화면 예시\" / 회의 노트 / 기록에서 다음 행동까지 / 결정한 내용 정리 / 담당자·마감일 연결 / 기록이 실행으로 이어지도록 / 회의가 끝나도 / 할 일이 남도록. / 논의한 내용과 결정 사항을 같은 노트에 정리하고, 담당자와 마감일을 연결하세요. / 회의 내용과 결정 사항을 함께 보관 / 담당자·마감일을 기록 옆에 표시 / 다음 회의에서 진행 상황 확인 / 제품 화면 / 설명하는 기능을 구체적으로 보여줍니다. / 사용자 이점 / 기능 이름보다 해결하는 문제를 전달합니다. / 근거 / 주장을 뒷받침하는 세부 내용을 제시합니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "feature-section",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "feature-section",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "cta-section",
+      "name": "Call to Action Section",
+      "file": "src/demos/wave2.tsx",
+      "component": "CtaScene",
+      "purpose": "핵심 행동을 제안하는 영역",
+      "visibleText": "\"다음 행동을 명확하게 제안하기\" / 팀의 다음 프로젝트를 준비하세요 / 흩어진 기록을 모으고, / 함께 일을 시작하세요. / 작은 프로젝트부터 팀 노트로 정리해 보세요. / 지금 바로 무료로 시작할 수 있습니다. / \"행동 버튼 배치 예시\" / 무료로 시작하기 / → / 도입 문의 / 주 행동은 하나로 강조하고, 다른 선택은 보조 행동으로 구분합니다. / 제안 / 무엇을 시작하는지 구체적으로 전달합니다. / 주 행동 / 읽은 내용을 실행으로 연결합니다. / 보조 행동 / 바로 시작하기 어려운 사용자의 대안을 둡니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "cta-section",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "cta-section",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "image-gallery",
+      "name": "Image Gallery",
+      "file": "src/demos/wave2.tsx",
+      "component": "GalleryScene",
+      "purpose": "여러 이미지를 골라 탐색",
+      "visibleText": "\"노트 표지 둘러보기\" / 이미지를 표시할 수 없어요 / 다시 표시 / 1 / 3 / \"표지 이미지 선택\" / {`${name} 이미지 보기`} / 확대 보기 / 선택한 표지 크게 보기 / \"확대 이미지 닫기\"",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "image-gallery",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "image-gallery",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "marquee",
+      "name": "Marquee / Logo Slider",
+      "file": "src/demos/wave2.tsx",
+      "component": "MarqueeScene",
+      "purpose": "일정 속도로 흐르는 콘텐츠",
+      "visibleText": "\"함께 만드는 팀들\" / 흐름 멈추기 / 반대 방향 / 정적 목록 / 마우스가 영역 위에 있으면 자동으로 멈춰요. OS의 모션 감소 설정에서는 정적 목록으로 표시합니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "marquee",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "marquee",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "input-mask",
+      "name": "Input Mask",
+      "file": "src/demos/wave2.tsx",
+      "component": "MaskScene",
+      "purpose": "형식에 맞춰 표시하는 입력",
+      "visibleText": "\"휴대전화 번호 입력\" / 휴대전화 번호 / \"예: 01012345678\" / 서버에 보낼 숫자 / 아직 입력하지 않음 / 번호 형식 확인",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "input-mask",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "input-mask",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "color-picker",
+      "name": "Color Picker",
+      "file": "src/demos/wave2.tsx",
+      "component": "ColorScene",
+      "purpose": "색상 선택과 미리보기",
+      "visibleText": "\"노트 강조색 정하기\" / 이번 주 디자인 노트 / 색상과 글자 대비를 함께 확인해요. / 색상 도구 / HEX 값 / 적용 / \"빠른 색 선택\" / {`${color} 선택`} / 흰 글자 고정으로 대비 비교",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "color-picker",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "color-picker",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "autosave",
+      "name": "Autosave Indicator",
+      "file": "src/demos/wave2.tsx",
+      "component": "AutosaveScene",
+      "purpose": "변경 내용을 자동 저장",
+      "visibleText": "\"회의 노트 자동 저장\" / 변경 내용 / 저장됨 / 저장 실패 모의 / 다시 저장",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "autosave",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "autosave",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "auth-form",
+      "name": "Login / Sign-up Form",
+      "file": "src/demos/wave2.tsx",
+      "component": "AuthScene",
+      "purpose": "로그인·가입 입력 흐름",
+      "visibleText": "\"팀 노트 체험 계정\" / \"계정 예제 유형\" / 로그인 / 가입 / 이메일 / \"예: team@example.com\" / 비밀번호 / \"예제: notes1234\" / 비밀번호 확인 / 비밀번호 보기 / 이용약관 동의 (필수) / 체험 로그인 / 요청 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "auth-form",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "auth-form",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "code-block",
+      "name": "Code Block + Copy",
+      "file": "src/demos/wave2.tsx",
+      "component": "CodeBlockScene",
+      "purpose": "코드 표시와 복사",
+      "visibleText": "\"코드를 읽고 복사하기\" / \"코드 언어\" / ui.html / 코드 복사 / \"선택한 코드\" / 복사 실패 모의 / 코드 전체 선택",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "code-block",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "code-block",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "status-indicator",
+      "name": "Status Indicator",
+      "file": "src/demos/wave2.tsx",
+      "component": "StatusScene",
+      "purpose": "문구와 색으로 현재 상태 표시",
+      "visibleText": "\"팀 노트 서비스 상태\" / 정상 운영 / 상태 표시 예제 · 실시간 서버 정보가 아닙니다. / \"상태 비교\" / 상태 다시 확인 / 조회 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "status-indicator",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "status-indicator",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "kanban-board",
+      "name": "Kanban Board",
+      "file": "src/demos/wave2.tsx",
+      "component": "KanbanScene",
+      "purpose": "열 사이로 이동하는 작업 카드",
+      "visibleText": "\"팀의 작업 보드\" / 표시할 열 / 할 일 / 진행 중 / 완료 / 0 / {`${name} 끌어 이동 · 방향키로 열 이동`} / 다른 열로 / {`${name} 이동할 열`} / 할 일 / 진행 중 / 완료 / 여기로 카드를 놓으세요. / 보드 초기화 / 이동 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "kanban-board",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "kanban-board",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "product-tour",
+      "name": "Coachmark / Product Tour",
+      "file": "src/demos/wave2.tsx",
+      "component": "TourScene",
+      "purpose": "단계별 첫 사용 안내",
+      "visibleText": "\"처음 만나는 팀 노트\" / 사용 안내 시작 / \"체험 작업 도구\" / + 새 노트 / 보기 변경 / 도움말 / 이번 주 할 일 / 자료를 모으고 다음 행동을 정리해요. / 1 / 3 / 이전 / 다음 / 건너뛰기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "product-tour",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "product-tour",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "back-to-top",
+      "name": "Back to Top",
+      "file": "src/demos/wave2.tsx",
+      "component": "BackTopScene",
+      "purpose": "맨 위로 돌아가는 버튼",
+      "visibleText": "\"긴 문서에서 돌아오기\" / 본문 중간으로 / \"긴 예제 문서\" / UI 설계 노트의 시작 / 사용자가 다음 행동을 알 수 있게 내용을 나누고, 중요한 안내는 바로 필요한 위치에서 보여줍니다. / \"예제 문서 맨 위로\" / 맨 위로",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "back-to-top",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "back-to-top",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "optimistic-ui",
+      "name": "Optimistic UI",
+      "file": "src/demos/wave2.tsx",
+      "component": "OptimisticScene",
+      "purpose": "응답 전 먼저 반영하는 UI",
+      "visibleText": "\"바로 반영하고 응답 확인하기\" / UI PATTERNS / 복구 가능한 작업 설계 / 관심 노트로 저장하면 응답 전 먼저 선택을 반영해요. / 관심 노트로 저장 / 12 / 저장 실패 모의 / 다시 저장 / 요청 취소",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "optimistic-ui",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "optimistic-ui",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "scroll-progress",
+      "name": "Scroll Progress",
+      "file": "src/demos/wave2.tsx",
+      "component": "ScrollProgressScene",
+      "purpose": "읽은 위치를 표시하는 진행 막대",
+      "visibleText": "\"문서 읽은 위치 확인\" / 읽은 위치 / 0% / \"예제 문서 읽은 위치\" / \"진행률을 계산할 본문\" / 문서를 읽고 현재 위치를 확인해 보세요. 콘텐츠 높이가 달라져도 전체 영역을 기준으로 진행률을 계산합니다. / 중간으로 / 본문 추가하기",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "scroll-progress",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "scroll-progress",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "view-transition",
+      "name": "View Transition",
+      "file": "src/demos/wave2.tsx",
+      "component": "TransitionScene",
+      "purpose": "화면 변경을 이어 보여주는 효과",
+      "visibleText": "\"목록에서 상세로 이어 보기\" / 모양에서 동작으로 / 노트 자세히 보기 / 모양에서 동작으로 / 같은 이미지와 제목이 어디로 이어졌는지 전환을 통해 이해해요. 효과가 없어도 읽기와 돌아가기 동작은 같습니다. / 목록으로 / 기본 전환 비교 / 모션 감소 예시",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "view-transition",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "view-transition",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "dashboard-layout",
+      "name": "Dashboard Layout",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3DashboardScene",
+      "purpose": "업무 현황을 요약하는 화면",
+      "visibleText": "\"팀 작업 대시보드\" / \"대시보드 화면\" / 담당 범위 / 팀 전체 / 내 담당 / 현황 조회 실패 / 필터를 유지한 채 다시 조회하세요. / 다시 조회 / 전체 / 4 / 완료 / 2 / 진행 / 2 / 현재 작업 / 일치하는 작업이 없어요. / 50% / 완료 작업 ÷ 전체 작업 / 빈 결과 모의 / 조회 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "dashboard-layout",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "dashboard-layout",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "charts",
+      "name": "Charts (Bar / Line / Donut)",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3ChartsScene",
+      "purpose": "값과 추이를 비교하는 차트",
+      "visibleText": "\"작업 완료 현황\" / 집계 기간 / 이번 주 / 지난 주 / \"차트 모양\" / 집계 조회 실패 / 다시 조회 / 60건 / 0 / \"월·화·수 완료 건수 선 그래프\" / {`${name} 완료 건수`} / 월 · 화 · 수 (건) / \"전체 중 월요일 완료 비중 보기\" / \"전체 중 월요일 완료 비중\" / 20% / 전체 중 월요일 / 집계 결과 0건 · 비율 없음 / 수치를 표로 보기 / 선택 기간의 완료 작업 수 (건) / 분야 / 완료 / 0건 모의 / 조회 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "charts",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "charts",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "calendar-view",
+      "name": "Calendar View",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3CalendarScene",
+      "purpose": "날짜별 일정을 탐색하는 달력",
+      "visibleText": "\"팀 일정 달력\" / \"이전 달\" / 2026년 11월 / \"다음 달\" / 예제 달 / 일정 조회 실패 / 다시 조회 / 날짜를 선택하세요 / 새 일정 / \"예: 팀 리뷰\" / 일정 추가 / 빈 일정 모의 / 조회 실패 모의 / 방향키로 날짜 이동 · Enter로 선택 · PageUp/Down으로 월 이동",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "calendar-view",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "calendar-view",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "timeline",
+      "name": "Timeline",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3TimelineScene",
+      "purpose": "시간 순서로 이어 보는 기록",
+      "visibleText": "\"프로젝트 진행 기록\" / \"기록 정렬\" / 시간순 / 최신순",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "timeline",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "timeline",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "comment-thread",
+      "name": "Comment Thread",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3CommentsScene",
+      "purpose": "답글로 이어지는 의견 목록",
+      "visibleText": "\"함께 검토하는 의견\" / 새 의견 / 의견 전송 / 답글 취소 / 삭제 취소 / 전송 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "comment-thread",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "comment-thread",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "address-search",
+      "name": "Address Search",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3AddressScene",
+      "purpose": "주소를 검색하고 상세 주소 입력",
+      "visibleText": "\"배송 주소 찾기\" / 체험용 가상 주소입니다. 실제 배송에 사용하지 마세요. / 주소 검색 / \"예: 서울, 부산, 제주, 가이드로\" / 검색 / 주소 조회 실패 / 다시 검색 / 상세 주소 / \"예: 예시 101호\" / 예제에 적용 / 주소 다시 찾기 / 조회 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "address-search",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "address-search",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3FooterScene",
+      "purpose": "페이지 끝의 보조 탐색",
+      "visibleText": "\"페이지 끝의 보조 정보\" / 페이지 본문 / TEAM NOTES / 팀의 기록을 다음 행동으로 연결합니다. / \"푸터 정보 배치 예시\" / 서비스 / 제품 소개 / 요금 안내 / 업데이트 / 지원 / 사용 가이드 / 문의하기 / 자주 묻는 질문 / 정책 / 이용약관 / 개인정보 처리방침 / 문의 · hello@example.com / © 2026 TEAM NOTES / 주요 콘텐츠 아래에 보조 탐색·지원·정책·연락처를 묶어 배치한 예시입니다. 링크 이동을 모의하지 않습니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "footer",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "footer",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "contact-form",
+      "name": "Contact Form",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3ContactScene",
+      "purpose": "문의 내용을 작성하고 결과 확인",
+      "visibleText": "\"검토 문의 남기기\" / 이름 / \"예: 디자인 팀\" / 이메일 / \"예: team@example.com\" / 문의 내용 / \"예: 오류 복구 흐름 검토를 요청합니다.\" / 예제 문의 처리 동의 / 예제 문의 보내기 / 예제 문의를 접수했어요 / 내용 수정 / 새 문의 / 전송 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "contact-form",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "contact-form",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "newsletter-form",
+      "name": "Newsletter / Waitlist Form",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3NewsletterScene",
+      "purpose": "이메일 등록과 동의를 받는 폼",
+      "visibleText": "\"다음 UI 소식 받기\" / UI / 새 예제와 검토 소식을 이메일로 받아보는 등록 흐름입니다. / 이메일 / \"예: team@example.com\" / 예제 소식 수신 동의 / 예제 소식 받기 / 예제 등록 취소 / 이 체험의 등록 이메일 0개 / 실제 이메일은 수집·발송하지 않습니다. 같은 이메일을 다시 제출해 중복 상태도 확인해 보세요.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "newsletter-form",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "newsletter-form",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "chat-thread",
+      "name": "Chat Bubbles / Conversation",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3ChatScene",
+      "purpose": "메시지를 주고받는 대화 화면",
+      "visibleText": "\"UI 가이드와 예제 대화\" / \"예제 대화 기록\" / 예제 답변 작성 중 / 새 메시지 보기 / 메시지 / \"예: 오류를 어떻게 안내하나요?\" / 전송 / 전송 실패 모의 / Enter 전송 · Shift+Enter 줄바꿈 · 응답은 실제 상담원이 아닌 로컬 예제입니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "chat-thread",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "chat-thread",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    },
+    {
+      "id": "consent-banner",
+      "name": "Consent Banner",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3ConsentScene",
+      "purpose": "필수·선택 동의를 구분하는 배너",
+      "visibleText": "\"사이트의 쿠키 동의 배너\" / DESIGN NOTES / 디자인 읽을거리 / INTERFACE JOURNAL / 작은 차이가 만드는 편안한 화면 / 읽기 쉬운 제목, 충분한 여백, 명확한 버튼. 좋은 인터페이스는 작은 선택에서 시작됩니다. / 사용자가 다음 행동을 알 수 있도록 / 필요한 정보를 먼저 보여주고, 사용자가 선택한 흐름을 이어갈 수 있게 해주세요. / © DESIGN NOTES / 쿠키 설정 / \"쿠키 사용 안내\" / 쿠키 사용을 선택해 주세요 / 사이트 이용에 필요한 쿠키 외에 이용 분석과 맞춤 광고 쿠키를 허용할지 선택할 수 있어요. 거부해도 이 페이지를 계속 이용할 수 있습니다. / 선택 항목 설정 / 필수 · 사이트 기본 기능 / 선택 · 이용 분석 / 선택 · 맞춤 광고 / 선택 저장 / 선택 모두 거부 / 선택 모두 허용 / 동작을 설명하는 예제입니다. 실제 쿠키나 추적 도구는 사용하지 않습니다.",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "기존 페이지의 내용·외곽 크기를 유지한 채 하단 배너만 숨김. 쿠키 설정에서 마지막 선택을 다시 편집.",
+      "runtimeChecks": [
+        {
+          "id": "consent-banner",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "consent-banner",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "PC1024/모바일360의 React/HTML 자연 흐름 검증"
+    },
+    {
+      "id": "sticky-bottom-bar",
+      "name": "Sticky Bottom Bar",
+      "file": "src/demos/wave3.tsx",
+      "component": "W3BottomBarScene",
+      "purpose": "스크롤 중 유지되는 하단 실행 영역",
+      "visibleText": "\"스크롤해도 이어지는 담기\" / 예제 장바구니 / 0 / 개 · 실제 주문 없음 / \"상품 설명 스크롤 영역\" / UI / NOTE / 디자인 노트 / 같은 옵션과 수량으로 합계를 확인하고, 설명을 읽은 위치에서 바로 담을 수 있어요. / 옵션 / 기본 · 12,000원 / 선물 포장 · 15,000원 / 수량 / 수량은 1~5개입니다. 아래로 스크롤해 상세 설명과 고정된 실행 영역을 비교하세요. / 미색 내지 · 120쪽 · 예제 상품입니다. / 12,000원 / 예제에 담기 / 담기 실패 모의",
+      "sourceReviewScope": "등록 목적·기본 화면 구성/문구 대조. 모든 이벤트/상태 분기 전수 검증은 아님.",
+      "finding": "이번 목적·기본 구성 대조에서 추가 의미 이탈을 식별하지 못함.",
+      "runtimeChecks": [
+        {
+          "id": "sticky-bottom-bar",
+          "format": "React",
+          "scene": 1,
+          "errors": []
+        },
+        {
+          "id": "sticky-bottom-bar",
+          "format": "HTML",
+          "scene": 1,
+          "errors": []
+        }
+      ],
+      "interactionCoverage": "기본 화면 렌더 확인. 모든 조작 분기는 검증하지 않음."
+    }
+  ]
+}
